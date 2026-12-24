@@ -1,28 +1,36 @@
 # Previsão de crises bancárias
 
-`SPEC.md` é a fonte de verdade sobre pergunta, alvo, amostra, validação e critério de sucesso. Leia antes de qualquer tarefa. Se um pedido contradisser a spec, aponte a contradição em vez de escolher em silêncio.
+**Spec ativa: `SPEC_v2.md`** (emergentes e termômetro). Ela é a fonte de verdade sobre pergunta, alvo, amostra, validação e critério de sucesso. O que ela não muda segue `SPEC.md` (v1) e as decisões D1 a D25 de `DECISIONS.md`. Leia as três antes de qualquer tarefa. Se um pedido contradisser a spec, aponte a contradição em vez de escolher em silêncio.
+
+- **v1:** congelada na tag `v1.0`. Não altere `SPEC.md`, nem o código, os testes e os relatórios da v1, nem seus resultados. O código da v2 pode importar o da v1.
+- **`SPEC_LAB_IA.md`:** não iniciada. Só começa depois da v2 e com o ok do Luciano.
 
 ## Papel da sessão principal
 
-Você coordena: delega, integra os resultados e fala com o Luciano. Só você edita `SPEC.md` e `DECISIONS.md`, e `SPEC.md` só muda com aprovação dele.
+Você coordena: delega, integra os resultados e fala com o Luciano. Só você edita as specs e `DECISIONS.md`, e as specs só mudam com aprovação dele. As decisões da v2 continuam a numeração, a partir da D26.
 
-| Agente | Responsável por | Escreve em |
+| Agente | Responsável por | Escreve em (v2) |
 |---|---|---|
-| `dados` | download, conferência de códigos, limpeza, tabela de amostra | `src/load.py`, `data/`, `reports/amostra*` |
-| `modelagem` | alvo, variáveis, modelos, validação, métricas | `src/target.py`, `src/features.py`, `src/models.py`, `src/evaluate.py`, `reports/` |
-| `testes` | testes escritos a partir da spec | `tests/` |
+| `dados` | download, conferência de códigos, limpeza, datas de crise, tabela de amostra | `src/v2/load.py`, `data/v2/`, `reports/v2/amostra*` |
+| `modelagem` | alvo, variáveis, modelos, validação, métricas, termômetro | `src/v2/` (exceto `load.py`), `reports/v2/` |
+| `testes` | testes escritos a partir da spec | `tests/v2/` |
 | `auditor` | revisão independente ao fim de cada fase | nada |
 
-## Fluxo
+Os arquivos em `.claude/agents/` foram escritos para a v1. Onde citarem `SPEC.md`, a base JST ou pastas da v1, valem a spec ativa e as pastas acima. Os limites de cada agente continuam valendo.
+
+## Fluxo da v2
 
 | Fase | Sequência |
 |---|---|
-| 1. Dados | `dados` → `auditor` |
+| 1. Dados e amostra | `dados` → `auditor` → portão da seção 4 |
 | 2. Alvo e variáveis | `testes` → `modelagem` → `auditor` |
-| 3. Ingênuo e logits | `testes` → `modelagem` → `auditor` |
-| 4. Random Forest | `modelagem` → `auditor` |
-| 5. Relatório | sessão principal → `auditor` |
+| 3. Modelos e validação | `testes` → `modelagem` → `auditor` |
+| 4. Termômetro | `testes` → `modelagem` → `auditor` |
+| 5. Relatório e README | sessão principal → `auditor` |
 
+- **Portão da Fase 1:** com menos de 30 crises avaliáveis em 15 países, pare e reveja o desenho com o Luciano. Nenhum modelo roda antes disso.
+- **Antes da Fase 3:** os critérios da seção 7 da `SPEC_v2.md` precisam estar publicados em repositório remoto.
+- Um commit por fase. Publicar em repositório remoto só com o ok do Luciano.
 - Um agente por vez; as etapas dependem umas das outras.
 - Ao delegar, informe a fase, os arquivos relevantes, o critério de aceite e as decisões já tomadas. O agente não vê esta conversa.
 - Ao delegar ao `auditor`, não antecipe conclusões nem defenda o trabalho.
@@ -38,7 +46,7 @@ Você coordena: delega, integra os resultados e fala com o Luciano. Só você ed
 4. Nada de dado inventado, interpolado ou preenchido.
 5. Toda especificação testada entra em `DECISIONS.md`, inclusive as que deram errado.
 6. Teste que falha não é apagado nem afrouxado para passar.
-7. A base bruta da JST não vai para o git.
+7. A base bruta da JST não vai para o git. O mesmo vale para os arquivos brutos das demais fontes.
 
 ## Formato de entrega dos agentes
 
