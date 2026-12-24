@@ -1,0 +1,1081 @@
+cenario,amostra,semente,recorte,bloco,obs,y1,crises,anos,descartes,tipo,modelo,metrica,valor,ic90_inf,ic90_sup
+base,principal,0,todas,5,732,47,24,49,0,nivel,ingenuo,auroc,0.1674328312,0.0826856527,0.4137743933
+base,principal,0,todas,5,732,47,24,49,0,nivel,ingenuo,pr_auc,0.04086395506,0.02112413844,0.0915820247
+base,principal,0,todas,5,732,47,24,49,0,nivel,ingenuo,brier,0.0608622581,0.02683520002,0.1213315444
+base,principal,0,todas,5,732,47,24,49,0,nivel,credito,auroc,0.6997981053,0.5949671808,0.7796307773
+base,principal,0,todas,5,732,47,24,49,0,nivel,credito,pr_auc,0.2332149407,0.06798943197,0.3798401701
+base,principal,0,todas,5,732,47,24,49,0,nivel,credito,brier,0.05623265442,0.02808579294,0.1068600237
+base,principal,0,todas,5,732,47,24,49,0,nivel,principal,auroc,0.7160739245,0.6049318554,0.8014888606
+base,principal,0,todas,5,732,47,24,49,0,nivel,principal,pr_auc,0.2902442574,0.1001367489,0.4386707099
+base,principal,0,todas,5,732,47,24,49,0,nivel,principal,brier,0.05459140763,0.02559253558,0.1077023493
+base,principal,0,todas,5,732,47,24,49,0,nivel,rf,auroc,0.7029352384,0.5735534768,0.7739133218
+base,principal,0,todas,5,732,47,24,49,0,nivel,rf,pr_auc,0.1139316007,0.0462042416,0.2499858811
+base,principal,0,todas,5,732,47,24,49,0,nivel,rf,brier,0.06034987683,0.03043887487,0.1133363314
+base,principal,0,todas,5,732,47,24,49,0,diferenca,principal - ingenuo,auroc,0.5486410933,0.2285129032,0.6585453507
+base,principal,0,todas,5,732,47,24,49,0,diferenca,principal - ingenuo,pr_auc,0.2493803024,0.07766077663,0.387676204
+base,principal,0,todas,5,732,47,24,49,0,diferenca,principal - ingenuo,brier,-0.006270850473,-0.01501384129,0.0001478182243
+base,principal,0,todas,5,732,47,24,49,0,diferenca,credito - ingenuo,auroc,0.5323652741,0.2262624045,0.6120173325
+base,principal,0,todas,5,732,47,24,49,0,diferenca,credito - ingenuo,pr_auc,0.1923509857,0.04363804995,0.3017987095
+base,principal,0,todas,5,732,47,24,49,0,diferenca,credito - ingenuo,brier,-0.004629603679,-0.01449153111,0.001895404222
+base,principal,0,todas,5,732,47,24,49,0,diferenca,principal - credito,auroc,0.01627581923,-0.04891844743,0.08095844092
+base,principal,0,todas,5,732,47,24,49,0,diferenca,principal - credito,pr_auc,0.0570293167,-0.04643059919,0.2207916046
+base,principal,0,todas,5,732,47,24,49,0,diferenca,principal - credito,brier,-0.001641246794,-0.006269060071,0.003392576583
+base,principal,0,todas,5,732,47,24,49,0,diferenca,rf - principal,auroc,-0.01313868613,-0.08204320111,0.03297123468
+base,principal,0,todas,5,732,47,24,49,0,diferenca,rf - principal,pr_auc,-0.1763126567,-0.2783517698,-0.04463894268
+base,principal,0,todas,5,732,47,24,49,0,diferenca,rf - principal,brier,0.005758469201,0.002132840388,0.009721843541
+base,principal,0,todas,5,732,47,24,49,0,diferenca,rf - ingenuo,auroc,0.5355024072,0.1847441919,0.6592648578
+base,principal,0,todas,5,732,47,24,49,0,diferenca,rf - ingenuo,pr_auc,0.07306764569,0.02088639259,0.1672851182
+base,principal,0,todas,5,732,47,24,49,0,diferenca,rf - ingenuo,brier,-0.0005123812717,-0.007868033847,0.004880696063
+base,principal,0,todas,5,732,47,24,49,0,diferenca,rf - credito,auroc,0.003137133095,-0.08843952949,0.08482030025
+base,principal,0,todas,5,732,47,24,49,0,diferenca,rf - credito,pr_auc,-0.11928334,-0.2004174215,-0.001095141136
+base,principal,0,todas,5,732,47,24,49,0,diferenca,rf - credito,brier,0.004117222407,-0.0003122106113,0.009109121871
+base,principal,0,todas,3,732,47,24,49,0,nivel,ingenuo,auroc,0.1674328312,0.08836307608,0.4152470813
+base,principal,0,todas,3,732,47,24,49,0,nivel,ingenuo,pr_auc,0.04086395506,0.02200662532,0.08371139212
+base,principal,0,todas,3,732,47,24,49,0,nivel,ingenuo,brier,0.0608622581,0.02635543917,0.1127729661
+base,principal,0,todas,3,732,47,24,49,0,nivel,credito,auroc,0.6997981053,0.6034551046,0.7751852202
+base,principal,0,todas,3,732,47,24,49,0,nivel,credito,pr_auc,0.2332149407,0.06539698834,0.3688966384
+base,principal,0,todas,3,732,47,24,49,0,nivel,credito,brier,0.05623265442,0.02773936197,0.09978133196
+base,principal,0,todas,3,732,47,24,49,0,nivel,principal,auroc,0.7160739245,0.6073481171,0.8003090779
+base,principal,0,todas,3,732,47,24,49,0,nivel,principal,pr_auc,0.2902442574,0.09937839474,0.442965843
+base,principal,0,todas,3,732,47,24,49,0,nivel,principal,brier,0.05459140763,0.02539155804,0.1000525359
+base,principal,0,todas,3,732,47,24,49,0,nivel,rf,auroc,0.7029352384,0.566924613,0.7738638453
+base,principal,0,todas,3,732,47,24,49,0,nivel,rf,pr_auc,0.1139316007,0.04438873461,0.229938917
+base,principal,0,todas,3,732,47,24,49,0,nivel,rf,brier,0.06034987683,0.0300159528,0.1057772543
+base,principal,0,todas,3,732,47,24,49,0,diferenca,principal - ingenuo,auroc,0.5486410933,0.2443480015,0.64798314
+base,principal,0,todas,3,732,47,24,49,0,diferenca,principal - ingenuo,pr_auc,0.2493803024,0.07277007416,0.393348241
+base,principal,0,todas,3,732,47,24,49,0,diferenca,principal - ingenuo,brier,-0.006270850473,-0.01421562592,0.0002515469467
+base,principal,0,todas,3,732,47,24,49,0,diferenca,credito - ingenuo,auroc,0.5323652741,0.2323905576,0.6118774754
+base,principal,0,todas,3,732,47,24,49,0,diferenca,credito - ingenuo,pr_auc,0.1923509857,0.04154956467,0.2949699412
+base,principal,0,todas,3,732,47,24,49,0,diferenca,credito - ingenuo,brier,-0.004629603679,-0.01328792168,0.001934112731
+base,principal,0,todas,3,732,47,24,49,0,diferenca,principal - credito,auroc,0.01627581923,-0.05404025748,0.08096363176
+base,principal,0,todas,3,732,47,24,49,0,diferenca,principal - credito,pr_auc,0.0570293167,-0.04980354093,0.2253721617
+base,principal,0,todas,3,732,47,24,49,0,diferenca,principal - credito,brier,-0.001641246794,-0.006803956153,0.003389171683
+base,principal,0,todas,3,732,47,24,49,0,diferenca,rf - principal,auroc,-0.01313868613,-0.08346093786,0.03471172798
+base,principal,0,todas,3,732,47,24,49,0,diferenca,rf - principal,pr_auc,-0.1763126567,-0.2843083532,-0.05019085832
+base,principal,0,todas,3,732,47,24,49,0,diferenca,rf - principal,brier,0.005758469201,0.002050111615,0.009644760888
+base,principal,0,todas,3,732,47,24,49,0,diferenca,rf - ingenuo,auroc,0.5355024072,0.1871214089,0.6533001666
+base,principal,0,todas,3,732,47,24,49,0,diferenca,rf - ingenuo,pr_auc,0.07306764569,0.02030627321,0.1548612049
+base,principal,0,todas,3,732,47,24,49,0,diferenca,rf - ingenuo,brier,-0.0005123812717,-0.007333964146,0.004675552682
+base,principal,0,todas,3,732,47,24,49,0,diferenca,rf - credito,auroc,0.003137133095,-0.09299272807,0.07788204211
+base,principal,0,todas,3,732,47,24,49,0,diferenca,rf - credito,pr_auc,-0.11928334,-0.191190657,-0.006094821231
+base,principal,0,todas,3,732,47,24,49,0,diferenca,rf - credito,brier,0.004117222407,-0.000318665961,0.008648627799
+base,principal,0,todas,10,732,47,24,49,0,nivel,ingenuo,auroc,0.1674328312,0.0740695179,0.3795805571
+base,principal,0,todas,10,732,47,24,49,0,nivel,ingenuo,pr_auc,0.04086395506,0.02714255209,0.09614374857
+base,principal,0,todas,10,732,47,24,49,0,nivel,ingenuo,brier,0.0608622581,0.03313653934,0.1249834156
+base,principal,0,todas,10,732,47,24,49,0,nivel,credito,auroc,0.6997981053,0.5914912795,0.7663123949
+base,principal,0,todas,10,732,47,24,49,0,nivel,credito,pr_auc,0.2332149407,0.1007638408,0.3868093776
+base,principal,0,todas,10,732,47,24,49,0,nivel,credito,brier,0.05623265442,0.03365396624,0.1110016611
+base,principal,0,todas,10,732,47,24,49,0,nivel,principal,auroc,0.7160739245,0.6124324218,0.7706047347
+base,principal,0,todas,10,732,47,24,49,0,nivel,principal,pr_auc,0.2902442574,0.1661377474,0.4233789322
+base,principal,0,todas,10,732,47,24,49,0,nivel,principal,brier,0.05459140763,0.03194362476,0.1109031633
+base,principal,0,todas,10,732,47,24,49,0,nivel,rf,auroc,0.7029352384,0.5952262857,0.755629974
+base,principal,0,todas,10,732,47,24,49,0,nivel,rf,pr_auc,0.1139316007,0.05596936332,0.2655946781
+base,principal,0,todas,10,732,47,24,49,0,nivel,rf,brier,0.06034987683,0.03746445912,0.1164513849
+base,principal,0,todas,10,732,47,24,49,0,diferenca,principal - ingenuo,auroc,0.5486410933,0.2873350292,0.6649125303
+base,principal,0,todas,10,732,47,24,49,0,diferenca,principal - ingenuo,pr_auc,0.2493803024,0.1299668899,0.3632670361
+base,principal,0,todas,10,732,47,24,49,0,diferenca,principal - ingenuo,brier,-0.006270850473,-0.01494189111,-0.0005761847187
+base,principal,0,todas,10,732,47,24,49,0,diferenca,credito - ingenuo,auroc,0.5323652741,0.2829662888,0.6091787021
+base,principal,0,todas,10,732,47,24,49,0,diferenca,credito - ingenuo,pr_auc,0.1923509857,0.07317427483,0.31638627
+base,principal,0,todas,10,732,47,24,49,0,diferenca,credito - ingenuo,brier,-0.004629603679,-0.01446252841,0.001347705876
+base,principal,0,todas,10,732,47,24,49,0,diferenca,principal - credito,auroc,0.01627581923,-0.05304601242,0.08744856362
+base,principal,0,todas,10,732,47,24,49,0,diferenca,principal - credito,pr_auc,0.0570293167,-0.03563873153,0.1766964229
+base,principal,0,todas,10,732,47,24,49,0,diferenca,principal - credito,brier,-0.001641246794,-0.005471874341,0.00260677282
+base,principal,0,todas,10,732,47,24,49,0,diferenca,rf - principal,auroc,-0.01313868613,-0.06226508241,0.03179863913
+base,principal,0,todas,10,732,47,24,49,0,diferenca,rf - principal,pr_auc,-0.1763126567,-0.2501317665,-0.08257656708
+base,principal,0,todas,10,732,47,24,49,0,diferenca,rf - principal,brier,0.005758469201,0.003069072966,0.008922737525
+base,principal,0,todas,10,732,47,24,49,0,diferenca,rf - ingenuo,auroc,0.5355024072,0.2382802739,0.6667564014
+base,principal,0,todas,10,732,47,24,49,0,diferenca,rf - ingenuo,pr_auc,0.07306764569,0.02646748912,0.1803841394
+base,principal,0,todas,10,732,47,24,49,0,diferenca,rf - ingenuo,brier,-0.0005123812717,-0.008621690261,0.004853332039
+base,principal,0,todas,10,732,47,24,49,0,diferenca,rf - credito,auroc,0.003137133095,-0.08686435172,0.09549744473
+base,principal,0,todas,10,732,47,24,49,0,diferenca,rf - credito,pr_auc,-0.11928334,-0.2130144395,-0.009423788138
+base,principal,0,todas,10,732,47,24,49,0,diferenca,rf - credito,brier,0.004117222407,-0.0002758977664,0.008674278671
+base,principal,0,sem_2007_08,5,683,21,11,46,0,nivel,ingenuo,auroc,0.3441591138,0.2302988126,0.5848919961
+base,principal,0,sem_2007_08,5,683,21,11,46,0,nivel,ingenuo,pr_auc,0.02367215359,0.01432235592,0.04757094673
+base,principal,0,sem_2007_08,5,683,21,11,46,0,nivel,ingenuo,brier,0.03193071937,0.01668079415,0.05485706101
+base,principal,0,sem_2007_08,5,683,21,11,46,0,nivel,credito,auroc,0.7175226586,0.4237691818,0.817309741
+base,principal,0,sem_2007_08,5,683,21,11,46,0,nivel,credito,pr_auc,0.1165836507,0.01590784033,0.3156003649
+base,principal,0,sem_2007_08,5,683,21,11,46,0,nivel,credito,brier,0.03167247929,0.01980052532,0.05046509164
+base,principal,0,sem_2007_08,5,683,21,11,46,0,nivel,principal,auroc,0.7324126025,0.4647236913,0.8436963615
+base,principal,0,sem_2007_08,5,683,21,11,46,0,nivel,principal,pr_auc,0.2709925304,0.02045914795,0.496688322
+base,principal,0,sem_2007_08,5,683,21,11,46,0,nivel,principal,brier,0.02870236569,0.01728434588,0.04611148435
+base,principal,0,sem_2007_08,5,683,21,11,46,0,nivel,rf,auroc,0.6658034815,0.3956622339,0.7906799295
+base,principal,0,sem_2007_08,5,683,21,11,46,0,nivel,rf,pr_auc,0.06415527711,0.01695509933,0.1905619107
+base,principal,0,sem_2007_08,5,683,21,11,46,0,nivel,rf,brier,0.03491030284,0.02163778296,0.05473323604
+base,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,principal - ingenuo,auroc,0.3882534887,-0.07693637148,0.5707817321
+base,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,principal - ingenuo,pr_auc,0.2473203768,0.0001335939149,0.4508567949
+base,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,principal - ingenuo,brier,-0.003228353685,-0.01037250732,0.002406923979
+base,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,credito - ingenuo,auroc,0.3733635448,-0.1160873513,0.5480954323
+base,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,credito - ingenuo,pr_auc,0.09291149715,-0.003211688395,0.2712445565
+base,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,credito - ingenuo,brier,-0.0002582400879,-0.004928991636,0.003988551055
+base,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,principal - credito,auroc,0.01488994389,-0.05223177744,0.1050250675
+base,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,principal - credito,pr_auc,0.1544088796,-0.02666612847,0.2950445996
+base,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,principal - credito,brier,-0.002970113597,-0.007224928302,0.001205771599
+base,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,rf - principal,auroc,-0.06660912099,-0.1398467727,-0.001129920042
+base,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,rf - principal,pr_auc,-0.2068372532,-0.33712787,-0.002506779897
+base,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,rf - principal,brier,0.006207937149,0.002605157373,0.01036688276
+base,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,rf - ingenuo,auroc,0.3216443677,-0.128205967,0.5017920413
+base,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,rf - ingenuo,pr_auc,0.04048312353,-0.002182162464,0.1479786975
+base,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,rf - ingenuo,brier,0.002979583463,-0.001488831851,0.007160526419
+base,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,rf - credito,auroc,-0.0517191771,-0.1267979245,0.04941675196
+base,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,rf - credito,pr_auc,-0.05242837363,-0.1849296506,0.01352123463
+base,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,rf - credito,brier,0.003237823551,-0.0007741961401,0.007266789656
+base,principal,0,sem_2007_08,3,683,21,11,46,0,nivel,ingenuo,auroc,0.3441591138,0.234788772,0.5460079538
+base,principal,0,sem_2007_08,3,683,21,11,46,0,nivel,ingenuo,pr_auc,0.02367215359,0.01606221083,0.0431685873
+base,principal,0,sem_2007_08,3,683,21,11,46,0,nivel,ingenuo,brier,0.03193071937,0.01881230117,0.05167913899
+base,principal,0,sem_2007_08,3,683,21,11,46,0,nivel,credito,auroc,0.7175226586,0.5007532783,0.8219082673
+base,principal,0,sem_2007_08,3,683,21,11,46,0,nivel,credito,pr_auc,0.1165836507,0.02491628313,0.2828666428
+base,principal,0,sem_2007_08,3,683,21,11,46,0,nivel,credito,brier,0.03167247929,0.02104613777,0.04819223855
+base,principal,0,sem_2007_08,3,683,21,11,46,0,nivel,principal,auroc,0.7324126025,0.5047147255,0.8456770603
+base,principal,0,sem_2007_08,3,683,21,11,46,0,nivel,principal,pr_auc,0.2709925304,0.02789572182,0.511865953
+base,principal,0,sem_2007_08,3,683,21,11,46,0,nivel,principal,brier,0.02870236569,0.01884653053,0.04337092497
+base,principal,0,sem_2007_08,3,683,21,11,46,0,nivel,rf,auroc,0.6658034815,0.4305223634,0.7952993844
+base,principal,0,sem_2007_08,3,683,21,11,46,0,nivel,rf,pr_auc,0.06415527711,0.02184670734,0.175748205
+base,principal,0,sem_2007_08,3,683,21,11,46,0,nivel,rf,brier,0.03491030284,0.02300607718,0.05169981534
+base,principal,0,sem_2007_08,3,683,21,11,46,0,diferenca,principal - ingenuo,auroc,0.3882534887,0.005524410388,0.555339854
+base,principal,0,sem_2007_08,3,683,21,11,46,0,diferenca,principal - ingenuo,pr_auc,0.2473203768,0.005793629863,0.4752747847
+base,principal,0,sem_2007_08,3,683,21,11,46,0,diferenca,principal - ingenuo,brier,-0.003228353685,-0.01025278291,0.002218653968
+base,principal,0,sem_2007_08,3,683,21,11,46,0,diferenca,credito - ingenuo,auroc,0.3733635448,0.0003865648041,0.5353785101
+base,principal,0,sem_2007_08,3,683,21,11,46,0,diferenca,credito - ingenuo,pr_auc,0.09291149715,0.002750397395,0.2417467483
+base,principal,0,sem_2007_08,3,683,21,11,46,0,diferenca,credito - ingenuo,brier,-0.0002582400879,-0.004074162431,0.003389650842
+base,principal,0,sem_2007_08,3,683,21,11,46,0,diferenca,principal - credito,auroc,0.01488994389,-0.0838442848,0.09049859846
+base,principal,0,sem_2007_08,3,683,21,11,46,0,diferenca,principal - credito,pr_auc,0.1544088796,-0.03040436397,0.3130767085
+base,principal,0,sem_2007_08,3,683,21,11,46,0,diferenca,principal - credito,brier,-0.002970113597,-0.007966521469,0.001250648463
+base,principal,0,sem_2007_08,3,683,21,11,46,0,diferenca,rf - principal,auroc,-0.06660912099,-0.1329115816,-0.003327376069
+base,principal,0,sem_2007_08,3,683,21,11,46,0,diferenca,rf - principal,pr_auc,-0.2068372532,-0.3625081636,-0.00376081967
+base,principal,0,sem_2007_08,3,683,21,11,46,0,diferenca,rf - principal,brier,0.006207937149,0.002430769338,0.010515913
+base,principal,0,sem_2007_08,3,683,21,11,46,0,diferenca,rf - ingenuo,auroc,0.3216443677,-0.06811915677,0.489605303
+base,principal,0,sem_2007_08,3,683,21,11,46,0,diferenca,rf - ingenuo,pr_auc,0.04048312353,0.0009877674726,0.1369219036
+base,principal,0,sem_2007_08,3,683,21,11,46,0,diferenca,rf - ingenuo,brier,0.002979583463,-0.001332241088,0.006833525448
+base,principal,0,sem_2007_08,3,683,21,11,46,0,diferenca,rf - credito,auroc,-0.0517191771,-0.1437942576,0.03932239219
+base,principal,0,sem_2007_08,3,683,21,11,46,0,diferenca,rf - credito,pr_auc,-0.05242837363,-0.1607753452,0.0103193272
+base,principal,0,sem_2007_08,3,683,21,11,46,0,diferenca,rf - credito,brier,0.003237823551,-0.0005940106961,0.006752044753
+base,principal,0,sem_2007_08,10,683,21,11,46,2,nivel,ingenuo,auroc,0.3441591138,0.2577178478,0.6281139609
+base,principal,0,sem_2007_08,10,683,21,11,46,2,nivel,ingenuo,pr_auc,0.02367215359,0.01619453119,0.05119326333
+base,principal,0,sem_2007_08,10,683,21,11,46,2,nivel,ingenuo,brier,0.03193071937,0.01627934942,0.06014717085
+base,principal,0,sem_2007_08,10,683,21,11,46,2,nivel,credito,auroc,0.7175226586,0.4235127866,0.8059387404
+base,principal,0,sem_2007_08,10,683,21,11,46,2,nivel,credito,pr_auc,0.1165836507,0.01530300189,0.3542400551
+base,principal,0,sem_2007_08,10,683,21,11,46,2,nivel,credito,brier,0.03167247929,0.02063450508,0.05477071833
+base,principal,0,sem_2007_08,10,683,21,11,46,2,nivel,principal,auroc,0.7324126025,0.4824423458,0.8174290025
+base,principal,0,sem_2007_08,10,683,21,11,46,2,nivel,principal,pr_auc,0.2709925304,0.02183038274,0.4573647618
+base,principal,0,sem_2007_08,10,683,21,11,46,2,nivel,principal,brier,0.02870236569,0.01770354175,0.05010035944
+base,principal,0,sem_2007_08,10,683,21,11,46,2,nivel,rf,auroc,0.6658034815,0.4153579022,0.7555606424
+base,principal,0,sem_2007_08,10,683,21,11,46,2,nivel,rf,pr_auc,0.06415527711,0.0169084557,0.2163317181
+base,principal,0,sem_2007_08,10,683,21,11,46,2,nivel,rf,brier,0.03491030284,0.02169494565,0.05923606982
+base,principal,0,sem_2007_08,10,683,21,11,46,2,diferenca,principal - ingenuo,auroc,0.3882534887,-0.1117777712,0.5099663334
+base,principal,0,sem_2007_08,10,683,21,11,46,2,diferenca,principal - ingenuo,pr_auc,0.2473203768,0.0008618036222,0.4109675311
+base,principal,0,sem_2007_08,10,683,21,11,46,2,diferenca,principal - ingenuo,brier,-0.003228353685,-0.01063799252,0.002315354825
+base,principal,0,sem_2007_08,10,683,21,11,46,2,diferenca,credito - ingenuo,auroc,0.3733635448,-0.1524654359,0.5119160053
+base,principal,0,sem_2007_08,10,683,21,11,46,2,diferenca,credito - ingenuo,pr_auc,0.09291149715,-0.005043668272,0.3108941882
+base,principal,0,sem_2007_08,10,683,21,11,46,2,diferenca,credito - ingenuo,brier,-0.0002582400879,-0.00582218211,0.004848458792
+base,principal,0,sem_2007_08,10,683,21,11,46,2,diferenca,principal - credito,auroc,0.01488994389,-0.05520578978,0.1008178535
+base,principal,0,sem_2007_08,10,683,21,11,46,2,diferenca,principal - credito,pr_auc,0.1544088796,-0.02091089399,0.2637588056
+base,principal,0,sem_2007_08,10,683,21,11,46,2,diferenca,principal - credito,brier,-0.002970113597,-0.006955219185,0.0007050193554
+base,principal,0,sem_2007_08,10,683,21,11,46,2,diferenca,rf - principal,auroc,-0.06660912099,-0.1233137106,1.443001443e-05
+base,principal,0,sem_2007_08,10,683,21,11,46,2,diferenca,rf - principal,pr_auc,-0.2068372532,-0.2853482605,-0.003682460511
+base,principal,0,sem_2007_08,10,683,21,11,46,2,diferenca,rf - principal,brier,0.006207937149,0.003643387118,0.009570121269
+base,principal,0,sem_2007_08,10,683,21,11,46,2,diferenca,rf - ingenuo,auroc,0.3216443677,-0.159206977,0.4427444087
+base,principal,0,sem_2007_08,10,683,21,11,46,2,diferenca,rf - ingenuo,pr_auc,0.04048312353,-0.00337042166,0.1666569758
+base,principal,0,sem_2007_08,10,683,21,11,46,2,diferenca,rf - ingenuo,brier,0.002979583463,-0.001477674703,0.007236692294
+base,principal,0,sem_2007_08,10,683,21,11,46,2,diferenca,rf - credito,auroc,-0.0517191771,-0.1183863878,0.05433102401
+base,principal,0,sem_2007_08,10,683,21,11,46,2,diferenca,rf - credito,pr_auc,-0.05242837363,-0.2179520222,0.02716634327
+base,principal,0,sem_2007_08,10,683,21,11,46,2,diferenca,rf - credito,brier,0.003237823551,-0.0009938968679,0.007571565892
+base,principal,0,pre_2007,5,555,21,11,35,0,nivel,ingenuo,auroc,0.3967808097,0.2605941763,0.5805141376
+base,principal,0,pre_2007,5,555,21,11,35,0,nivel,ingenuo,pr_auc,0.03156217606,0.02338153349,0.05787623173
+base,principal,0,pre_2007,5,555,21,11,35,0,nivel,ingenuo,brier,0.03786285267,0.02184216415,0.06629463838
+base,principal,0,pre_2007,5,555,21,11,35,0,nivel,credito,auroc,0.7011771001,0.4222202885,0.8066830998
+base,principal,0,pre_2007,5,555,21,11,35,0,nivel,credito,pr_auc,0.1390288463,0.02221192232,0.3874523309
+base,principal,0,pre_2007,5,555,21,11,35,0,nivel,credito,brier,0.03737732294,0.02537145209,0.06013537647
+base,principal,0,pre_2007,5,555,21,11,35,0,nivel,principal,auroc,0.6872659176,0.408891424,0.7967042464
+base,principal,0,pre_2007,5,555,21,11,35,0,nivel,principal,pr_auc,0.29760229,0.02322464195,0.5118410854
+base,principal,0,pre_2007,5,555,21,11,35,0,nivel,principal,brier,0.03450898322,0.0237146815,0.05470381472
+base,principal,0,pre_2007,5,555,21,11,35,0,nivel,rf,auroc,0.6393793472,0.3874659509,0.755399296
+base,principal,0,pre_2007,5,555,21,11,35,0,nivel,rf,pr_auc,0.07208384809,0.02166525421,0.2537155888
+base,principal,0,pre_2007,5,555,21,11,35,0,nivel,rf,brier,0.04159151556,0.0286408159,0.06480026155
+base,principal,0,pre_2007,5,555,21,11,35,0,diferenca,principal - ingenuo,auroc,0.2904851079,-0.1419244562,0.4745771147
+base,principal,0,pre_2007,5,555,21,11,35,0,diferenca,principal - ingenuo,pr_auc,0.266040114,-0.00536113107,0.4589965206
+base,principal,0,pre_2007,5,555,21,11,35,0,diferenca,principal - ingenuo,brier,-0.003353869449,-0.01266711279,0.003005480262
+base,principal,0,pre_2007,5,555,21,11,35,0,diferenca,credito - ingenuo,auroc,0.3043962904,-0.1314393939,0.503758809
+base,principal,0,pre_2007,5,555,21,11,35,0,diferenca,credito - ingenuo,pr_auc,0.1074666702,-0.007112494417,0.3396949534
+base,principal,0,pre_2007,5,555,21,11,35,0,diferenca,credito - ingenuo,brier,-0.0004855297292,-0.006625697552,0.004175263866
+base,principal,0,pre_2007,5,555,21,11,35,0,diferenca,principal - credito,auroc,-0.01391118245,-0.08455831899,0.05704488601
+base,principal,0,pre_2007,5,555,21,11,35,0,diferenca,principal - credito,pr_auc,0.1585734438,-0.06116606665,0.2949650124
+base,principal,0,pre_2007,5,555,21,11,35,0,diferenca,principal - credito,brier,-0.002868339719,-0.008095595232,0.002345986568
+base,principal,0,pre_2007,5,555,21,11,35,0,diferenca,rf - principal,auroc,-0.04788657036,-0.08411614596,0.02763405088
+base,principal,0,pre_2007,5,555,21,11,35,0,diferenca,rf - principal,pr_auc,-0.225518442,-0.3392749073,-0.00129652157
+base,principal,0,pre_2007,5,555,21,11,35,0,diferenca,rf - principal,brier,0.007082532341,0.002583208148,0.0117700201
+base,principal,0,pre_2007,5,555,21,11,35,0,diferenca,rf - ingenuo,auroc,0.2425985375,-0.1525506315,0.428031534
+base,principal,0,pre_2007,5,555,21,11,35,0,diferenca,rf - ingenuo,pr_auc,0.04052167203,-0.005995413295,0.2017243432
+base,principal,0,pre_2007,5,555,21,11,35,0,diferenca,rf - ingenuo,brier,0.003728662892,-0.001926165292,0.007981725942
+base,principal,0,pre_2007,5,555,21,11,35,0,diferenca,rf - credito,auroc,-0.06179775281,-0.1303260525,0.04520346958
+base,principal,0,pre_2007,5,555,21,11,35,0,diferenca,rf - credito,pr_auc,-0.06694499818,-0.2473282081,0.03869860029
+base,principal,0,pre_2007,5,555,21,11,35,0,diferenca,rf - credito,brier,0.004214192622,-0.0002185090953,0.008492962452
+base,principal,0,pre_2007,3,555,21,11,35,1,nivel,ingenuo,auroc,0.3967808097,0.2736199857,0.5584290342
+base,principal,0,pre_2007,3,555,21,11,35,1,nivel,ingenuo,pr_auc,0.03156217606,0.02394329989,0.05363020276
+base,principal,0,pre_2007,3,555,21,11,35,1,nivel,ingenuo,brier,0.03786285267,0.02316892557,0.06108701799
+base,principal,0,pre_2007,3,555,21,11,35,1,nivel,credito,auroc,0.7011771001,0.4930426761,0.8078085685
+base,principal,0,pre_2007,3,555,21,11,35,1,nivel,credito,pr_auc,0.1390288463,0.031833671,0.3492467422
+base,principal,0,pre_2007,3,555,21,11,35,1,nivel,credito,brier,0.03737732294,0.02560582004,0.05614098312
+base,principal,0,pre_2007,3,555,21,11,35,1,nivel,principal,auroc,0.6872659176,0.4515285129,0.7965857462
+base,principal,0,pre_2007,3,555,21,11,35,1,nivel,principal,pr_auc,0.29760229,0.03165524181,0.5270392915
+base,principal,0,pre_2007,3,555,21,11,35,1,nivel,principal,brier,0.03450898322,0.02454226429,0.05082430465
+base,principal,0,pre_2007,3,555,21,11,35,1,nivel,rf,auroc,0.6393793472,0.4279517819,0.7572642661
+base,principal,0,pre_2007,3,555,21,11,35,1,nivel,rf,pr_auc,0.07208384809,0.02669597965,0.2084805382
+base,principal,0,pre_2007,3,555,21,11,35,1,nivel,rf,brier,0.04159151556,0.02937531145,0.06070015371
+base,principal,0,pre_2007,3,555,21,11,35,1,diferenca,principal - ingenuo,auroc,0.2904851079,-0.07873101311,0.4582781261
+base,principal,0,pre_2007,3,555,21,11,35,1,diferenca,principal - ingenuo,pr_auc,0.266040114,0.001656931921,0.4788415311
+base,principal,0,pre_2007,3,555,21,11,35,1,diferenca,principal - ingenuo,brier,-0.003353869449,-0.01264770884,0.003017422837
+base,principal,0,pre_2007,3,555,21,11,35,1,diferenca,credito - ingenuo,auroc,0.3043962904,-0.037952567,0.4878719555
+base,principal,0,pre_2007,3,555,21,11,35,1,diferenca,credito - ingenuo,pr_auc,0.1074666702,0.002139985129,0.3005770475
+base,principal,0,pre_2007,3,555,21,11,35,1,diferenca,credito - ingenuo,brier,-0.0004855297292,-0.005301458645,0.003216612378
+base,principal,0,pre_2007,3,555,21,11,35,1,diferenca,principal - credito,auroc,-0.01391118245,-0.1136447628,0.05398853028
+base,principal,0,pre_2007,3,555,21,11,35,1,diferenca,principal - credito,pr_auc,0.1585734438,-0.06057118929,0.3004938079
+base,principal,0,pre_2007,3,555,21,11,35,1,diferenca,principal - credito,brier,-0.002868339719,-0.008742054457,0.002387845666
+base,principal,0,pre_2007,3,555,21,11,35,1,diferenca,rf - principal,auroc,-0.04788657036,-0.08474251477,0.02178062865
+base,principal,0,pre_2007,3,555,21,11,35,1,diferenca,rf - principal,pr_auc,-0.225518442,-0.365098262,-0.002749978433
+base,principal,0,pre_2007,3,555,21,11,35,1,diferenca,rf - principal,brier,0.007082532341,0.002602183268,0.0119249846
+base,principal,0,pre_2007,3,555,21,11,35,1,diferenca,rf - ingenuo,auroc,0.2425985375,-0.1108025353,0.408692966
+base,principal,0,pre_2007,3,555,21,11,35,1,diferenca,rf - ingenuo,pr_auc,0.04052167203,-0.002168638397,0.1555693278
+base,principal,0,pre_2007,3,555,21,11,35,1,diferenca,rf - ingenuo,brier,0.003728662892,-0.001517934071,0.007797245914
+base,principal,0,pre_2007,3,555,21,11,35,1,diferenca,rf - credito,auroc,-0.06179775281,-0.1467527336,0.02535994561
+base,principal,0,pre_2007,3,555,21,11,35,1,diferenca,rf - credito,pr_auc,-0.06694499818,-0.2106047898,0.0115601879
+base,principal,0,pre_2007,3,555,21,11,35,1,diferenca,rf - credito,brier,0.004214192622,0.000264066944,0.007955948648
+base,principal,0,pre_2007,10,555,21,11,35,0,nivel,ingenuo,auroc,0.3967808097,0.2543526049,0.5405447837
+base,principal,0,pre_2007,10,555,21,11,35,0,nivel,ingenuo,pr_auc,0.03156217606,0.02576231339,0.0603566537
+base,principal,0,pre_2007,10,555,21,11,35,0,nivel,ingenuo,brier,0.03786285267,0.02420177266,0.07300385597
+base,principal,0,pre_2007,10,555,21,11,35,0,nivel,credito,auroc,0.7011771001,0.4881510577,0.8076942952
+base,principal,0,pre_2007,10,555,21,11,35,0,nivel,credito,pr_auc,0.1390288463,0.0330037786,0.4349528208
+base,principal,0,pre_2007,10,555,21,11,35,0,nivel,credito,brier,0.03737732294,0.0264743317,0.0648354408
+base,principal,0,pre_2007,10,555,21,11,35,0,nivel,principal,auroc,0.6872659176,0.4746016799,0.7616562625
+base,principal,0,pre_2007,10,555,21,11,35,0,nivel,principal,pr_auc,0.29760229,0.03357556789,0.4800804018
+base,principal,0,pre_2007,10,555,21,11,35,0,nivel,principal,brier,0.03450898322,0.02650345724,0.05974241794
+base,principal,0,pre_2007,10,555,21,11,35,0,nivel,rf,auroc,0.6393793472,0.446125769,0.7266238345
+base,principal,0,pre_2007,10,555,21,11,35,0,nivel,rf,pr_auc,0.07208384809,0.0266963724,0.3637568825
+base,principal,0,pre_2007,10,555,21,11,35,0,nivel,rf,brier,0.04159151556,0.03110991565,0.07031175623
+base,principal,0,pre_2007,10,555,21,11,35,0,diferenca,principal - ingenuo,auroc,0.2904851079,-0.05482154328,0.4687325842
+base,principal,0,pre_2007,10,555,21,11,35,0,diferenca,principal - ingenuo,pr_auc,0.266040114,0.00283740745,0.423775588
+base,principal,0,pre_2007,10,555,21,11,35,0,diferenca,principal - ingenuo,brier,-0.003353869449,-0.01376554414,0.002805269601
+base,principal,0,pre_2007,10,555,21,11,35,0,diferenca,credito - ingenuo,auroc,0.3043962904,-0.02878991498,0.5102189134
+base,principal,0,pre_2007,10,555,21,11,35,0,diferenca,credito - ingenuo,pr_auc,0.1074666702,0.00366438993,0.377667671
+base,principal,0,pre_2007,10,555,21,11,35,0,diferenca,credito - ingenuo,brier,-0.0004855297292,-0.008277530915,0.003055406152
+base,principal,0,pre_2007,10,555,21,11,35,0,diferenca,principal - credito,auroc,-0.01391118245,-0.08228188755,0.03794353586
+base,principal,0,pre_2007,10,555,21,11,35,0,diferenca,principal - credito,pr_auc,0.1585734438,-0.08338315657,0.236117166
+base,principal,0,pre_2007,10,555,21,11,35,0,diferenca,principal - credito,brier,-0.002868339719,-0.006542414931,0.002634475407
+base,principal,0,pre_2007,10,555,21,11,35,0,diferenca,rf - principal,auroc,-0.04788657036,-0.07536480573,0.0200140253
+base,principal,0,pre_2007,10,555,21,11,35,0,diferenca,rf - principal,pr_auc,-0.225518442,-0.2939981562,-0.004280635258
+base,principal,0,pre_2007,10,555,21,11,35,0,diferenca,rf - principal,brier,0.007082532341,0.00373512056,0.01113560671
+base,principal,0,pre_2007,10,555,21,11,35,0,diferenca,rf - ingenuo,auroc,0.2425985375,-0.06448241089,0.432203224
+base,principal,0,pre_2007,10,555,21,11,35,0,diferenca,rf - ingenuo,pr_auc,0.04052167203,-0.001527093664,0.3163807753
+base,principal,0,pre_2007,10,555,21,11,35,0,diferenca,rf - ingenuo,brier,0.003728662892,-0.002879847136,0.008119298533
+base,principal,0,pre_2007,10,555,21,11,35,0,diferenca,rf - credito,auroc,-0.06179775281,-0.1405102735,0.03296099283
+base,principal,0,pre_2007,10,555,21,11,35,0,diferenca,rf - credito,pr_auc,-0.06694499818,-0.2722984411,0.1015981462
+base,principal,0,pre_2007,10,555,21,11,35,0,diferenca,rf - credito,brier,0.004214192622,0.0005610314135,0.009243477019
+base,principal,1,todas,5,732,47,24,49,0,nivel,ingenuo,auroc,0.1674328312,0.0826856527,0.4137743933
+base,principal,1,todas,5,732,47,24,49,0,nivel,ingenuo,pr_auc,0.04086395506,0.02112413844,0.0915820247
+base,principal,1,todas,5,732,47,24,49,0,nivel,ingenuo,brier,0.0608622581,0.02683520002,0.1213315444
+base,principal,1,todas,5,732,47,24,49,0,nivel,credito,auroc,0.6997981053,0.5949671808,0.7796307773
+base,principal,1,todas,5,732,47,24,49,0,nivel,credito,pr_auc,0.2332149407,0.06798943197,0.3798401701
+base,principal,1,todas,5,732,47,24,49,0,nivel,credito,brier,0.05623265442,0.02808579294,0.1068600237
+base,principal,1,todas,5,732,47,24,49,0,nivel,principal,auroc,0.7160739245,0.6049318554,0.8014888606
+base,principal,1,todas,5,732,47,24,49,0,nivel,principal,pr_auc,0.2902442574,0.1001367489,0.4386707099
+base,principal,1,todas,5,732,47,24,49,0,nivel,principal,brier,0.05459140763,0.02559253558,0.1077023493
+base,principal,1,todas,5,732,47,24,49,0,nivel,rf,auroc,0.704550396,0.5695980544,0.7749197433
+base,principal,1,todas,5,732,47,24,49,0,nivel,rf,pr_auc,0.1168065826,0.04818636687,0.2564258947
+base,principal,1,todas,5,732,47,24,49,0,nivel,rf,brier,0.06016619936,0.03046969119,0.1127229727
+base,principal,1,todas,5,732,47,24,49,0,diferenca,principal - ingenuo,auroc,0.5486410933,0.2285129032,0.6585453507
+base,principal,1,todas,5,732,47,24,49,0,diferenca,principal - ingenuo,pr_auc,0.2493803024,0.07766077663,0.387676204
+base,principal,1,todas,5,732,47,24,49,0,diferenca,principal - ingenuo,brier,-0.006270850473,-0.01501384129,0.0001478182243
+base,principal,1,todas,5,732,47,24,49,0,diferenca,credito - ingenuo,auroc,0.5323652741,0.2262624045,0.6120173325
+base,principal,1,todas,5,732,47,24,49,0,diferenca,credito - ingenuo,pr_auc,0.1923509857,0.04363804995,0.3017987095
+base,principal,1,todas,5,732,47,24,49,0,diferenca,credito - ingenuo,brier,-0.004629603679,-0.01449153111,0.001895404222
+base,principal,1,todas,5,732,47,24,49,0,diferenca,principal - credito,auroc,0.01627581923,-0.04891844743,0.08095844092
+base,principal,1,todas,5,732,47,24,49,0,diferenca,principal - credito,pr_auc,0.0570293167,-0.04643059919,0.2207916046
+base,principal,1,todas,5,732,47,24,49,0,diferenca,principal - credito,brier,-0.001641246794,-0.006269060071,0.003392576583
+base,principal,1,todas,5,732,47,24,49,0,diferenca,rf - principal,auroc,-0.0115235285,-0.08138797023,0.03333971219
+base,principal,1,todas,5,732,47,24,49,0,diferenca,rf - principal,pr_auc,-0.1734376748,-0.2750918533,-0.0432887022
+base,principal,1,todas,5,732,47,24,49,0,diferenca,rf - principal,brier,0.005574791729,0.001928453967,0.009301370618
+base,principal,1,todas,5,732,47,24,49,0,diferenca,rf - ingenuo,auroc,0.5371175648,0.1851789961,0.6603278813
+base,principal,1,todas,5,732,47,24,49,0,diferenca,rf - ingenuo,pr_auc,0.07594262756,0.02225415895,0.1735339351
+base,principal,1,todas,5,732,47,24,49,0,diferenca,rf - ingenuo,brier,-0.0006960587446,-0.008422924854,0.004826436759
+base,principal,1,todas,5,732,47,24,49,0,diferenca,rf - credito,auroc,0.004752290728,-0.08650628696,0.0820918154
+base,principal,1,todas,5,732,47,24,49,0,diferenca,rf - credito,pr_auc,-0.1164083581,-0.1950400267,0.0005920206074
+base,principal,1,todas,5,732,47,24,49,0,diferenca,rf - credito,brier,0.003933544934,-0.0002162974331,0.008453244302
+base,principal,1,sem_2007_08,5,683,21,11,46,0,nivel,ingenuo,auroc,0.3441591138,0.2302988126,0.5848919961
+base,principal,1,sem_2007_08,5,683,21,11,46,0,nivel,ingenuo,pr_auc,0.02367215359,0.01432235592,0.04757094673
+base,principal,1,sem_2007_08,5,683,21,11,46,0,nivel,ingenuo,brier,0.03193071937,0.01668079415,0.05485706101
+base,principal,1,sem_2007_08,5,683,21,11,46,0,nivel,credito,auroc,0.7175226586,0.4237691818,0.817309741
+base,principal,1,sem_2007_08,5,683,21,11,46,0,nivel,credito,pr_auc,0.1165836507,0.01590784033,0.3156003649
+base,principal,1,sem_2007_08,5,683,21,11,46,0,nivel,credito,brier,0.03167247929,0.01980052532,0.05046509164
+base,principal,1,sem_2007_08,5,683,21,11,46,0,nivel,principal,auroc,0.7324126025,0.4647236913,0.8436963615
+base,principal,1,sem_2007_08,5,683,21,11,46,0,nivel,principal,pr_auc,0.2709925304,0.02045914795,0.496688322
+base,principal,1,sem_2007_08,5,683,21,11,46,0,nivel,principal,brier,0.02870236569,0.01728434588,0.04611148435
+base,principal,1,sem_2007_08,5,683,21,11,46,0,nivel,rf,auroc,0.6665228025,0.3834148098,0.7910500039
+base,principal,1,sem_2007_08,5,683,21,11,46,0,nivel,rf,pr_auc,0.0663931146,0.01803810458,0.1979570754
+base,principal,1,sem_2007_08,5,683,21,11,46,0,nivel,rf,brier,0.03489913006,0.02166081289,0.05446994883
+base,principal,1,sem_2007_08,5,683,21,11,46,0,diferenca,principal - ingenuo,auroc,0.3882534887,-0.07693637148,0.5707817321
+base,principal,1,sem_2007_08,5,683,21,11,46,0,diferenca,principal - ingenuo,pr_auc,0.2473203768,0.0001335939149,0.4508567949
+base,principal,1,sem_2007_08,5,683,21,11,46,0,diferenca,principal - ingenuo,brier,-0.003228353685,-0.01037250732,0.002406923979
+base,principal,1,sem_2007_08,5,683,21,11,46,0,diferenca,credito - ingenuo,auroc,0.3733635448,-0.1160873513,0.5480954323
+base,principal,1,sem_2007_08,5,683,21,11,46,0,diferenca,credito - ingenuo,pr_auc,0.09291149715,-0.003211688395,0.2712445565
+base,principal,1,sem_2007_08,5,683,21,11,46,0,diferenca,credito - ingenuo,brier,-0.0002582400879,-0.004928991636,0.003988551055
+base,principal,1,sem_2007_08,5,683,21,11,46,0,diferenca,principal - credito,auroc,0.01488994389,-0.05223177744,0.1050250675
+base,principal,1,sem_2007_08,5,683,21,11,46,0,diferenca,principal - credito,pr_auc,0.1544088796,-0.02666612847,0.2950445996
+base,principal,1,sem_2007_08,5,683,21,11,46,0,diferenca,principal - credito,brier,-0.002970113597,-0.007224928302,0.001205771599
+base,principal,1,sem_2007_08,5,683,21,11,46,0,diferenca,rf - principal,auroc,-0.06588980003,-0.1400860931,-0.0009879743251
+base,principal,1,sem_2007_08,5,683,21,11,46,0,diferenca,rf - principal,pr_auc,-0.2045994158,-0.3315948984,-0.001969726434
+base,principal,1,sem_2007_08,5,683,21,11,46,0,diferenca,rf - principal,brier,0.006196764367,0.002628167284,0.0100789563
+base,principal,1,sem_2007_08,5,683,21,11,46,0,diferenca,rf - ingenuo,auroc,0.3223636887,-0.1355444908,0.5038798024
+base,principal,1,sem_2007_08,5,683,21,11,46,0,diferenca,rf - ingenuo,pr_auc,0.04272096101,-0.00138660521,0.1536367582
+base,principal,1,sem_2007_08,5,683,21,11,46,0,diferenca,rf - ingenuo,brier,0.002968410682,-0.001663879642,0.007134700835
+base,principal,1,sem_2007_08,5,683,21,11,46,0,diferenca,rf - credito,auroc,-0.05099985614,-0.1266595247,0.04630954107
+base,principal,1,sem_2007_08,5,683,21,11,46,0,diferenca,rf - credito,pr_auc,-0.05019053614,-0.1779941769,0.01810281488
+base,principal,1,sem_2007_08,5,683,21,11,46,0,diferenca,rf - credito,brier,0.00322665077,-0.0005938985853,0.007045758102
+base,principal,1,pre_2007,5,555,21,11,35,0,nivel,ingenuo,auroc,0.3967808097,0.2605941763,0.5805141376
+base,principal,1,pre_2007,5,555,21,11,35,0,nivel,ingenuo,pr_auc,0.03156217606,0.02338153349,0.05787623173
+base,principal,1,pre_2007,5,555,21,11,35,0,nivel,ingenuo,brier,0.03786285267,0.02184216415,0.06629463838
+base,principal,1,pre_2007,5,555,21,11,35,0,nivel,credito,auroc,0.7011771001,0.4222202885,0.8066830998
+base,principal,1,pre_2007,5,555,21,11,35,0,nivel,credito,pr_auc,0.1390288463,0.02221192232,0.3874523309
+base,principal,1,pre_2007,5,555,21,11,35,0,nivel,credito,brier,0.03737732294,0.02537145209,0.06013537647
+base,principal,1,pre_2007,5,555,21,11,35,0,nivel,principal,auroc,0.6872659176,0.408891424,0.7967042464
+base,principal,1,pre_2007,5,555,21,11,35,0,nivel,principal,pr_auc,0.29760229,0.02322464195,0.5118410854
+base,principal,1,pre_2007,5,555,21,11,35,0,nivel,principal,brier,0.03450898322,0.0237146815,0.05470381472
+base,principal,1,pre_2007,5,555,21,11,35,0,nivel,rf,auroc,0.63964687,0.3868951766,0.7594754531
+base,principal,1,pre_2007,5,555,21,11,35,0,nivel,rf,pr_auc,0.07470012288,0.02201255436,0.2691110075
+base,principal,1,pre_2007,5,555,21,11,35,0,nivel,rf,brier,0.04164162405,0.02885020148,0.06464639123
+base,principal,1,pre_2007,5,555,21,11,35,0,diferenca,principal - ingenuo,auroc,0.2904851079,-0.1419244562,0.4745771147
+base,principal,1,pre_2007,5,555,21,11,35,0,diferenca,principal - ingenuo,pr_auc,0.266040114,-0.00536113107,0.4589965206
+base,principal,1,pre_2007,5,555,21,11,35,0,diferenca,principal - ingenuo,brier,-0.003353869449,-0.01266711279,0.003005480262
+base,principal,1,pre_2007,5,555,21,11,35,0,diferenca,credito - ingenuo,auroc,0.3043962904,-0.1314393939,0.503758809
+base,principal,1,pre_2007,5,555,21,11,35,0,diferenca,credito - ingenuo,pr_auc,0.1074666702,-0.007112494417,0.3396949534
+base,principal,1,pre_2007,5,555,21,11,35,0,diferenca,credito - ingenuo,brier,-0.0004855297292,-0.006625697552,0.004175263866
+base,principal,1,pre_2007,5,555,21,11,35,0,diferenca,principal - credito,auroc,-0.01391118245,-0.08455831899,0.05704488601
+base,principal,1,pre_2007,5,555,21,11,35,0,diferenca,principal - credito,pr_auc,0.1585734438,-0.06116606665,0.2949650124
+base,principal,1,pre_2007,5,555,21,11,35,0,diferenca,principal - credito,brier,-0.002868339719,-0.008095595232,0.002345986568
+base,principal,1,pre_2007,5,555,21,11,35,0,diferenca,rf - principal,auroc,-0.04761904762,-0.08492630385,0.02516474139
+base,principal,1,pre_2007,5,555,21,11,35,0,diferenca,rf - principal,pr_auc,-0.2229021672,-0.3315701806,-0.0008899231582
+base,principal,1,pre_2007,5,555,21,11,35,0,diferenca,rf - principal,brier,0.00713264083,0.002694929657,0.01144286953
+base,principal,1,pre_2007,5,555,21,11,35,0,diferenca,rf - ingenuo,auroc,0.2428660603,-0.1547665986,0.4314341961
+base,principal,1,pre_2007,5,555,21,11,35,0,diferenca,rf - ingenuo,pr_auc,0.04313794682,-0.00552223859,0.2174522992
+base,principal,1,pre_2007,5,555,21,11,35,0,diferenca,rf - ingenuo,brier,0.003778771382,-0.002055986592,0.007979432299
+base,principal,1,pre_2007,5,555,21,11,35,0,diferenca,rf - credito,auroc,-0.06153023007,-0.1289894006,0.04276052026
+base,principal,1,pre_2007,5,555,21,11,35,0,diferenca,rf - credito,pr_auc,-0.06432872339,-0.2388538154,0.04331792786
+base,principal,1,pre_2007,5,555,21,11,35,0,diferenca,rf - credito,brier,0.004264301111,8.562587967e-05,0.008242958677
+base,principal,2,todas,5,732,47,24,49,0,nivel,ingenuo,auroc,0.1674328312,0.0826856527,0.4137743933
+base,principal,2,todas,5,732,47,24,49,0,nivel,ingenuo,pr_auc,0.04086395506,0.02112413844,0.0915820247
+base,principal,2,todas,5,732,47,24,49,0,nivel,ingenuo,brier,0.0608622581,0.02683520002,0.1213315444
+base,principal,2,todas,5,732,47,24,49,0,nivel,credito,auroc,0.6997981053,0.5949671808,0.7796307773
+base,principal,2,todas,5,732,47,24,49,0,nivel,credito,pr_auc,0.2332149407,0.06798943197,0.3798401701
+base,principal,2,todas,5,732,47,24,49,0,nivel,credito,brier,0.05623265442,0.02808579294,0.1068600237
+base,principal,2,todas,5,732,47,24,49,0,nivel,principal,auroc,0.7160739245,0.6049318554,0.8014888606
+base,principal,2,todas,5,732,47,24,49,0,nivel,principal,pr_auc,0.2902442574,0.1001367489,0.4386707099
+base,principal,2,todas,5,732,47,24,49,0,nivel,principal,brier,0.05459140763,0.02559253558,0.1077023493
+base,principal,2,todas,5,732,47,24,49,0,nivel,rf,auroc,0.710001553,0.5752590213,0.7775849567
+base,principal,2,todas,5,732,47,24,49,0,nivel,rf,pr_auc,0.1202221598,0.04995951727,0.2579716034
+base,principal,2,todas,5,732,47,24,49,0,nivel,rf,brier,0.05998884152,0.03021553037,0.1127424852
+base,principal,2,todas,5,732,47,24,49,0,diferenca,principal - ingenuo,auroc,0.5486410933,0.2285129032,0.6585453507
+base,principal,2,todas,5,732,47,24,49,0,diferenca,principal - ingenuo,pr_auc,0.2493803024,0.07766077663,0.387676204
+base,principal,2,todas,5,732,47,24,49,0,diferenca,principal - ingenuo,brier,-0.006270850473,-0.01501384129,0.0001478182243
+base,principal,2,todas,5,732,47,24,49,0,diferenca,credito - ingenuo,auroc,0.5323652741,0.2262624045,0.6120173325
+base,principal,2,todas,5,732,47,24,49,0,diferenca,credito - ingenuo,pr_auc,0.1923509857,0.04363804995,0.3017987095
+base,principal,2,todas,5,732,47,24,49,0,diferenca,credito - ingenuo,brier,-0.004629603679,-0.01449153111,0.001895404222
+base,principal,2,todas,5,732,47,24,49,0,diferenca,principal - credito,auroc,0.01627581923,-0.04891844743,0.08095844092
+base,principal,2,todas,5,732,47,24,49,0,diferenca,principal - credito,pr_auc,0.0570293167,-0.04643059919,0.2207916046
+base,principal,2,todas,5,732,47,24,49,0,diferenca,principal - credito,brier,-0.001641246794,-0.006269060071,0.003392576583
+base,principal,2,todas,5,732,47,24,49,0,diferenca,rf - principal,auroc,-0.006072371486,-0.07899230607,0.03839936461
+base,principal,2,todas,5,732,47,24,49,0,diferenca,rf - principal,pr_auc,-0.1700220976,-0.2723011262,-0.04042407635
+base,principal,2,todas,5,732,47,24,49,0,diferenca,rf - principal,brier,0.005397433886,0.001848917182,0.009262357805
+base,principal,2,todas,5,732,47,24,49,0,diferenca,rf - ingenuo,auroc,0.5425687219,0.1978092598,0.662925381
+base,principal,2,todas,5,732,47,24,49,0,diferenca,rf - ingenuo,pr_auc,0.07935820477,0.0250977029,0.1761411585
+base,principal,2,todas,5,732,47,24,49,0,diferenca,rf - ingenuo,brier,-0.0008734165872,-0.008347654746,0.004708945817
+base,principal,2,todas,5,732,47,24,49,0,diferenca,rf - credito,auroc,0.01020344774,-0.08015796833,0.08619259511
+base,principal,2,todas,5,732,47,24,49,0,diferenca,rf - credito,pr_auc,-0.1129927809,-0.1941661591,0.001401218472
+base,principal,2,todas,5,732,47,24,49,0,diferenca,rf - credito,brier,0.003756187092,-0.0003704050583,0.008519624125
+base,principal,2,sem_2007_08,5,683,21,11,46,0,nivel,ingenuo,auroc,0.3441591138,0.2302988126,0.5848919961
+base,principal,2,sem_2007_08,5,683,21,11,46,0,nivel,ingenuo,pr_auc,0.02367215359,0.01432235592,0.04757094673
+base,principal,2,sem_2007_08,5,683,21,11,46,0,nivel,ingenuo,brier,0.03193071937,0.01668079415,0.05485706101
+base,principal,2,sem_2007_08,5,683,21,11,46,0,nivel,credito,auroc,0.7175226586,0.4237691818,0.817309741
+base,principal,2,sem_2007_08,5,683,21,11,46,0,nivel,credito,pr_auc,0.1165836507,0.01590784033,0.3156003649
+base,principal,2,sem_2007_08,5,683,21,11,46,0,nivel,credito,brier,0.03167247929,0.01980052532,0.05046509164
+base,principal,2,sem_2007_08,5,683,21,11,46,0,nivel,principal,auroc,0.7324126025,0.4647236913,0.8436963615
+base,principal,2,sem_2007_08,5,683,21,11,46,0,nivel,principal,pr_auc,0.2709925304,0.02045914795,0.496688322
+base,principal,2,sem_2007_08,5,683,21,11,46,0,nivel,principal,brier,0.02870236569,0.01728434588,0.04611148435
+base,principal,2,sem_2007_08,5,683,21,11,46,0,nivel,rf,auroc,0.6730326572,0.3923387313,0.7947828098
+base,principal,2,sem_2007_08,5,683,21,11,46,0,nivel,rf,pr_auc,0.06947235754,0.0193166466,0.1972365776
+base,principal,2,sem_2007_08,5,683,21,11,46,0,nivel,rf,brier,0.03466972757,0.02149258285,0.0543807232
+base,principal,2,sem_2007_08,5,683,21,11,46,0,diferenca,principal - ingenuo,auroc,0.3882534887,-0.07693637148,0.5707817321
+base,principal,2,sem_2007_08,5,683,21,11,46,0,diferenca,principal - ingenuo,pr_auc,0.2473203768,0.0001335939149,0.4508567949
+base,principal,2,sem_2007_08,5,683,21,11,46,0,diferenca,principal - ingenuo,brier,-0.003228353685,-0.01037250732,0.002406923979
+base,principal,2,sem_2007_08,5,683,21,11,46,0,diferenca,credito - ingenuo,auroc,0.3733635448,-0.1160873513,0.5480954323
+base,principal,2,sem_2007_08,5,683,21,11,46,0,diferenca,credito - ingenuo,pr_auc,0.09291149715,-0.003211688395,0.2712445565
+base,principal,2,sem_2007_08,5,683,21,11,46,0,diferenca,credito - ingenuo,brier,-0.0002582400879,-0.004928991636,0.003988551055
+base,principal,2,sem_2007_08,5,683,21,11,46,0,diferenca,principal - credito,auroc,0.01488994389,-0.05223177744,0.1050250675
+base,principal,2,sem_2007_08,5,683,21,11,46,0,diferenca,principal - credito,pr_auc,0.1544088796,-0.02666612847,0.2950445996
+base,principal,2,sem_2007_08,5,683,21,11,46,0,diferenca,principal - credito,brier,-0.002970113597,-0.007224928302,0.001205771599
+base,principal,2,sem_2007_08,5,683,21,11,46,0,diferenca,rf - principal,auroc,-0.05937994533,-0.1361383271,0.008282461014
+base,principal,2,sem_2007_08,5,683,21,11,46,0,diferenca,rf - principal,pr_auc,-0.2015201728,-0.3300868226,-0.0005117773529
+base,principal,2,sem_2007_08,5,683,21,11,46,0,diferenca,rf - principal,brier,0.005967361884,0.002464986827,0.01002877181
+base,principal,2,sem_2007_08,5,683,21,11,46,0,diferenca,rf - ingenuo,auroc,0.3288735434,-0.12898431,0.504641315
+base,principal,2,sem_2007_08,5,683,21,11,46,0,diferenca,rf - ingenuo,pr_auc,0.04580020395,-0.0002455544364,0.1541240707
+base,principal,2,sem_2007_08,5,683,21,11,46,0,diferenca,rf - ingenuo,brier,0.002739008199,-0.001710539157,0.007005094516
+base,principal,2,sem_2007_08,5,683,21,11,46,0,diferenca,rf - credito,auroc,-0.04449000144,-0.1189232425,0.05260211085
+base,principal,2,sem_2007_08,5,683,21,11,46,0,diferenca,rf - credito,pr_auc,-0.0471112932,-0.1764280793,0.02046495152
+base,principal,2,sem_2007_08,5,683,21,11,46,0,diferenca,rf - credito,brier,0.002997248287,-0.0008063291044,0.006931293158
+base,principal,2,pre_2007,5,555,21,11,35,0,nivel,ingenuo,auroc,0.3967808097,0.2605941763,0.5805141376
+base,principal,2,pre_2007,5,555,21,11,35,0,nivel,ingenuo,pr_auc,0.03156217606,0.02338153349,0.05787623173
+base,principal,2,pre_2007,5,555,21,11,35,0,nivel,ingenuo,brier,0.03786285267,0.02184216415,0.06629463838
+base,principal,2,pre_2007,5,555,21,11,35,0,nivel,credito,auroc,0.7011771001,0.4222202885,0.8066830998
+base,principal,2,pre_2007,5,555,21,11,35,0,nivel,credito,pr_auc,0.1390288463,0.02221192232,0.3874523309
+base,principal,2,pre_2007,5,555,21,11,35,0,nivel,credito,brier,0.03737732294,0.02537145209,0.06013537647
+base,principal,2,pre_2007,5,555,21,11,35,0,nivel,principal,auroc,0.6872659176,0.408891424,0.7967042464
+base,principal,2,pre_2007,5,555,21,11,35,0,nivel,principal,pr_auc,0.29760229,0.02322464195,0.5118410854
+base,principal,2,pre_2007,5,555,21,11,35,0,nivel,principal,brier,0.03450898322,0.0237146815,0.05470381472
+base,principal,2,pre_2007,5,555,21,11,35,0,nivel,rf,auroc,0.6473604423,0.3940353864,0.7623426254
+base,principal,2,pre_2007,5,555,21,11,35,0,nivel,rf,pr_auc,0.0787357189,0.02346186578,0.2596924108
+base,principal,2,pre_2007,5,555,21,11,35,0,nivel,rf,brier,0.04136574933,0.02862569379,0.06459084931
+base,principal,2,pre_2007,5,555,21,11,35,0,diferenca,principal - ingenuo,auroc,0.2904851079,-0.1419244562,0.4745771147
+base,principal,2,pre_2007,5,555,21,11,35,0,diferenca,principal - ingenuo,pr_auc,0.266040114,-0.00536113107,0.4589965206
+base,principal,2,pre_2007,5,555,21,11,35,0,diferenca,principal - ingenuo,brier,-0.003353869449,-0.01266711279,0.003005480262
+base,principal,2,pre_2007,5,555,21,11,35,0,diferenca,credito - ingenuo,auroc,0.3043962904,-0.1314393939,0.503758809
+base,principal,2,pre_2007,5,555,21,11,35,0,diferenca,credito - ingenuo,pr_auc,0.1074666702,-0.007112494417,0.3396949534
+base,principal,2,pre_2007,5,555,21,11,35,0,diferenca,credito - ingenuo,brier,-0.0004855297292,-0.006625697552,0.004175263866
+base,principal,2,pre_2007,5,555,21,11,35,0,diferenca,principal - credito,auroc,-0.01391118245,-0.08455831899,0.05704488601
+base,principal,2,pre_2007,5,555,21,11,35,0,diferenca,principal - credito,pr_auc,0.1585734438,-0.06116606665,0.2949650124
+base,principal,2,pre_2007,5,555,21,11,35,0,diferenca,principal - credito,brier,-0.002868339719,-0.008095595232,0.002345986568
+base,principal,2,pre_2007,5,555,21,11,35,0,diferenca,rf - principal,auroc,-0.0399054753,-0.07930991495,0.03605839628
+base,principal,2,pre_2007,5,555,21,11,35,0,diferenca,rf - principal,pr_auc,-0.2188665711,-0.3292029001,0.0007071633053
+base,principal,2,pre_2007,5,555,21,11,35,0,diferenca,rf - principal,brier,0.006856766104,0.002519125706,0.01142750193
+base,principal,2,pre_2007,5,555,21,11,35,0,diferenca,rf - ingenuo,auroc,0.2505796326,-0.1410091943,0.4363331462
+base,principal,2,pre_2007,5,555,21,11,35,0,diferenca,rf - ingenuo,pr_auc,0.04717354284,-0.003867075198,0.2079569697
+base,principal,2,pre_2007,5,555,21,11,35,0,diferenca,rf - ingenuo,brier,0.003502896655,-0.002140948968,0.007907469705
+base,principal,2,pre_2007,5,555,21,11,35,0,diferenca,rf - credito,auroc,-0.05381665775,-0.1209337092,0.05055076028
+base,principal,2,pre_2007,5,555,21,11,35,0,diferenca,rf - credito,pr_auc,-0.06029312737,-0.23841661,0.0381332452
+base,principal,2,pre_2007,5,555,21,11,35,0,diferenca,rf - credito,brier,0.003988426384,-0.0001078591766,0.008192981508
+base,principal,3,todas,5,732,47,24,49,0,nivel,ingenuo,auroc,0.1674328312,0.0826856527,0.4137743933
+base,principal,3,todas,5,732,47,24,49,0,nivel,ingenuo,pr_auc,0.04086395506,0.02112413844,0.0915820247
+base,principal,3,todas,5,732,47,24,49,0,nivel,ingenuo,brier,0.0608622581,0.02683520002,0.1213315444
+base,principal,3,todas,5,732,47,24,49,0,nivel,credito,auroc,0.6997981053,0.5949671808,0.7796307773
+base,principal,3,todas,5,732,47,24,49,0,nivel,credito,pr_auc,0.2332149407,0.06798943197,0.3798401701
+base,principal,3,todas,5,732,47,24,49,0,nivel,credito,brier,0.05623265442,0.02808579294,0.1068600237
+base,principal,3,todas,5,732,47,24,49,0,nivel,principal,auroc,0.7160739245,0.6049318554,0.8014888606
+base,principal,3,todas,5,732,47,24,49,0,nivel,principal,pr_auc,0.2902442574,0.1001367489,0.4386707099
+base,principal,3,todas,5,732,47,24,49,0,nivel,principal,brier,0.05459140763,0.02559253558,0.1077023493
+base,principal,3,todas,5,732,47,24,49,0,nivel,rf,auroc,0.7053269141,0.5735384841,0.7732417825
+base,principal,3,todas,5,732,47,24,49,0,nivel,rf,pr_auc,0.117945886,0.04704291196,0.2557992814
+base,principal,3,todas,5,732,47,24,49,0,nivel,rf,brier,0.06012286952,0.03055868448,0.1127663192
+base,principal,3,todas,5,732,47,24,49,0,diferenca,principal - ingenuo,auroc,0.5486410933,0.2285129032,0.6585453507
+base,principal,3,todas,5,732,47,24,49,0,diferenca,principal - ingenuo,pr_auc,0.2493803024,0.07766077663,0.387676204
+base,principal,3,todas,5,732,47,24,49,0,diferenca,principal - ingenuo,brier,-0.006270850473,-0.01501384129,0.0001478182243
+base,principal,3,todas,5,732,47,24,49,0,diferenca,credito - ingenuo,auroc,0.5323652741,0.2262624045,0.6120173325
+base,principal,3,todas,5,732,47,24,49,0,diferenca,credito - ingenuo,pr_auc,0.1923509857,0.04363804995,0.3017987095
+base,principal,3,todas,5,732,47,24,49,0,diferenca,credito - ingenuo,brier,-0.004629603679,-0.01449153111,0.001895404222
+base,principal,3,todas,5,732,47,24,49,0,diferenca,principal - credito,auroc,0.01627581923,-0.04891844743,0.08095844092
+base,principal,3,todas,5,732,47,24,49,0,diferenca,principal - credito,pr_auc,0.0570293167,-0.04643059919,0.2207916046
+base,principal,3,todas,5,732,47,24,49,0,diferenca,principal - credito,brier,-0.001641246794,-0.006269060071,0.003392576583
+base,principal,3,todas,5,732,47,24,49,0,diferenca,rf - principal,auroc,-0.01074701041,-0.08172218714,0.03311489367
+base,principal,3,todas,5,732,47,24,49,0,diferenca,rf - principal,pr_auc,-0.1722983715,-0.2776145995,-0.0429629602
+base,principal,3,todas,5,732,47,24,49,0,diferenca,rf - principal,brier,0.005531461892,0.001894458371,0.009337514953
+base,principal,3,todas,5,732,47,24,49,0,diferenca,rf - ingenuo,auroc,0.5378940829,0.1844114606,0.6589008698
+base,principal,3,todas,5,732,47,24,49,0,diferenca,rf - ingenuo,pr_auc,0.07708193089,0.02174591517,0.1736972635
+base,principal,3,todas,5,732,47,24,49,0,diferenca,rf - ingenuo,brier,-0.0007393885809,-0.008477665926,0.004777601746
+base,principal,3,todas,5,732,47,24,49,0,diferenca,rf - credito,auroc,0.005528808821,-0.08579219391,0.08131329559
+base,principal,3,todas,5,732,47,24,49,0,diferenca,rf - credito,pr_auc,-0.1152690548,-0.1950585374,-0.0006081777364
+base,principal,3,todas,5,732,47,24,49,0,diferenca,rf - credito,brier,0.003890215098,-0.0002587331663,0.008449144952
+base,principal,3,sem_2007_08,5,683,21,11,46,0,nivel,ingenuo,auroc,0.3441591138,0.2302988126,0.5848919961
+base,principal,3,sem_2007_08,5,683,21,11,46,0,nivel,ingenuo,pr_auc,0.02367215359,0.01432235592,0.04757094673
+base,principal,3,sem_2007_08,5,683,21,11,46,0,nivel,ingenuo,brier,0.03193071937,0.01668079415,0.05485706101
+base,principal,3,sem_2007_08,5,683,21,11,46,0,nivel,credito,auroc,0.7175226586,0.4237691818,0.817309741
+base,principal,3,sem_2007_08,5,683,21,11,46,0,nivel,credito,pr_auc,0.1165836507,0.01590784033,0.3156003649
+base,principal,3,sem_2007_08,5,683,21,11,46,0,nivel,credito,brier,0.03167247929,0.01980052532,0.05046509164
+base,principal,3,sem_2007_08,5,683,21,11,46,0,nivel,principal,auroc,0.7324126025,0.4647236913,0.8436963615
+base,principal,3,sem_2007_08,5,683,21,11,46,0,nivel,principal,pr_auc,0.2709925304,0.02045914795,0.496688322
+base,principal,3,sem_2007_08,5,683,21,11,46,0,nivel,principal,brier,0.02870236569,0.01728434588,0.04611148435
+base,principal,3,sem_2007_08,5,683,21,11,46,0,nivel,rf,auroc,0.6659473457,0.3875808046,0.7873087664
+base,principal,3,sem_2007_08,5,683,21,11,46,0,nivel,rf,pr_auc,0.06560276999,0.01692134997,0.192827762
+base,principal,3,sem_2007_08,5,683,21,11,46,0,nivel,rf,brier,0.03489724344,0.02171057937,0.05451915638
+base,principal,3,sem_2007_08,5,683,21,11,46,0,diferenca,principal - ingenuo,auroc,0.3882534887,-0.07693637148,0.5707817321
+base,principal,3,sem_2007_08,5,683,21,11,46,0,diferenca,principal - ingenuo,pr_auc,0.2473203768,0.0001335939149,0.4508567949
+base,principal,3,sem_2007_08,5,683,21,11,46,0,diferenca,principal - ingenuo,brier,-0.003228353685,-0.01037250732,0.002406923979
+base,principal,3,sem_2007_08,5,683,21,11,46,0,diferenca,credito - ingenuo,auroc,0.3733635448,-0.1160873513,0.5480954323
+base,principal,3,sem_2007_08,5,683,21,11,46,0,diferenca,credito - ingenuo,pr_auc,0.09291149715,-0.003211688395,0.2712445565
+base,principal,3,sem_2007_08,5,683,21,11,46,0,diferenca,credito - ingenuo,brier,-0.0002582400879,-0.004928991636,0.003988551055
+base,principal,3,sem_2007_08,5,683,21,11,46,0,diferenca,principal - credito,auroc,0.01488994389,-0.05223177744,0.1050250675
+base,principal,3,sem_2007_08,5,683,21,11,46,0,diferenca,principal - credito,pr_auc,0.1544088796,-0.02666612847,0.2950445996
+base,principal,3,sem_2007_08,5,683,21,11,46,0,diferenca,principal - credito,brier,-0.002970113597,-0.007224928302,0.001205771599
+base,principal,3,sem_2007_08,5,683,21,11,46,0,diferenca,rf - principal,auroc,-0.0664652568,-0.1386729426,-0.002041247753
+base,principal,3,sem_2007_08,5,683,21,11,46,0,diferenca,rf - principal,pr_auc,-0.2053897604,-0.3329781889,-0.00251362313
+base,principal,3,sem_2007_08,5,683,21,11,46,0,diferenca,rf - principal,brier,0.006194877753,0.002648868228,0.01023371322
+base,principal,3,sem_2007_08,5,683,21,11,46,0,diferenca,rf - ingenuo,auroc,0.3217882319,-0.1298328679,0.5028796696
+base,principal,3,sem_2007_08,5,683,21,11,46,0,diferenca,rf - ingenuo,pr_auc,0.04193061641,-0.002277822432,0.1490495718
+base,principal,3,sem_2007_08,5,683,21,11,46,0,diferenca,rf - ingenuo,brier,0.002966524068,-0.001544740709,0.007192456198
+base,principal,3,sem_2007_08,5,683,21,11,46,0,diferenca,rf - credito,auroc,-0.0515753129,-0.1242221036,0.04464235134
+base,principal,3,sem_2007_08,5,683,21,11,46,0,diferenca,rf - credito,pr_auc,-0.05098088075,-0.1798965175,0.01441261706
+base,principal,3,sem_2007_08,5,683,21,11,46,0,diferenca,rf - credito,brier,0.003224764156,-0.000575494464,0.007101674625
+base,principal,3,pre_2007,5,555,21,11,35,0,nivel,ingenuo,auroc,0.3967808097,0.2605941763,0.5805141376
+base,principal,3,pre_2007,5,555,21,11,35,0,nivel,ingenuo,pr_auc,0.03156217606,0.02338153349,0.05787623173
+base,principal,3,pre_2007,5,555,21,11,35,0,nivel,ingenuo,brier,0.03786285267,0.02184216415,0.06629463838
+base,principal,3,pre_2007,5,555,21,11,35,0,nivel,credito,auroc,0.7011771001,0.4222202885,0.8066830998
+base,principal,3,pre_2007,5,555,21,11,35,0,nivel,credito,pr_auc,0.1390288463,0.02221192232,0.3874523309
+base,principal,3,pre_2007,5,555,21,11,35,0,nivel,credito,brier,0.03737732294,0.02537145209,0.06013537647
+base,principal,3,pre_2007,5,555,21,11,35,0,nivel,principal,auroc,0.6872659176,0.408891424,0.7967042464
+base,principal,3,pre_2007,5,555,21,11,35,0,nivel,principal,pr_auc,0.29760229,0.02322464195,0.5118410854
+base,principal,3,pre_2007,5,555,21,11,35,0,nivel,principal,brier,0.03450898322,0.0237146815,0.05470381472
+base,principal,3,pre_2007,5,555,21,11,35,0,nivel,rf,auroc,0.639290173,0.388147607,0.7538097771
+base,principal,3,pre_2007,5,555,21,11,35,0,nivel,rf,pr_auc,0.07389825353,0.02144533449,0.2532580544
+base,principal,3,pre_2007,5,555,21,11,35,0,nivel,rf,brier,0.04160531344,0.02885651766,0.06463828145
+base,principal,3,pre_2007,5,555,21,11,35,0,diferenca,principal - ingenuo,auroc,0.2904851079,-0.1419244562,0.4745771147
+base,principal,3,pre_2007,5,555,21,11,35,0,diferenca,principal - ingenuo,pr_auc,0.266040114,-0.00536113107,0.4589965206
+base,principal,3,pre_2007,5,555,21,11,35,0,diferenca,principal - ingenuo,brier,-0.003353869449,-0.01266711279,0.003005480262
+base,principal,3,pre_2007,5,555,21,11,35,0,diferenca,credito - ingenuo,auroc,0.3043962904,-0.1314393939,0.503758809
+base,principal,3,pre_2007,5,555,21,11,35,0,diferenca,credito - ingenuo,pr_auc,0.1074666702,-0.007112494417,0.3396949534
+base,principal,3,pre_2007,5,555,21,11,35,0,diferenca,credito - ingenuo,brier,-0.0004855297292,-0.006625697552,0.004175263866
+base,principal,3,pre_2007,5,555,21,11,35,0,diferenca,principal - credito,auroc,-0.01391118245,-0.08455831899,0.05704488601
+base,principal,3,pre_2007,5,555,21,11,35,0,diferenca,principal - credito,pr_auc,0.1585734438,-0.06116606665,0.2949650124
+base,principal,3,pre_2007,5,555,21,11,35,0,diferenca,principal - credito,brier,-0.002868339719,-0.008095595232,0.002345986568
+base,principal,3,pre_2007,5,555,21,11,35,0,diferenca,rf - principal,auroc,-0.0479757446,-0.0823038767,0.02733058054
+base,principal,3,pre_2007,5,555,21,11,35,0,diferenca,rf - principal,pr_auc,-0.2237040365,-0.3346102401,-0.001406010457
+base,principal,3,pre_2007,5,555,21,11,35,0,diferenca,rf - principal,brier,0.007096330222,0.002645726105,0.01155434604
+base,principal,3,pre_2007,5,555,21,11,35,0,diferenca,rf - ingenuo,auroc,0.2425093633,-0.1514859617,0.4276793168
+base,principal,3,pre_2007,5,555,21,11,35,0,diferenca,rf - ingenuo,pr_auc,0.04233607747,-0.005955454402,0.2026583256
+base,principal,3,pre_2007,5,555,21,11,35,0,diferenca,rf - ingenuo,brier,0.003742460773,-0.002076337569,0.007947473239
+base,principal,3,pre_2007,5,555,21,11,35,0,diferenca,rf - credito,auroc,-0.06188692706,-0.1269275145,0.04052656263
+base,principal,3,pre_2007,5,555,21,11,35,0,diferenca,rf - credito,pr_auc,-0.06513059274,-0.2406077709,0.03288751423
+base,principal,3,pre_2007,5,555,21,11,35,0,diferenca,rf - credito,brier,0.004227990503,5.241281309e-05,0.008326771002
+base,principal,4,todas,5,732,47,24,49,0,nivel,ingenuo,auroc,0.1674328312,0.0826856527,0.4137743933
+base,principal,4,todas,5,732,47,24,49,0,nivel,ingenuo,pr_auc,0.04086395506,0.02112413844,0.0915820247
+base,principal,4,todas,5,732,47,24,49,0,nivel,ingenuo,brier,0.0608622581,0.02683520002,0.1213315444
+base,principal,4,todas,5,732,47,24,49,0,nivel,credito,auroc,0.6997981053,0.5949671808,0.7796307773
+base,principal,4,todas,5,732,47,24,49,0,nivel,credito,pr_auc,0.2332149407,0.06798943197,0.3798401701
+base,principal,4,todas,5,732,47,24,49,0,nivel,credito,brier,0.05623265442,0.02808579294,0.1068600237
+base,principal,4,todas,5,732,47,24,49,0,nivel,principal,auroc,0.7160739245,0.6049318554,0.8014888606
+base,principal,4,todas,5,732,47,24,49,0,nivel,principal,pr_auc,0.2902442574,0.1001367489,0.4386707099
+base,principal,4,todas,5,732,47,24,49,0,nivel,principal,brier,0.05459140763,0.02559253558,0.1077023493
+base,principal,4,todas,5,732,47,24,49,0,nivel,rf,auroc,0.7168193819,0.5725377194,0.7909303319
+base,principal,4,todas,5,732,47,24,49,0,nivel,rf,pr_auc,0.1195948876,0.04471010036,0.2548646009
+base,principal,4,todas,5,732,47,24,49,0,nivel,rf,brier,0.05994791497,0.03075295898,0.1114420345
+base,principal,4,todas,5,732,47,24,49,0,diferenca,principal - ingenuo,auroc,0.5486410933,0.2285129032,0.6585453507
+base,principal,4,todas,5,732,47,24,49,0,diferenca,principal - ingenuo,pr_auc,0.2493803024,0.07766077663,0.387676204
+base,principal,4,todas,5,732,47,24,49,0,diferenca,principal - ingenuo,brier,-0.006270850473,-0.01501384129,0.0001478182243
+base,principal,4,todas,5,732,47,24,49,0,diferenca,credito - ingenuo,auroc,0.5323652741,0.2262624045,0.6120173325
+base,principal,4,todas,5,732,47,24,49,0,diferenca,credito - ingenuo,pr_auc,0.1923509857,0.04363804995,0.3017987095
+base,principal,4,todas,5,732,47,24,49,0,diferenca,credito - ingenuo,brier,-0.004629603679,-0.01449153111,0.001895404222
+base,principal,4,todas,5,732,47,24,49,0,diferenca,principal - credito,auroc,0.01627581923,-0.04891844743,0.08095844092
+base,principal,4,todas,5,732,47,24,49,0,diferenca,principal - credito,pr_auc,0.0570293167,-0.04643059919,0.2207916046
+base,principal,4,todas,5,732,47,24,49,0,diferenca,principal - credito,brier,-0.001641246794,-0.006269060071,0.003392576583
+base,principal,4,todas,5,732,47,24,49,0,diferenca,rf - principal,auroc,0.0007454573692,-0.08411129537,0.05665254378
+base,principal,4,todas,5,732,47,24,49,0,diferenca,rf - principal,pr_auc,-0.1706493698,-0.2866315701,-0.04632045443
+base,principal,4,todas,5,732,47,24,49,0,diferenca,rf - principal,brier,0.005356507337,0.001454218413,0.009368536089
+base,principal,4,todas,5,732,47,24,49,0,diferenca,rf - ingenuo,auroc,0.5493865507,0.1863549799,0.6756770138
+base,principal,4,todas,5,732,47,24,49,0,diferenca,rf - ingenuo,pr_auc,0.07873093258,0.02179206548,0.1733656919
+base,principal,4,todas,5,732,47,24,49,0,diferenca,rf - ingenuo,brier,-0.0009143431359,-0.009238232501,0.004985599969
+base,principal,4,todas,5,732,47,24,49,0,diferenca,rf - credito,auroc,0.0170212766,-0.08744102159,0.1040080699
+base,principal,4,todas,5,732,47,24,49,0,diferenca,rf - credito,pr_auc,-0.1136200531,-0.1945958639,-0.003852722726
+base,principal,4,todas,5,732,47,24,49,0,diferenca,rf - credito,brier,0.003715260543,-0.000532664696,0.008240292395
+base,principal,4,sem_2007_08,5,683,21,11,46,0,nivel,ingenuo,auroc,0.3441591138,0.2302988126,0.5848919961
+base,principal,4,sem_2007_08,5,683,21,11,46,0,nivel,ingenuo,pr_auc,0.02367215359,0.01432235592,0.04757094673
+base,principal,4,sem_2007_08,5,683,21,11,46,0,nivel,ingenuo,brier,0.03193071937,0.01668079415,0.05485706101
+base,principal,4,sem_2007_08,5,683,21,11,46,0,nivel,credito,auroc,0.7175226586,0.4237691818,0.817309741
+base,principal,4,sem_2007_08,5,683,21,11,46,0,nivel,credito,pr_auc,0.1165836507,0.01590784033,0.3156003649
+base,principal,4,sem_2007_08,5,683,21,11,46,0,nivel,credito,brier,0.03167247929,0.01980052532,0.05046509164
+base,principal,4,sem_2007_08,5,683,21,11,46,0,nivel,principal,auroc,0.7324126025,0.4647236913,0.8436963615
+base,principal,4,sem_2007_08,5,683,21,11,46,0,nivel,principal,pr_auc,0.2709925304,0.02045914795,0.496688322
+base,principal,4,sem_2007_08,5,683,21,11,46,0,nivel,principal,brier,0.02870236569,0.01728434588,0.04611148435
+base,principal,4,sem_2007_08,5,683,21,11,46,0,nivel,rf,auroc,0.6636455186,0.3798361633,0.7881699346
+base,principal,4,sem_2007_08,5,683,21,11,46,0,nivel,rf,pr_auc,0.06250489773,0.01748982661,0.1738391016
+base,principal,4,sem_2007_08,5,683,21,11,46,0,nivel,rf,brier,0.03511726865,0.02189050947,0.05488699629
+base,principal,4,sem_2007_08,5,683,21,11,46,0,diferenca,principal - ingenuo,auroc,0.3882534887,-0.07693637148,0.5707817321
+base,principal,4,sem_2007_08,5,683,21,11,46,0,diferenca,principal - ingenuo,pr_auc,0.2473203768,0.0001335939149,0.4508567949
+base,principal,4,sem_2007_08,5,683,21,11,46,0,diferenca,principal - ingenuo,brier,-0.003228353685,-0.01037250732,0.002406923979
+base,principal,4,sem_2007_08,5,683,21,11,46,0,diferenca,credito - ingenuo,auroc,0.3733635448,-0.1160873513,0.5480954323
+base,principal,4,sem_2007_08,5,683,21,11,46,0,diferenca,credito - ingenuo,pr_auc,0.09291149715,-0.003211688395,0.2712445565
+base,principal,4,sem_2007_08,5,683,21,11,46,0,diferenca,credito - ingenuo,brier,-0.0002582400879,-0.004928991636,0.003988551055
+base,principal,4,sem_2007_08,5,683,21,11,46,0,diferenca,principal - credito,auroc,0.01488994389,-0.05223177744,0.1050250675
+base,principal,4,sem_2007_08,5,683,21,11,46,0,diferenca,principal - credito,pr_auc,0.1544088796,-0.02666612847,0.2950445996
+base,principal,4,sem_2007_08,5,683,21,11,46,0,diferenca,principal - credito,brier,-0.002970113597,-0.007224928302,0.001205771599
+base,principal,4,sem_2007_08,5,683,21,11,46,0,diferenca,rf - principal,auroc,-0.06876708387,-0.1439093269,-0.002598095765
+base,principal,4,sem_2007_08,5,683,21,11,46,0,diferenca,rf - principal,pr_auc,-0.2084876326,-0.3448305276,-0.002163802331
+base,principal,4,sem_2007_08,5,683,21,11,46,0,diferenca,rf - principal,brier,0.006414902958,0.002955062024,0.01052065935
+base,principal,4,sem_2007_08,5,683,21,11,46,0,diferenca,rf - ingenuo,auroc,0.3194864048,-0.1368581242,0.4967271155
+base,principal,4,sem_2007_08,5,683,21,11,46,0,diferenca,rf - ingenuo,pr_auc,0.03883274414,-0.001776083014,0.1268636914
+base,principal,4,sem_2007_08,5,683,21,11,46,0,diferenca,rf - ingenuo,brier,0.003186549273,-0.001281859087,0.007500679182
+base,principal,4,sem_2007_08,5,683,21,11,46,0,diferenca,rf - credito,auroc,-0.05387713998,-0.1291756283,0.04580470633
+base,principal,4,sem_2007_08,5,683,21,11,46,0,diferenca,rf - credito,pr_auc,-0.05407875301,-0.1872821072,0.008509996851
+base,principal,4,sem_2007_08,5,683,21,11,46,0,diferenca,rf - credito,brier,0.003444789361,-0.0004536023828,0.007463455991
+base,principal,4,pre_2007,5,555,21,11,35,0,nivel,ingenuo,auroc,0.3967808097,0.2605941763,0.5805141376
+base,principal,4,pre_2007,5,555,21,11,35,0,nivel,ingenuo,pr_auc,0.03156217606,0.02338153349,0.05787623173
+base,principal,4,pre_2007,5,555,21,11,35,0,nivel,ingenuo,brier,0.03786285267,0.02184216415,0.06629463838
+base,principal,4,pre_2007,5,555,21,11,35,0,nivel,credito,auroc,0.7011771001,0.4222202885,0.8066830998
+base,principal,4,pre_2007,5,555,21,11,35,0,nivel,credito,pr_auc,0.1390288463,0.02221192232,0.3874523309
+base,principal,4,pre_2007,5,555,21,11,35,0,nivel,credito,brier,0.03737732294,0.02537145209,0.06013537647
+base,principal,4,pre_2007,5,555,21,11,35,0,nivel,principal,auroc,0.6872659176,0.408891424,0.7967042464
+base,principal,4,pre_2007,5,555,21,11,35,0,nivel,principal,pr_auc,0.29760229,0.02322464195,0.5118410854
+base,principal,4,pre_2007,5,555,21,11,35,0,nivel,principal,brier,0.03450898322,0.0237146815,0.05470381472
+base,principal,4,pre_2007,5,555,21,11,35,0,nivel,rf,auroc,0.6368824683,0.3815517899,0.7533962307
+base,principal,4,pre_2007,5,555,21,11,35,0,nivel,rf,pr_auc,0.06962907902,0.02177715865,0.2114971098
+base,principal,4,pre_2007,5,555,21,11,35,0,nivel,rf,brier,0.04186884818,0.02894808382,0.06507993718
+base,principal,4,pre_2007,5,555,21,11,35,0,diferenca,principal - ingenuo,auroc,0.2904851079,-0.1419244562,0.4745771147
+base,principal,4,pre_2007,5,555,21,11,35,0,diferenca,principal - ingenuo,pr_auc,0.266040114,-0.00536113107,0.4589965206
+base,principal,4,pre_2007,5,555,21,11,35,0,diferenca,principal - ingenuo,brier,-0.003353869449,-0.01266711279,0.003005480262
+base,principal,4,pre_2007,5,555,21,11,35,0,diferenca,credito - ingenuo,auroc,0.3043962904,-0.1314393939,0.503758809
+base,principal,4,pre_2007,5,555,21,11,35,0,diferenca,credito - ingenuo,pr_auc,0.1074666702,-0.007112494417,0.3396949534
+base,principal,4,pre_2007,5,555,21,11,35,0,diferenca,credito - ingenuo,brier,-0.0004855297292,-0.006625697552,0.004175263866
+base,principal,4,pre_2007,5,555,21,11,35,0,diferenca,principal - credito,auroc,-0.01391118245,-0.08455831899,0.05704488601
+base,principal,4,pre_2007,5,555,21,11,35,0,diferenca,principal - credito,pr_auc,0.1585734438,-0.06116606665,0.2949650124
+base,principal,4,pre_2007,5,555,21,11,35,0,diferenca,principal - credito,brier,-0.002868339719,-0.008095595232,0.002345986568
+base,principal,4,pre_2007,5,555,21,11,35,0,diferenca,rf - principal,auroc,-0.05038344926,-0.08939086401,0.02226578749
+base,principal,4,pre_2007,5,555,21,11,35,0,diferenca,rf - principal,pr_auc,-0.227973211,-0.3488707037,-0.001614417316
+base,principal,4,pre_2007,5,555,21,11,35,0,diferenca,rf - principal,brier,0.007359864961,0.003111557897,0.01199852976
+base,principal,4,pre_2007,5,555,21,11,35,0,diferenca,rf - ingenuo,auroc,0.2401016586,-0.1555017951,0.4232526765
+base,principal,4,pre_2007,5,555,21,11,35,0,diferenca,rf - ingenuo,pr_auc,0.03806690296,-0.005982472165,0.1594422737
+base,principal,4,pre_2007,5,555,21,11,35,0,diferenca,rf - ingenuo,brier,0.004005995513,-0.001728034509,0.00831034379
+base,principal,4,pre_2007,5,555,21,11,35,0,diferenca,rf - credito,auroc,-0.06429463171,-0.1326108751,0.04132155789
+base,principal,4,pre_2007,5,555,21,11,35,0,diferenca,rf - credito,pr_auc,-0.06939976725,-0.2527466994,0.01076881672
+base,principal,4,pre_2007,5,555,21,11,35,0,diferenca,rf - credito,brier,0.004491525242,0.0001814125857,0.008700033744
+base,principal,5,todas,5,732,47,24,49,0,nivel,ingenuo,auroc,0.1674328312,0.0826856527,0.4137743933
+base,principal,5,todas,5,732,47,24,49,0,nivel,ingenuo,pr_auc,0.04086395506,0.02112413844,0.0915820247
+base,principal,5,todas,5,732,47,24,49,0,nivel,ingenuo,brier,0.0608622581,0.02683520002,0.1213315444
+base,principal,5,todas,5,732,47,24,49,0,nivel,credito,auroc,0.6997981053,0.5949671808,0.7796307773
+base,principal,5,todas,5,732,47,24,49,0,nivel,credito,pr_auc,0.2332149407,0.06798943197,0.3798401701
+base,principal,5,todas,5,732,47,24,49,0,nivel,credito,brier,0.05623265442,0.02808579294,0.1068600237
+base,principal,5,todas,5,732,47,24,49,0,nivel,principal,auroc,0.7160739245,0.6049318554,0.8014888606
+base,principal,5,todas,5,732,47,24,49,0,nivel,principal,pr_auc,0.2902442574,0.1001367489,0.4386707099
+base,principal,5,todas,5,732,47,24,49,0,nivel,principal,brier,0.05459140763,0.02559253558,0.1077023493
+base,principal,5,todas,5,732,47,24,49,0,nivel,rf,auroc,0.7048299425,0.5740296059,0.7761152393
+base,principal,5,todas,5,732,47,24,49,0,nivel,rf,pr_auc,0.1172286906,0.04919642823,0.2525853079
+base,principal,5,todas,5,732,47,24,49,0,nivel,rf,brier,0.06010901216,0.03027597639,0.1131010748
+base,principal,5,todas,5,732,47,24,49,0,diferenca,principal - ingenuo,auroc,0.5486410933,0.2285129032,0.6585453507
+base,principal,5,todas,5,732,47,24,49,0,diferenca,principal - ingenuo,pr_auc,0.2493803024,0.07766077663,0.387676204
+base,principal,5,todas,5,732,47,24,49,0,diferenca,principal - ingenuo,brier,-0.006270850473,-0.01501384129,0.0001478182243
+base,principal,5,todas,5,732,47,24,49,0,diferenca,credito - ingenuo,auroc,0.5323652741,0.2262624045,0.6120173325
+base,principal,5,todas,5,732,47,24,49,0,diferenca,credito - ingenuo,pr_auc,0.1923509857,0.04363804995,0.3017987095
+base,principal,5,todas,5,732,47,24,49,0,diferenca,credito - ingenuo,brier,-0.004629603679,-0.01449153111,0.001895404222
+base,principal,5,todas,5,732,47,24,49,0,diferenca,principal - credito,auroc,0.01627581923,-0.04891844743,0.08095844092
+base,principal,5,todas,5,732,47,24,49,0,diferenca,principal - credito,pr_auc,0.0570293167,-0.04643059919,0.2207916046
+base,principal,5,todas,5,732,47,24,49,0,diferenca,principal - credito,brier,-0.001641246794,-0.006269060071,0.003392576583
+base,principal,5,todas,5,732,47,24,49,0,diferenca,rf - principal,auroc,-0.01124398198,-0.08169948604,0.03366058554
+base,principal,5,todas,5,732,47,24,49,0,diferenca,rf - principal,pr_auc,-0.1730155668,-0.2732154086,-0.0430752707
+base,principal,5,todas,5,732,47,24,49,0,diferenca,rf - principal,brier,0.005517604528,0.002017509521,0.009280505565
+base,principal,5,todas,5,732,47,24,49,0,diferenca,rf - ingenuo,auroc,0.5373971114,0.1906035818,0.6593544444
+base,principal,5,todas,5,732,47,24,49,0,diferenca,rf - ingenuo,pr_auc,0.07636473556,0.02369092497,0.1705108353
+base,principal,5,todas,5,732,47,24,49,0,diferenca,rf - ingenuo,brier,-0.0007532459456,-0.008233029237,0.004756084415
+base,principal,5,todas,5,732,47,24,49,0,diferenca,rf - credito,auroc,0.005031837242,-0.08341450058,0.08259348291
+base,principal,5,todas,5,732,47,24,49,0,diferenca,rf - credito,pr_auc,-0.1159862501,-0.1964493754,0.0003213146348
+base,principal,5,todas,5,732,47,24,49,0,diferenca,rf - credito,brier,0.003876357733,-0.00032962151,0.008749154035
+base,principal,5,sem_2007_08,5,683,21,11,46,0,nivel,ingenuo,auroc,0.3441591138,0.2302988126,0.5848919961
+base,principal,5,sem_2007_08,5,683,21,11,46,0,nivel,ingenuo,pr_auc,0.02367215359,0.01432235592,0.04757094673
+base,principal,5,sem_2007_08,5,683,21,11,46,0,nivel,ingenuo,brier,0.03193071937,0.01668079415,0.05485706101
+base,principal,5,sem_2007_08,5,683,21,11,46,0,nivel,credito,auroc,0.7175226586,0.4237691818,0.817309741
+base,principal,5,sem_2007_08,5,683,21,11,46,0,nivel,credito,pr_auc,0.1165836507,0.01590784033,0.3156003649
+base,principal,5,sem_2007_08,5,683,21,11,46,0,nivel,credito,brier,0.03167247929,0.01980052532,0.05046509164
+base,principal,5,sem_2007_08,5,683,21,11,46,0,nivel,principal,auroc,0.7324126025,0.4647236913,0.8436963615
+base,principal,5,sem_2007_08,5,683,21,11,46,0,nivel,principal,pr_auc,0.2709925304,0.02045914795,0.496688322
+base,principal,5,sem_2007_08,5,683,21,11,46,0,nivel,principal,brier,0.02870236569,0.01728434588,0.04611148435
+base,principal,5,sem_2007_08,5,683,21,11,46,0,nivel,rf,auroc,0.6694720184,0.387699573,0.7943395377
+base,principal,5,sem_2007_08,5,683,21,11,46,0,nivel,rf,pr_auc,0.06873076419,0.01872557291,0.1965225149
+base,principal,5,sem_2007_08,5,683,21,11,46,0,nivel,rf,brier,0.0346996885,0.0215621042,0.05429362788
+base,principal,5,sem_2007_08,5,683,21,11,46,0,diferenca,principal - ingenuo,auroc,0.3882534887,-0.07693637148,0.5707817321
+base,principal,5,sem_2007_08,5,683,21,11,46,0,diferenca,principal - ingenuo,pr_auc,0.2473203768,0.0001335939149,0.4508567949
+base,principal,5,sem_2007_08,5,683,21,11,46,0,diferenca,principal - ingenuo,brier,-0.003228353685,-0.01037250732,0.002406923979
+base,principal,5,sem_2007_08,5,683,21,11,46,0,diferenca,credito - ingenuo,auroc,0.3733635448,-0.1160873513,0.5480954323
+base,principal,5,sem_2007_08,5,683,21,11,46,0,diferenca,credito - ingenuo,pr_auc,0.09291149715,-0.003211688395,0.2712445565
+base,principal,5,sem_2007_08,5,683,21,11,46,0,diferenca,credito - ingenuo,brier,-0.0002582400879,-0.004928991636,0.003988551055
+base,principal,5,sem_2007_08,5,683,21,11,46,0,diferenca,principal - credito,auroc,0.01488994389,-0.05223177744,0.1050250675
+base,principal,5,sem_2007_08,5,683,21,11,46,0,diferenca,principal - credito,pr_auc,0.1544088796,-0.02666612847,0.2950445996
+base,principal,5,sem_2007_08,5,683,21,11,46,0,diferenca,principal - credito,brier,-0.002970113597,-0.007224928302,0.001205771599
+base,principal,5,sem_2007_08,5,683,21,11,46,0,diferenca,rf - principal,auroc,-0.06294058409,-0.1417030787,0.003572707715
+base,principal,5,sem_2007_08,5,683,21,11,46,0,diferenca,rf - principal,pr_auc,-0.2022617662,-0.3311455208,-0.001009519555
+base,principal,5,sem_2007_08,5,683,21,11,46,0,diferenca,rf - principal,brier,0.005997322807,0.002571056027,0.009953703971
+base,principal,5,sem_2007_08,5,683,21,11,46,0,diferenca,rf - ingenuo,auroc,0.3253129046,-0.1339519231,0.5065205308
+base,principal,5,sem_2007_08,5,683,21,11,46,0,diferenca,rf - ingenuo,pr_auc,0.0450586106,-0.0007157460034,0.1516970561
+base,principal,5,sem_2007_08,5,683,21,11,46,0,diferenca,rf - ingenuo,brier,0.002768969122,-0.001825562921,0.007062980711
+base,principal,5,sem_2007_08,5,683,21,11,46,0,diferenca,rf - credito,auroc,-0.0480506402,-0.1244708191,0.04916860865
+base,principal,5,sem_2007_08,5,683,21,11,46,0,diferenca,rf - credito,pr_auc,-0.04785288655,-0.1777565991,0.01851002086
+base,principal,5,sem_2007_08,5,683,21,11,46,0,diferenca,rf - credito,brier,0.00302720921,-0.0007365211319,0.006935355022
+base,principal,5,pre_2007,5,555,21,11,35,0,nivel,ingenuo,auroc,0.3967808097,0.2605941763,0.5805141376
+base,principal,5,pre_2007,5,555,21,11,35,0,nivel,ingenuo,pr_auc,0.03156217606,0.02338153349,0.05787623173
+base,principal,5,pre_2007,5,555,21,11,35,0,nivel,ingenuo,brier,0.03786285267,0.02184216415,0.06629463838
+base,principal,5,pre_2007,5,555,21,11,35,0,nivel,credito,auroc,0.7011771001,0.4222202885,0.8066830998
+base,principal,5,pre_2007,5,555,21,11,35,0,nivel,credito,pr_auc,0.1390288463,0.02221192232,0.3874523309
+base,principal,5,pre_2007,5,555,21,11,35,0,nivel,credito,brier,0.03737732294,0.02537145209,0.06013537647
+base,principal,5,pre_2007,5,555,21,11,35,0,nivel,principal,auroc,0.6872659176,0.408891424,0.7967042464
+base,principal,5,pre_2007,5,555,21,11,35,0,nivel,principal,pr_auc,0.29760229,0.02322464195,0.5118410854
+base,principal,5,pre_2007,5,555,21,11,35,0,nivel,principal,brier,0.03450898322,0.0237146815,0.05470381472
+base,principal,5,pre_2007,5,555,21,11,35,0,nivel,rf,auroc,0.6448189763,0.388019084,0.7647264138
+base,principal,5,pre_2007,5,555,21,11,35,0,nivel,rf,pr_auc,0.07817567509,0.02330366422,0.2608960558
+base,principal,5,pre_2007,5,555,21,11,35,0,nivel,rf,brier,0.04134595932,0.02869453338,0.06444974442
+base,principal,5,pre_2007,5,555,21,11,35,0,diferenca,principal - ingenuo,auroc,0.2904851079,-0.1419244562,0.4745771147
+base,principal,5,pre_2007,5,555,21,11,35,0,diferenca,principal - ingenuo,pr_auc,0.266040114,-0.00536113107,0.4589965206
+base,principal,5,pre_2007,5,555,21,11,35,0,diferenca,principal - ingenuo,brier,-0.003353869449,-0.01266711279,0.003005480262
+base,principal,5,pre_2007,5,555,21,11,35,0,diferenca,credito - ingenuo,auroc,0.3043962904,-0.1314393939,0.503758809
+base,principal,5,pre_2007,5,555,21,11,35,0,diferenca,credito - ingenuo,pr_auc,0.1074666702,-0.007112494417,0.3396949534
+base,principal,5,pre_2007,5,555,21,11,35,0,diferenca,credito - ingenuo,brier,-0.0004855297292,-0.006625697552,0.004175263866
+base,principal,5,pre_2007,5,555,21,11,35,0,diferenca,principal - credito,auroc,-0.01391118245,-0.08455831899,0.05704488601
+base,principal,5,pre_2007,5,555,21,11,35,0,diferenca,principal - credito,pr_auc,0.1585734438,-0.06116606665,0.2949650124
+base,principal,5,pre_2007,5,555,21,11,35,0,diferenca,principal - credito,brier,-0.002868339719,-0.008095595232,0.002345986568
+base,principal,5,pre_2007,5,555,21,11,35,0,diferenca,rf - principal,auroc,-0.04244694132,-0.08256740615,0.030594322
+base,principal,5,pre_2007,5,555,21,11,35,0,diferenca,rf - principal,pr_auc,-0.219426615,-0.3303831454,-0.0001292411228
+base,principal,5,pre_2007,5,555,21,11,35,0,diferenca,rf - principal,brier,0.006836976101,0.002569599764,0.01118240843
+base,principal,5,pre_2007,5,555,21,11,35,0,diferenca,rf - ingenuo,auroc,0.2480381666,-0.1519867695,0.4369269805
+base,principal,5,pre_2007,5,555,21,11,35,0,diferenca,rf - ingenuo,pr_auc,0.04661349903,-0.004586675974,0.2074059101
+base,principal,5,pre_2007,5,555,21,11,35,0,diferenca,rf - ingenuo,brier,0.003483106653,-0.002359768926,0.007930582553
+base,principal,5,pre_2007,5,555,21,11,35,0,diferenca,rf - credito,auroc,-0.05635812377,-0.1254856959,0.0478103996
+base,principal,5,pre_2007,5,555,21,11,35,0,diferenca,rf - credito,pr_auc,-0.06085317118,-0.239608443,0.04243478591
+base,principal,5,pre_2007,5,555,21,11,35,0,diferenca,rf - credito,brier,0.003968636382,-0.000143951187,0.008107892011
+h3,principal,0,todas,5,715,71,24,48,0,nivel,ingenuo,auroc,0.1496697577,0.08827847224,0.3418122645
+h3,principal,0,todas,5,715,71,24,48,0,nivel,ingenuo,pr_auc,0.06062700401,0.03270532112,0.1297330108
+h3,principal,0,todas,5,715,71,24,48,0,nivel,ingenuo,brier,0.09089206337,0.0450497989,0.1697341444
+h3,principal,0,todas,5,715,71,24,48,0,nivel,credito,auroc,0.6958927478,0.6145779295,0.7670300331
+h3,principal,0,todas,5,715,71,24,48,0,nivel,credito,pr_auc,0.2971157899,0.09893051094,0.4711448944
+h3,principal,0,todas,5,715,71,24,48,0,nivel,credito,brier,0.08179958798,0.04704714509,0.1427297836
+h3,principal,0,todas,5,715,71,24,48,0,nivel,principal,auroc,0.7369652699,0.6350109301,0.7980489333
+h3,principal,0,todas,5,715,71,24,48,0,nivel,principal,pr_auc,0.3399608316,0.1699203478,0.4657825763
+h3,principal,0,todas,5,715,71,24,48,0,nivel,principal,brier,0.07944689165,0.04318064661,0.1447414738
+h3,principal,0,todas,5,715,71,24,48,0,nivel,rf,auroc,0.6643119587,0.5701393371,0.7471609504
+h3,principal,0,todas,5,715,71,24,48,0,nivel,rf,pr_auc,0.160927079,0.08568036285,0.3041854894
+h3,principal,0,todas,5,715,71,24,48,0,nivel,rf,brier,0.0887033134,0.048807953,0.1573605805
+h3,principal,0,todas,5,715,71,24,48,0,diferenca,principal - ingenuo,auroc,0.5872955122,0.3211651569,0.6785372562
+h3,principal,0,todas,5,715,71,24,48,0,diferenca,principal - ingenuo,pr_auc,0.2793338276,0.1297364366,0.3578658603
+h3,principal,0,todas,5,715,71,24,48,0,diferenca,principal - ingenuo,brier,-0.01144517172,-0.02592315196,-0.0007447161598
+h3,principal,0,todas,5,715,71,24,48,0,diferenca,credito - ingenuo,auroc,0.5462229901,0.3152385143,0.6125351385
+h3,principal,0,todas,5,715,71,24,48,0,diferenca,credito - ingenuo,pr_auc,0.2364887858,0.0639408056,0.3544883679
+h3,principal,0,todas,5,715,71,24,48,0,diferenca,credito - ingenuo,brier,-0.009092475392,-0.02655291524,0.002511178309
+h3,principal,0,todas,5,715,71,24,48,0,diferenca,principal - credito,auroc,0.04107252209,-0.03691648189,0.09757251166
+h3,principal,0,todas,5,715,71,24,48,0,diferenca,principal - credito,pr_auc,0.04284504176,-0.05071312402,0.1572489562
+h3,principal,0,todas,5,715,71,24,48,0,diferenca,principal - credito,brier,-0.002352696327,-0.007130898187,0.003726366615
+h3,principal,0,todas,5,715,71,24,48,0,diferenca,rf - principal,auroc,-0.07265331117,-0.1026449945,-0.01862133225
+h3,principal,0,todas,5,715,71,24,48,0,diferenca,rf - principal,pr_auc,-0.1790337526,-0.2097939651,-0.06539942449
+h3,principal,0,todas,5,715,71,24,48,0,diferenca,rf - principal,brier,0.009256421746,0.004429310005,0.01377335114
+h3,principal,0,todas,5,715,71,24,48,0,diferenca,rf - ingenuo,auroc,0.514642201,0.2728862379,0.6149961884
+h3,principal,0,todas,5,715,71,24,48,0,diferenca,rf - ingenuo,pr_auc,0.100300075,0.04556629582,0.195853941
+h3,principal,0,todas,5,715,71,24,48,0,diferenca,rf - ingenuo,brier,-0.002188749973,-0.01348004685,0.005271780231
+h3,principal,0,todas,5,715,71,24,48,0,diferenca,rf - credito,auroc,-0.03158078908,-0.09539747295,0.04011076176
+h3,principal,0,todas,5,715,71,24,48,0,diferenca,rf - credito,pr_auc,-0.1361887109,-0.2139056428,0.01113092697
+h3,principal,0,todas,5,715,71,24,48,0,diferenca,rf - credito,brier,0.006903725419,-0.0002617936233,0.01560723934
+h3,principal,0,sem_2007_08,5,649,32,11,44,0,nivel,ingenuo,auroc,0.2896322934,0.2001448438,0.5510485729
+h3,principal,0,sem_2007_08,5,649,32,11,44,0,nivel,ingenuo,pr_auc,0.03446510167,0.02129382588,0.0652219376
+h3,principal,0,sem_2007_08,5,649,32,11,44,0,nivel,ingenuo,brier,0.05062437357,0.02892912211,0.08308853111
+h3,principal,0,sem_2007_08,5,649,32,11,44,0,nivel,credito,auroc,0.71398906,0.5047670974,0.8012370283
+h3,principal,0,sem_2007_08,5,649,32,11,44,0,nivel,credito,pr_auc,0.1294541809,0.03017800549,0.3309056318
+h3,principal,0,sem_2007_08,5,649,32,11,44,0,nivel,credito,brier,0.05040045854,0.03416188196,0.07596717089
+h3,principal,0,sem_2007_08,5,649,32,11,44,0,nivel,principal,auroc,0.7284744733,0.5214055595,0.8259697423
+h3,principal,0,sem_2007_08,5,649,32,11,44,0,nivel,principal,pr_auc,0.2506550456,0.0453328499,0.4300649943
+h3,principal,0,sem_2007_08,5,649,32,11,44,0,nivel,principal,brier,0.04659606445,0.02974347454,0.07330116645
+h3,principal,0,sem_2007_08,5,649,32,11,44,0,nivel,rf,auroc,0.6741794976,0.4980751888,0.7805306282
+h3,principal,0,sem_2007_08,5,649,32,11,44,0,nivel,rf,pr_auc,0.1084784494,0.04527602133,0.2582041758
+h3,principal,0,sem_2007_08,5,649,32,11,44,0,nivel,rf,brier,0.05320529909,0.03436053865,0.08021808408
+h3,principal,0,sem_2007_08,5,649,32,11,44,0,diferenca,principal - ingenuo,auroc,0.4388421799,-0.005478784134,0.6056216521
+h3,principal,0,sem_2007_08,5,649,32,11,44,0,diferenca,principal - ingenuo,pr_auc,0.2161899439,0.01453846383,0.3749311284
+h3,principal,0,sem_2007_08,5,649,32,11,44,0,diferenca,principal - ingenuo,brier,-0.004028309121,-0.01196276043,0.003317669924
+h3,principal,0,sem_2007_08,5,649,32,11,44,0,diferenca,credito - ingenuo,auroc,0.4243567666,-0.02809008101,0.5768577048
+h3,principal,0,sem_2007_08,5,649,32,11,44,0,diferenca,credito - ingenuo,pr_auc,0.09498907927,0.001763559722,0.2688365474
+h3,principal,0,sem_2007_08,5,649,32,11,44,0,diferenca,credito - ingenuo,brier,-0.0002239150375,-0.008168875705,0.007353098624
+h3,principal,0,sem_2007_08,5,649,32,11,44,0,diferenca,principal - credito,auroc,0.01448541329,-0.05728555901,0.0962947197
+h3,principal,0,sem_2007_08,5,649,32,11,44,0,diferenca,principal - credito,pr_auc,0.1212008646,-0.02016469416,0.2371987328
+h3,principal,0,sem_2007_08,5,649,32,11,44,0,diferenca,principal - credito,brier,-0.003804394084,-0.008270709102,0.001752195702
+h3,principal,0,sem_2007_08,5,649,32,11,44,0,diferenca,rf - principal,auroc,-0.05429497569,-0.08760410823,0.01110119727
+h3,principal,0,sem_2007_08,5,649,32,11,44,0,diferenca,rf - principal,pr_auc,-0.1421765961,-0.2298523762,0.007965250929
+h3,principal,0,sem_2007_08,5,649,32,11,44,0,diferenca,rf - principal,brier,0.006609234641,0.002463471211,0.008999287436
+h3,principal,0,sem_2007_08,5,649,32,11,44,0,diferenca,rf - ingenuo,auroc,0.3845472042,-0.02310145031,0.5561668516
+h3,principal,0,sem_2007_08,5,649,32,11,44,0,diferenca,rf - ingenuo,pr_auc,0.07401334774,0.01975906002,0.1989286274
+h3,principal,0,sem_2007_08,5,649,32,11,44,0,diferenca,rf - ingenuo,brier,0.00258092552,-0.004994917503,0.008504174291
+h3,principal,0,sem_2007_08,5,649,32,11,44,0,diferenca,rf - credito,auroc,-0.0398095624,-0.08559598697,0.05282226174
+h3,principal,0,sem_2007_08,5,649,32,11,44,0,diferenca,rf - credito,pr_auc,-0.02097573152,-0.128357829,0.04808559248
+h3,principal,0,sem_2007_08,5,649,32,11,44,0,diferenca,rf - credito,brier,0.002804840558,-0.003060991212,0.007678292798
+h3,principal,0,pre_2007,5,538,32,11,34,0,nivel,ingenuo,auroc,0.3348875988,0.2274149402,0.5599646848
+h3,principal,0,pre_2007,5,538,32,11,34,0,nivel,ingenuo,pr_auc,0.04527213363,0.03443474318,0.07866595312
+h3,principal,0,pre_2007,5,538,32,11,34,0,nivel,ingenuo,brier,0.05839692872,0.03526034148,0.09794814082
+h3,principal,0,pre_2007,5,538,32,11,34,0,nivel,credito,auroc,0.7032485178,0.4906269851,0.801340976
+h3,principal,0,pre_2007,5,538,32,11,34,0,nivel,credito,pr_auc,0.1620913325,0.04135273939,0.4346212129
+h3,principal,0,pre_2007,5,538,32,11,34,0,nivel,credito,brier,0.0575386994,0.04079114206,0.08765553999
+h3,principal,0,pre_2007,5,538,32,11,34,0,nivel,principal,auroc,0.6884881423,0.4829558101,0.7824938169
+h3,principal,0,pre_2007,5,538,32,11,34,0,nivel,principal,pr_auc,0.2756069732,0.05535303215,0.4570982857
+h3,principal,0,pre_2007,5,538,32,11,34,0,nivel,principal,brier,0.05469867245,0.03821496782,0.08489019114
+h3,principal,0,pre_2007,5,538,32,11,34,0,nivel,rf,auroc,0.6514328063,0.4927429476,0.7505989598
+h3,principal,0,pre_2007,5,538,32,11,34,0,nivel,rf,pr_auc,0.1208514359,0.05712009743,0.3001818028
+h3,principal,0,pre_2007,5,538,32,11,34,0,nivel,rf,brier,0.06233498232,0.04340783535,0.09321738751
+h3,principal,0,pre_2007,5,538,32,11,34,0,diferenca,principal - ingenuo,auroc,0.3536005435,-0.05520879519,0.5290190895
+h3,principal,0,pre_2007,5,538,32,11,34,0,diferenca,principal - ingenuo,pr_auc,0.2303348396,0.01349892802,0.3890726087
+h3,principal,0,pre_2007,5,538,32,11,34,0,diferenca,principal - ingenuo,brier,-0.003698256261,-0.01429670262,0.003877545945
+h3,principal,0,pre_2007,5,538,32,11,34,0,diferenca,credito - ingenuo,auroc,0.368360919,-0.04888335159,0.5448029512
+h3,principal,0,pre_2007,5,538,32,11,34,0,diferenca,credito - ingenuo,pr_auc,0.1168191989,-0.0004944848589,0.3643396359
+h3,principal,0,pre_2007,5,538,32,11,34,0,diferenca,credito - ingenuo,brier,-0.0008582293154,-0.01154236645,0.006953138991
+h3,principal,0,pre_2007,5,538,32,11,34,0,diferenca,principal - credito,auroc,-0.01476037549,-0.08378690127,0.05527737542
+h3,principal,0,pre_2007,5,538,32,11,34,0,diferenca,principal - credito,pr_auc,0.1135156407,-0.07765570278,0.2224570257
+h3,principal,0,pre_2007,5,538,32,11,34,0,diferenca,principal - credito,brier,-0.002840026946,-0.007603976636,0.003170713897
+h3,principal,0,pre_2007,5,538,32,11,34,0,diferenca,rf - principal,auroc,-0.03705533597,-0.0607415507,0.03319222058
+h3,principal,0,pre_2007,5,538,32,11,34,0,diferenca,rf - principal,pr_auc,-0.1547555374,-0.231047573,0.00832945085
+h3,principal,0,pre_2007,5,538,32,11,34,0,diferenca,rf - principal,brier,0.007636309868,0.002638759059,0.01040355885
+h3,principal,0,pre_2007,5,538,32,11,34,0,diferenca,rf - ingenuo,auroc,0.3165452075,-0.02253806556,0.4934062247
+h3,principal,0,pre_2007,5,538,32,11,34,0,diferenca,rf - ingenuo,pr_auc,0.07557930222,0.017362722,0.2270547144
+h3,principal,0,pre_2007,5,538,32,11,34,0,diferenca,rf - ingenuo,brier,0.003938053606,-0.005621176866,0.009333719143
+h3,principal,0,pre_2007,5,538,32,11,34,0,diferenca,rf - credito,auroc,-0.05181571146,-0.09427811796,0.0396273866
+h3,principal,0,pre_2007,5,538,32,11,34,0,diferenca,rf - credito,pr_auc,-0.04123989669,-0.2066368773,0.0477185676
+h3,principal,0,pre_2007,5,538,32,11,34,0,diferenca,rf - credito,brier,0.004796282922,-0.001171539713,0.009427985568
+pos2,principal,0,todas,5,780,47,24,49,0,nivel,ingenuo,auroc,0.1776436098,0.08515631042,0.4472259634
+pos2,principal,0,todas,5,780,47,24,49,0,nivel,ingenuo,pr_auc,0.0389727604,0.0212898966,0.08498567671
+pos2,principal,0,todas,5,780,47,24,49,0,nivel,ingenuo,brier,0.05744577647,0.02522176846,0.1132642881
+pos2,principal,0,todas,5,780,47,24,49,0,nivel,credito,auroc,0.7079330063,0.6046430019,0.7871621296
+pos2,principal,0,todas,5,780,47,24,49,0,nivel,credito,pr_auc,0.2301687089,0.06435196748,0.3755950214
+pos2,principal,0,todas,5,780,47,24,49,0,nivel,credito,brier,0.05305884002,0.02603410291,0.1001745981
+pos2,principal,0,todas,5,780,47,24,49,0,nivel,principal,auroc,0.681373545,0.5715433626,0.7961305858
+pos2,principal,0,todas,5,780,47,24,49,0,nivel,principal,pr_auc,0.273146438,0.08732192707,0.4264573108
+pos2,principal,0,todas,5,780,47,24,49,0,nivel,principal,brier,0.05238859097,0.02353778002,0.1033115598
+pos2,principal,0,todas,5,780,47,24,49,0,nivel,rf,auroc,0.7190502453,0.5838836573,0.791264572
+pos2,principal,0,todas,5,780,47,24,49,0,nivel,rf,pr_auc,0.1167309018,0.04803835326,0.255037922
+pos2,principal,0,todas,5,780,47,24,49,0,nivel,rf,brier,0.05617868418,0.02752055016,0.1053198353
+pos2,principal,0,todas,5,780,47,24,49,0,diferenca,principal - ingenuo,auroc,0.5037299353,0.2073457288,0.6260760345
+pos2,principal,0,todas,5,780,47,24,49,0,diferenca,principal - ingenuo,pr_auc,0.2341736776,0.06071356042,0.3762089874
+pos2,principal,0,todas,5,780,47,24,49,0,diferenca,principal - ingenuo,brier,-0.005057185498,-0.01184794585,-4.476783786e-05
+pos2,principal,0,todas,5,780,47,24,49,0,diferenca,credito - ingenuo,auroc,0.5302893965,0.2041291289,0.6220141598
+pos2,principal,0,todas,5,780,47,24,49,0,diferenca,credito - ingenuo,pr_auc,0.1911959485,0.03942108712,0.3011336978
+pos2,principal,0,todas,5,780,47,24,49,0,diferenca,credito - ingenuo,brier,-0.004386936447,-0.01323396038,0.001511092457
+pos2,principal,0,todas,5,780,47,24,49,0,diferenca,principal - credito,auroc,-0.02655946126,-0.08883463279,0.05485447761
+pos2,principal,0,todas,5,780,47,24,49,0,diferenca,principal - credito,pr_auc,0.04297772909,-0.06266108535,0.2218525302
+pos2,principal,0,todas,5,780,47,24,49,0,diferenca,principal - credito,brier,-0.0006702490508,-0.005244225611,0.004917832975
+pos2,principal,0,todas,5,780,47,24,49,0,diferenca,rf - principal,auroc,0.03767670024,-0.07337427503,0.1074980387
+pos2,principal,0,todas,5,780,47,24,49,0,diferenca,rf - principal,pr_auc,-0.1564155362,-0.2574488306,-0.02577169923
+pos2,principal,0,todas,5,780,47,24,49,0,diferenca,rf - principal,brier,0.003790093206,-8.193707897e-05,0.007171931933
+pos2,principal,0,todas,5,780,47,24,49,0,diferenca,rf - ingenuo,auroc,0.5414066355,0.1645535477,0.6772521433
+pos2,principal,0,todas,5,780,47,24,49,0,diferenca,rf - ingenuo,pr_auc,0.07775814139,0.02194926732,0.1777451434
+pos2,principal,0,todas,5,780,47,24,49,0,diferenca,rf - ingenuo,brier,-0.001267092292,-0.007866322229,0.003289147669
+pos2,principal,0,todas,5,780,47,24,49,0,diferenca,rf - credito,auroc,0.01111723898,-0.0842134063,0.09582653397
+pos2,principal,0,todas,5,780,47,24,49,0,diferenca,rf - credito,pr_auc,-0.1134378071,-0.1914740231,0.005432893062
+pos2,principal,0,todas,5,780,47,24,49,0,diferenca,rf - credito,brier,0.003119844156,-0.0003849028474,0.00718078127
+pos2,principal,0,sem_2007_08,5,731,21,11,46,0,nivel,ingenuo,auroc,0.3698189135,0.2382668467,0.6140240611
+pos2,principal,0,sem_2007_08,5,731,21,11,46,0,nivel,ingenuo,pr_auc,0.02365327138,0.01460502094,0.04602671004
+pos2,principal,0,sem_2007_08,5,731,21,11,46,0,nivel,ingenuo,brier,0.03019678943,0.01549057517,0.05158965742
+pos2,principal,0,sem_2007_08,5,731,21,11,46,0,nivel,credito,auroc,0.7270959088,0.443901304,0.8260608959
+pos2,principal,0,sem_2007_08,5,731,21,11,46,0,nivel,credito,pr_auc,0.1084461472,0.01534021042,0.2986827057
+pos2,principal,0,sem_2007_08,5,731,21,11,46,0,nivel,credito,brier,0.02984382173,0.01809430615,0.04747971643
+pos2,principal,0,sem_2007_08,5,731,21,11,46,0,nivel,principal,auroc,0.7333333333,0.495347462,0.8431666035
+pos2,principal,0,sem_2007_08,5,731,21,11,46,0,nivel,principal,pr_auc,0.2718191511,0.01926982004,0.4923251253
+pos2,principal,0,sem_2007_08,5,731,21,11,46,0,nivel,principal,brier,0.02692208783,0.01550817355,0.04372055516
+pos2,principal,0,sem_2007_08,5,731,21,11,46,0,nivel,rf,auroc,0.6737089202,0.4030670478,0.7991781821
+pos2,principal,0,sem_2007_08,5,731,21,11,46,0,nivel,rf,pr_auc,0.06834705628,0.01699531233,0.2065655985
+pos2,principal,0,sem_2007_08,5,731,21,11,46,0,nivel,rf,brier,0.03223957582,0.01958884576,0.05089232096
+pos2,principal,0,sem_2007_08,5,731,21,11,46,0,diferenca,principal - ingenuo,auroc,0.3635144199,-0.08142256191,0.5628037621
+pos2,principal,0,sem_2007_08,5,731,21,11,46,0,diferenca,principal - ingenuo,pr_auc,0.2481658797,-0.002048576838,0.4507477001
+pos2,principal,0,sem_2007_08,5,731,21,11,46,0,diferenca,principal - ingenuo,brier,-0.003274701605,-0.009154018371,0.001371906393
+pos2,principal,0,sem_2007_08,5,731,21,11,46,0,diferenca,credito - ingenuo,auroc,0.3572769953,-0.1177775075,0.5464994878
+pos2,principal,0,sem_2007_08,5,731,21,11,46,0,diferenca,credito - ingenuo,pr_auc,0.08479287583,-0.005219434616,0.2558968434
+pos2,principal,0,sem_2007_08,5,731,21,11,46,0,diferenca,credito - ingenuo,brier,-0.0003529677022,-0.004420127617,0.003280938894
+pos2,principal,0,sem_2007_08,5,731,21,11,46,0,diferenca,principal - credito,auroc,0.006237424547,-0.06072495005,0.1074671852
+pos2,principal,0,sem_2007_08,5,731,21,11,46,0,diferenca,principal - credito,pr_auc,0.1633730039,-0.02773356086,0.3022655643
+pos2,principal,0,sem_2007_08,5,731,21,11,46,0,diferenca,principal - credito,brier,-0.002921733903,-0.006536068421,0.0006695645881
+pos2,principal,0,sem_2007_08,5,731,21,11,46,0,diferenca,rf - principal,auroc,-0.05962441315,-0.1459896645,-0.002786338995
+pos2,principal,0,sem_2007_08,5,731,21,11,46,0,diferenca,rf - principal,pr_auc,-0.2034720948,-0.3228199718,-0.001458604294
+pos2,principal,0,sem_2007_08,5,731,21,11,46,0,diferenca,rf - principal,brier,0.005317487993,0.002388735849,0.008583086294
+pos2,principal,0,sem_2007_08,5,731,21,11,46,0,diferenca,rf - ingenuo,auroc,0.3038900067,-0.1405838617,0.5029325782
+pos2,principal,0,sem_2007_08,5,731,21,11,46,0,diferenca,rf - ingenuo,pr_auc,0.0446937849,-0.003672573392,0.1644583486
+pos2,principal,0,sem_2007_08,5,731,21,11,46,0,diferenca,rf - ingenuo,brier,0.002042786387,-0.001581122225,0.00533623619
+pos2,principal,0,sem_2007_08,5,731,21,11,46,0,diferenca,rf - credito,auroc,-0.0533869886,-0.1251312046,0.04303493189
+pos2,principal,0,sem_2007_08,5,731,21,11,46,0,diferenca,rf - credito,pr_auc,-0.04009909093,-0.1598492648,0.03318978874
+pos2,principal,0,sem_2007_08,5,731,21,11,46,0,diferenca,rf - credito,brier,0.00239575409,-0.0006543397735,0.005411814456
+pos2,principal,0,pre_2007,5,577,21,11,35,0,nivel,ingenuo,auroc,0.4263018157,0.2744991475,0.6134137353
+pos2,principal,0,pre_2007,5,577,21,11,35,0,nivel,ingenuo,pr_auc,0.03185570701,0.02375183774,0.05838601962
+pos2,principal,0,pre_2007,5,577,21,11,35,0,nivel,ingenuo,brier,0.03664389176,0.02134868352,0.06325907614
+pos2,principal,0,pre_2007,5,577,21,11,35,0,nivel,credito,auroc,0.7068345324,0.4288093265,0.8117892925
+pos2,principal,0,pre_2007,5,577,21,11,35,0,nivel,credito,pr_auc,0.1327205145,0.02210088782,0.3819821625
+pos2,principal,0,pre_2007,5,577,21,11,35,0,nivel,credito,brier,0.03613456705,0.02413900243,0.05804786986
+pos2,principal,0,pre_2007,5,577,21,11,35,0,nivel,principal,auroc,0.681397739,0.411010518,0.7886115944
+pos2,principal,0,pre_2007,5,577,21,11,35,0,nivel,principal,pr_auc,0.2842583436,0.02201621692,0.4948899637
+pos2,principal,0,pre_2007,5,577,21,11,35,0,nivel,principal,brier,0.03356164224,0.02259697253,0.05327176707
+pos2,principal,0,pre_2007,5,577,21,11,35,0,nivel,rf,auroc,0.6479102432,0.3920522618,0.7626064596
+pos2,principal,0,pre_2007,5,577,21,11,35,0,nivel,rf,pr_auc,0.07927111048,0.02155366778,0.2900052852
+pos2,principal,0,pre_2007,5,577,21,11,35,0,nivel,rf,brier,0.03931553335,0.02662972585,0.06184694195
+pos2,principal,0,pre_2007,5,577,21,11,35,0,diferenca,principal - ingenuo,auroc,0.2550959233,-0.145378985,0.4453864369
+pos2,principal,0,pre_2007,5,577,21,11,35,0,diferenca,principal - ingenuo,pr_auc,0.2524026366,-0.006435158641,0.4414149058
+pos2,principal,0,pre_2007,5,577,21,11,35,0,diferenca,principal - ingenuo,brier,-0.003082249523,-0.01091043889,0.002444325809
+pos2,principal,0,pre_2007,5,577,21,11,35,0,diferenca,credito - ingenuo,auroc,0.2805327167,-0.1397144214,0.4999839585
+pos2,principal,0,pre_2007,5,577,21,11,35,0,diferenca,credito - ingenuo,pr_auc,0.1008648075,-0.006844903639,0.3381501483
+pos2,principal,0,pre_2007,5,577,21,11,35,0,diferenca,credito - ingenuo,brier,-0.0005093247116,-0.006047196529,0.003606846635
+pos2,principal,0,pre_2007,5,577,21,11,35,0,diferenca,principal - credito,auroc,-0.02543679342,-0.0943638042,0.04869403883
+pos2,principal,0,pre_2007,5,577,21,11,35,0,diferenca,principal - credito,pr_auc,0.1515378291,-0.06506320825,0.2844266565
+pos2,principal,0,pre_2007,5,577,21,11,35,0,diferenca,principal - credito,brier,-0.002572924812,-0.00695126875,0.001976855237
+pos2,principal,0,pre_2007,5,577,21,11,35,0,diferenca,rf - principal,auroc,-0.03348749572,-0.07176294876,0.0301686153
+pos2,principal,0,pre_2007,5,577,21,11,35,0,diferenca,rf - principal,pr_auc,-0.2049872332,-0.3033731499,0.0003315470664
+pos2,principal,0,pre_2007,5,577,21,11,35,0,diferenca,rf - principal,brier,0.005753891111,0.002055482513,0.009477397725
+pos2,principal,0,pre_2007,5,577,21,11,35,0,diferenca,rf - ingenuo,auroc,0.2216084275,-0.1614560965,0.4219619662
+pos2,principal,0,pre_2007,5,577,21,11,35,0,diferenca,rf - ingenuo,pr_auc,0.04741540347,-0.005740607464,0.2354013734
+pos2,principal,0,pre_2007,5,577,21,11,35,0,diferenca,rf - ingenuo,brier,0.002671641588,-0.002031818678,0.006075768183
+pos2,principal,0,pre_2007,5,577,21,11,35,0,diferenca,rf - credito,auroc,-0.05892428914,-0.1229932036,0.04219608103
+pos2,principal,0,pre_2007,5,577,21,11,35,0,diferenca,rf - credito,pr_auc,-0.053449404,-0.2322505487,0.06957852168
+pos2,principal,0,pre_2007,5,577,21,11,35,0,diferenca,rf - credito,brier,0.003180966299,-0.0001960441783,0.006482535272
+fin,principal,0,todas,5,753,49,25,49,0,nivel,ingenuo,auroc,0.1665410482,0.08523059368,0.3868623275
+fin,principal,0,todas,5,753,49,25,49,0,nivel,ingenuo,pr_auc,0.04120735025,0.0214302417,0.08984569832
+fin,principal,0,todas,5,753,49,25,49,0,nivel,ingenuo,brier,0.06159093417,0.02772787111,0.1187455771
+fin,principal,0,todas,5,753,49,25,49,0,nivel,credito,auroc,0.702255334,0.5952275028,0.780634343
+fin,principal,0,todas,5,753,49,25,49,0,nivel,credito,pr_auc,0.2229413674,0.068240447,0.3694221564
+fin,principal,0,todas,5,753,49,25,49,0,nivel,credito,brier,0.05704233209,0.02901822906,0.1050898169
+fin,principal,0,todas,5,753,49,25,49,0,nivel,principal,auroc,0.733940167,0.6212727273,0.8187203869
+fin,principal,0,todas,5,753,49,25,49,0,nivel,principal,pr_auc,0.3076816282,0.1033320145,0.4606817995
+fin,principal,0,todas,5,753,49,25,49,0,nivel,principal,brier,0.0544510033,0.0259470396,0.1047415167
+fin,principal,0,todas,5,753,49,25,49,0,nivel,rf,auroc,0.7206922542,0.5815220412,0.7914062048
+fin,principal,0,todas,5,753,49,25,49,0,nivel,rf,pr_auc,0.122696728,0.04644352749,0.2495068185
+fin,principal,0,todas,5,753,49,25,49,0,nivel,rf,brier,0.06057832303,0.03089893682,0.1100359762
+fin,principal,0,todas,5,753,49,25,49,0,diferenca,principal - ingenuo,auroc,0.5673991187,0.2764009283,0.6691062444
+fin,principal,0,todas,5,753,49,25,49,0,diferenca,principal - ingenuo,pr_auc,0.266474278,0.07854595296,0.4063552805
+fin,principal,0,todas,5,753,49,25,49,0,diferenca,principal - ingenuo,brier,-0.00713993087,-0.01678703601,-4.621157839e-05
+fin,principal,0,todas,5,753,49,25,49,0,diferenca,credito - ingenuo,auroc,0.5357142857,0.2613502738,0.6068572181
+fin,principal,0,todas,5,753,49,25,49,0,diferenca,credito - ingenuo,pr_auc,0.1817340172,0.04343513305,0.2909409865
+fin,principal,0,todas,5,753,49,25,49,0,diferenca,credito - ingenuo,brier,-0.004548602087,-0.01415125195,0.00202065592
+fin,principal,0,todas,5,753,49,25,49,0,diferenca,principal - credito,auroc,0.03168483302,-0.03164203216,0.09426649165
+fin,principal,0,todas,5,753,49,25,49,0,diferenca,principal - credito,pr_auc,0.08474026079,-0.0273325244,0.2453897527
+fin,principal,0,todas,5,753,49,25,49,0,diferenca,principal - credito,brier,-0.002591328783,-0.007639029175,0.002436869197
+fin,principal,0,todas,5,753,49,25,49,0,diferenca,rf - principal,auroc,-0.0132479128,-0.08765722575,0.03858658772
+fin,principal,0,todas,5,753,49,25,49,0,diferenca,rf - principal,pr_auc,-0.1849849003,-0.2976282064,-0.04995100801
+fin,principal,0,todas,5,753,49,25,49,0,diferenca,rf - principal,brier,0.006127319726,0.002329255809,0.01051039072
+fin,principal,0,todas,5,753,49,25,49,0,diferenca,rf - ingenuo,auroc,0.5541512059,0.2242189797,0.6693280534
+fin,principal,0,todas,5,753,49,25,49,0,diferenca,rf - ingenuo,pr_auc,0.08148937772,0.0224592816,0.1683477812
+fin,principal,0,todas,5,753,49,25,49,0,diferenca,rf - ingenuo,brier,-0.001012611144,-0.008962889499,0.00490866535
+fin,principal,0,todas,5,753,49,25,49,0,diferenca,rf - credito,auroc,0.01843692022,-0.07948524995,0.1035976432
+fin,principal,0,todas,5,753,49,25,49,0,diferenca,rf - credito,pr_auc,-0.1002446395,-0.183845364,-0.00142196027
+fin,principal,0,todas,5,753,49,25,49,0,diferenca,rf - credito,brier,0.003535990944,-0.0008417387062,0.008180310684
+fin,principal,0,sem_2007_08,5,701,23,12,46,0,nivel,ingenuo,auroc,0.3203796332,0.2183384711,0.5698418848
+fin,principal,0,sem_2007_08,5,701,23,12,46,0,nivel,ingenuo,pr_auc,0.0245606125,0.01394665505,0.05190120812
+fin,principal,0,sem_2007_08,5,701,23,12,46,0,nivel,ingenuo,brier,0.03374649411,0.01650529768,0.05981935696
+fin,principal,0,sem_2007_08,5,701,23,12,46,0,nivel,credito,auroc,0.723483391,0.4216258341,0.8156139541
+fin,principal,0,sem_2007_08,5,701,23,12,46,0,nivel,credito,pr_auc,0.1131467783,0.01534223586,0.3037480946
+fin,principal,0,sem_2007_08,5,701,23,12,46,0,nivel,credito,brier,0.0334833877,0.01997608339,0.05494445663
+fin,principal,0,sem_2007_08,5,701,23,12,46,0,nivel,principal,auroc,0.7535590612,0.469904731,0.8585177221
+fin,principal,0,sem_2007_08,5,701,23,12,46,0,nivel,principal,pr_auc,0.2843328747,0.01990404637,0.5084749087
+fin,principal,0,sem_2007_08,5,701,23,12,46,0,nivel,principal,brier,0.02982776989,0.01742383013,0.04866810865
+fin,principal,0,sem_2007_08,5,701,23,12,46,0,nivel,rf,auroc,0.6792356034,0.3897115047,0.7972611486
+fin,principal,0,sem_2007_08,5,701,23,12,46,0,nivel,rf,pr_auc,0.06791493103,0.01613769355,0.1793675544
+fin,principal,0,sem_2007_08,5,701,23,12,46,0,nivel,rf,brier,0.03662505449,0.02205802765,0.0587364665
+fin,principal,0,sem_2007_08,5,701,23,12,46,0,diferenca,principal - ingenuo,auroc,0.433179428,-0.07678498083,0.6012630473
+fin,principal,0,sem_2007_08,5,701,23,12,46,0,diferenca,principal - ingenuo,pr_auc,0.2597722622,2.708876351e-06,0.4589102544
+fin,principal,0,sem_2007_08,5,701,23,12,46,0,diferenca,principal - ingenuo,brier,-0.003918724217,-0.01236779593,0.002337757792
+fin,principal,0,sem_2007_08,5,701,23,12,46,0,diferenca,credito - ingenuo,auroc,0.4031037579,-0.1150858099,0.5623517074
+fin,principal,0,sem_2007_08,5,701,23,12,46,0,diferenca,credito - ingenuo,pr_auc,0.08858616577,-0.003561415973,0.253271466
+fin,principal,0,sem_2007_08,5,701,23,12,46,0,diferenca,credito - ingenuo,brier,-0.0002631064061,-0.005277636711,0.004190535347
+fin,principal,0,sem_2007_08,5,701,23,12,46,0,diferenca,principal - credito,auroc,0.03007567013,-0.03979339253,0.116867479
+fin,principal,0,sem_2007_08,5,701,23,12,46,0,diferenca,principal - credito,pr_auc,0.1711860965,-0.02312617806,0.3058051809
+fin,principal,0,sem_2007_08,5,701,23,12,46,0,diferenca,principal - credito,brier,-0.00365561781,-0.008558370776,0.0008422408952
+fin,principal,0,sem_2007_08,5,701,23,12,46,0,diferenca,rf - principal,auroc,-0.07432345774,-0.1435589662,-0.01305095121
+fin,principal,0,sem_2007_08,5,701,23,12,46,0,diferenca,rf - principal,pr_auc,-0.2164179437,-0.3467760331,-0.002814633874
+fin,principal,0,sem_2007_08,5,701,23,12,46,0,diferenca,rf - principal,brier,0.006797284605,0.003177534013,0.01129878459
+fin,principal,0,sem_2007_08,5,701,23,12,46,0,diferenca,rf - ingenuo,auroc,0.3588559702,-0.1343747608,0.527880004
+fin,principal,0,sem_2007_08,5,701,23,12,46,0,diferenca,rf - ingenuo,pr_auc,0.04335431853,-0.002576389871,0.1306622174
+fin,principal,0,sem_2007_08,5,701,23,12,46,0,diferenca,rf - ingenuo,brier,0.002878560389,-0.002115615451,0.007487510119
+fin,principal,0,sem_2007_08,5,701,23,12,46,0,diferenca,rf - credito,auroc,-0.04424778761,-0.1203129569,0.05186982395
+fin,principal,0,sem_2007_08,5,701,23,12,46,0,diferenca,rf - credito,pr_auc,-0.04523184724,-0.1666823701,0.009131435795
+fin,principal,0,sem_2007_08,5,701,23,12,46,0,diferenca,rf - credito,brier,0.003141666795,-0.0008039008778,0.0070772253
+fin,principal,0,pre_2007,5,567,23,12,35,0,nivel,ingenuo,auroc,0.3718030691,0.2497273206,0.5710140701
+fin,principal,0,pre_2007,5,567,23,12,35,0,nivel,ingenuo,pr_auc,0.03282724652,0.02332045174,0.06432108195
+fin,principal,0,pre_2007,5,567,23,12,35,0,nivel,ingenuo,brier,0.04024232261,0.02159210796,0.0731640095
+fin,principal,0,pre_2007,5,567,23,12,35,0,nivel,credito,auroc,0.7092391304,0.4257896436,0.8088372838
+fin,principal,0,pre_2007,5,567,23,12,35,0,nivel,credito,pr_auc,0.1349476835,0.02185837278,0.3788469994
+fin,principal,0,pre_2007,5,567,23,12,35,0,nivel,credito,brier,0.03968568356,0.02563682643,0.06647660546
+fin,principal,0,pre_2007,5,567,23,12,35,0,nivel,principal,auroc,0.7124360614,0.4194290811,0.8187124797
+fin,principal,0,pre_2007,5,567,23,12,35,0,nivel,principal,pr_auc,0.3192019216,0.02268389481,0.5324608718
+fin,principal,0,pre_2007,5,567,23,12,35,0,nivel,principal,brier,0.03591789656,0.0235795167,0.05880809017
+fin,principal,0,pre_2007,5,567,23,12,35,0,nivel,rf,auroc,0.6549712276,0.3866251769,0.7640491515
+fin,principal,0,pre_2007,5,567,23,12,35,0,nivel,rf,pr_auc,0.07665755137,0.02062187121,0.2169137871
+fin,principal,0,pre_2007,5,567,23,12,35,0,nivel,rf,brier,0.04365293813,0.02892195639,0.07056486821
+fin,principal,0,pre_2007,5,567,23,12,35,0,diferenca,principal - ingenuo,auroc,0.3406329923,-0.1412581287,0.516487942
+fin,principal,0,pre_2007,5,567,23,12,35,0,diferenca,principal - ingenuo,pr_auc,0.2863746751,-0.005848814911,0.4728730925
+fin,principal,0,pre_2007,5,567,23,12,35,0,diferenca,principal - ingenuo,brier,-0.004324426044,-0.01543495128,0.002854255021
+fin,principal,0,pre_2007,5,567,23,12,35,0,diferenca,credito - ingenuo,auroc,0.3374360614,-0.1231516873,0.5174191622
+fin,principal,0,pre_2007,5,567,23,12,35,0,diferenca,credito - ingenuo,pr_auc,0.1021204369,-0.007446999893,0.3258876961
+fin,principal,0,pre_2007,5,567,23,12,35,0,diferenca,credito - ingenuo,brier,-0.0005566390415,-0.007272691366,0.004422432521
+fin,principal,0,pre_2007,5,567,23,12,35,0,diferenca,principal - credito,auroc,0.003196930946,-0.07379981386,0.07134468511
+fin,principal,0,pre_2007,5,567,23,12,35,0,diferenca,principal - credito,pr_auc,0.1842542381,-0.05149407361,0.3135781938
+fin,principal,0,pre_2007,5,567,23,12,35,0,diferenca,principal - credito,brier,-0.003767787003,-0.009961196953,0.002059617853
+fin,principal,0,pre_2007,5,567,23,12,35,0,diferenca,rf - principal,auroc,-0.05746483376,-0.08988466578,0.01189380427
+fin,principal,0,pre_2007,5,567,23,12,35,0,diferenca,rf - principal,pr_auc,-0.2425443702,-0.3540350558,-0.002080168691
+fin,principal,0,pre_2007,5,567,23,12,35,0,diferenca,rf - principal,brier,0.00773504157,0.003189217546,0.01304916661
+fin,principal,0,pre_2007,5,567,23,12,35,0,diferenca,rf - ingenuo,auroc,0.2831681586,-0.1511726532,0.4539936263
+fin,principal,0,pre_2007,5,567,23,12,35,0,diferenca,rf - ingenuo,pr_auc,0.04383030485,-0.006908622734,0.1528261729
+fin,principal,0,pre_2007,5,567,23,12,35,0,diferenca,rf - ingenuo,brier,0.003410615525,-0.00314974701,0.008114934485
+fin,principal,0,pre_2007,5,567,23,12,35,0,diferenca,rf - credito,auroc,-0.05426790281,-0.1264358615,0.04526561178
+fin,principal,0,pre_2007,5,567,23,12,35,0,diferenca,rf - credito,pr_auc,-0.0582901321,-0.2339332952,0.0088676289
+fin,principal,0,pre_2007,5,567,23,12,35,0,diferenca,rf - credito,brier,0.003967254567,-0.0003302910319,0.00819839671
+winsor,principal,0,todas,5,732,47,24,49,0,nivel,ingenuo,auroc,0.1674328312,0.0826856527,0.4137743933
+winsor,principal,0,todas,5,732,47,24,49,0,nivel,ingenuo,pr_auc,0.04086395506,0.02112413844,0.0915820247
+winsor,principal,0,todas,5,732,47,24,49,0,nivel,ingenuo,brier,0.0608622581,0.02683520002,0.1213315444
+winsor,principal,0,todas,5,732,47,24,49,0,nivel,credito,auroc,0.6983848424,0.5916416765,0.7785032797
+winsor,principal,0,todas,5,732,47,24,49,0,nivel,credito,pr_auc,0.1543761159,0.05773393698,0.3011749365
+winsor,principal,0,todas,5,732,47,24,49,0,nivel,credito,brier,0.05800779434,0.02837061244,0.111980748
+winsor,principal,0,todas,5,732,47,24,49,0,nivel,principal,auroc,0.7231557695,0.6153175018,0.8057844362
+winsor,principal,0,todas,5,732,47,24,49,0,nivel,principal,pr_auc,0.2222836573,0.07215293316,0.4235681944
+winsor,principal,0,todas,5,732,47,24,49,0,nivel,principal,brier,0.0565030998,0.02562852012,0.1133165818
+winsor,principal,0,todas,5,732,47,24,49,0,nivel,rf,auroc,0.7029352384,0.5735534768,0.7739133218
+winsor,principal,0,todas,5,732,47,24,49,0,nivel,rf,pr_auc,0.1139316007,0.0462042416,0.2499858811
+winsor,principal,0,todas,5,732,47,24,49,0,nivel,rf,brier,0.06034987683,0.03043887487,0.1133363314
+winsor,principal,0,todas,5,732,47,24,49,0,diferenca,principal - ingenuo,auroc,0.5557229383,0.2333435692,0.6635981928
+winsor,principal,0,todas,5,732,47,24,49,0,diferenca,principal - ingenuo,pr_auc,0.1814197023,0.04231481945,0.3800486961
+winsor,principal,0,todas,5,732,47,24,49,0,diferenca,principal - ingenuo,brier,-0.004359158301,-0.01162825569,0.0009384569232
+winsor,principal,0,todas,5,732,47,24,49,0,diferenca,credito - ingenuo,auroc,0.5309520112,0.223097322,0.6083908146
+winsor,principal,0,todas,5,732,47,24,49,0,diferenca,credito - ingenuo,pr_auc,0.1135121608,0.03158329527,0.2217460134
+winsor,principal,0,todas,5,732,47,24,49,0,diferenca,credito - ingenuo,brier,-0.002854463768,-0.009449515204,0.001980077448
+winsor,principal,0,todas,5,732,47,24,49,0,diferenca,principal - credito,auroc,0.02477092716,-0.04377792227,0.08979355224
+winsor,principal,0,todas,5,732,47,24,49,0,diferenca,principal - credito,pr_auc,0.06790754147,-0.04169512096,0.2633882076
+winsor,principal,0,todas,5,732,47,24,49,0,diferenca,principal - credito,brier,-0.001504694533,-0.00616362434,0.00374241623
+winsor,principal,0,todas,5,732,47,24,49,0,diferenca,rf - principal,auroc,-0.02022053114,-0.08186398314,0.02307473263
+winsor,principal,0,todas,5,732,47,24,49,0,diferenca,rf - principal,pr_auc,-0.1083520566,-0.2865233638,-0.002868299754
+winsor,principal,0,todas,5,732,47,24,49,0,diferenca,rf - principal,brier,0.003846777029,-0.001684274486,0.008272088294
+winsor,principal,0,todas,5,732,47,24,49,0,diferenca,rf - ingenuo,auroc,0.5355024072,0.1847441919,0.6592648578
+winsor,principal,0,todas,5,732,47,24,49,0,diferenca,rf - ingenuo,pr_auc,0.07306764569,0.02088639259,0.1672851182
+winsor,principal,0,todas,5,732,47,24,49,0,diferenca,rf - ingenuo,brier,-0.0005123812717,-0.007868033847,0.004880696063
+winsor,principal,0,todas,5,732,47,24,49,0,diferenca,rf - credito,auroc,0.004550396024,-0.08788826887,0.08918618828
+winsor,principal,0,todas,5,732,47,24,49,0,diferenca,rf - credito,pr_auc,-0.04044451513,-0.1238083575,0.0358064741
+winsor,principal,0,todas,5,732,47,24,49,0,diferenca,rf - credito,brier,0.002342082496,-0.001622513148,0.006276205716
+winsor,principal,0,sem_2007_08,5,683,21,11,46,0,nivel,ingenuo,auroc,0.3441591138,0.2302988126,0.5848919961
+winsor,principal,0,sem_2007_08,5,683,21,11,46,0,nivel,ingenuo,pr_auc,0.02367215359,0.01432235592,0.04757094673
+winsor,principal,0,sem_2007_08,5,683,21,11,46,0,nivel,ingenuo,brier,0.03193071937,0.01668079415,0.05485706101
+winsor,principal,0,sem_2007_08,5,683,21,11,46,0,nivel,credito,auroc,0.7159761185,0.4232539233,0.8160643089
+winsor,principal,0,sem_2007_08,5,683,21,11,46,0,nivel,credito,pr_auc,0.0945746426,0.01590429679,0.2546281784
+winsor,principal,0,sem_2007_08,5,683,21,11,46,0,nivel,credito,brier,0.03198656099,0.02028720239,0.05089256929
+winsor,principal,0,sem_2007_08,5,683,21,11,46,0,nivel,principal,auroc,0.7334915839,0.4629357308,0.844035456
+winsor,principal,0,sem_2007_08,5,683,21,11,46,0,nivel,principal,pr_auc,0.2760814162,0.02111016334,0.505648848
+winsor,principal,0,sem_2007_08,5,683,21,11,46,0,nivel,principal,brier,0.02882850471,0.01731270595,0.0463726065
+winsor,principal,0,sem_2007_08,5,683,21,11,46,0,nivel,rf,auroc,0.6658034815,0.3956622339,0.7906799295
+winsor,principal,0,sem_2007_08,5,683,21,11,46,0,nivel,rf,pr_auc,0.06415527711,0.01695509933,0.1905619107
+winsor,principal,0,sem_2007_08,5,683,21,11,46,0,nivel,rf,brier,0.03491030284,0.02163778296,0.05473323604
+winsor,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,principal - ingenuo,auroc,0.3893324701,-0.0794622728,0.5685111419
+winsor,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,principal - ingenuo,pr_auc,0.2524092626,0.0008396136326,0.464668831
+winsor,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,principal - ingenuo,brier,-0.003102214668,-0.0101259118,0.002502001329
+winsor,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,credito - ingenuo,auroc,0.3718170047,-0.1194203371,0.5480348361
+winsor,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,credito - ingenuo,pr_auc,0.07090248902,-0.003366989825,0.2087763237
+winsor,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,credito - ingenuo,brier,5.584161277e-05,-0.004528443716,0.004051394678
+winsor,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,principal - credito,auroc,0.0175154654,-0.04752530687,0.1052676473
+winsor,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,principal - credito,pr_auc,0.1815067736,-0.01205993328,0.3359594468
+winsor,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,principal - credito,brier,-0.00315805628,-0.007376399779,0.0009790282549
+winsor,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,rf - principal,auroc,-0.06768810243,-0.137719076,-0.004855832503
+winsor,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,rf - principal,pr_auc,-0.2119261391,-0.348426905,-0.002963192161
+winsor,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,rf - principal,brier,0.006081798131,0.002623677906,0.009917614236
+winsor,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,rf - ingenuo,auroc,0.3216443677,-0.128205967,0.5017920413
+winsor,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,rf - ingenuo,pr_auc,0.04048312353,-0.002182162464,0.1479786975
+winsor,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,rf - ingenuo,brier,0.002979583463,-0.001488831851,0.007160526419
+winsor,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,rf - credito,auroc,-0.05017263703,-0.1251838875,0.05149918697
+winsor,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,rf - credito,pr_auc,-0.03041936549,-0.1200229581,0.03150674215
+winsor,principal,0,sem_2007_08,5,683,21,11,46,0,diferenca,rf - credito,brier,0.002923741851,-0.000884333427,0.006845729441
+winsor,principal,0,pre_2007,5,555,21,11,35,0,nivel,ingenuo,auroc,0.3967808097,0.2605941763,0.5805141376
+winsor,principal,0,pre_2007,5,555,21,11,35,0,nivel,ingenuo,pr_auc,0.03156217606,0.02338153349,0.05787623173
+winsor,principal,0,pre_2007,5,555,21,11,35,0,nivel,ingenuo,brier,0.03786285267,0.02184216415,0.06629463838
+winsor,principal,0,pre_2007,5,555,21,11,35,0,nivel,credito,auroc,0.7005974675,0.4215388655,0.8072199773
+winsor,principal,0,pre_2007,5,555,21,11,35,0,nivel,credito,pr_auc,0.11809188,0.02277375782,0.3567036003
+winsor,principal,0,pre_2007,5,555,21,11,35,0,nivel,credito,brier,0.03748860428,0.02515358117,0.06029502433
+winsor,principal,0,pre_2007,5,555,21,11,35,0,nivel,principal,auroc,0.6903870162,0.4127239709,0.8011036886
+winsor,principal,0,pre_2007,5,555,21,11,35,0,nivel,principal,pr_auc,0.3061421707,0.02403573713,0.5268579327
+winsor,principal,0,pre_2007,5,555,21,11,35,0,nivel,principal,brier,0.0346278706,0.02360107422,0.05514239859
+winsor,principal,0,pre_2007,5,555,21,11,35,0,nivel,rf,auroc,0.6393793472,0.3874659509,0.755399296
+winsor,principal,0,pre_2007,5,555,21,11,35,0,nivel,rf,pr_auc,0.07208384809,0.02166525421,0.2537155888
+winsor,principal,0,pre_2007,5,555,21,11,35,0,nivel,rf,brier,0.04159151556,0.0286408159,0.06480026155
+winsor,principal,0,pre_2007,5,555,21,11,35,0,diferenca,principal - ingenuo,auroc,0.2936062065,-0.1332134594,0.4772952208
+winsor,principal,0,pre_2007,5,555,21,11,35,0,diferenca,principal - ingenuo,pr_auc,0.2745799946,-0.004548955734,0.4744241842
+winsor,principal,0,pre_2007,5,555,21,11,35,0,diferenca,principal - ingenuo,brier,-0.003234982073,-0.01237675494,0.003178013238
+winsor,principal,0,pre_2007,5,555,21,11,35,0,diferenca,credito - ingenuo,auroc,0.3038166577,-0.1344222985,0.5047076277
+winsor,principal,0,pre_2007,5,555,21,11,35,0,diferenca,credito - ingenuo,pr_auc,0.08652970397,-0.00720267677,0.3047938941
+winsor,principal,0,pre_2007,5,555,21,11,35,0,diferenca,credito - ingenuo,brier,-0.0003742483935,-0.006467165226,0.003726107737
+winsor,principal,0,pre_2007,5,555,21,11,35,0,diferenca,principal - credito,auroc,-0.01021045122,-0.07855803237,0.06251463915
+winsor,principal,0,pre_2007,5,555,21,11,35,0,diferenca,principal - credito,pr_auc,0.1880502907,-0.03916702864,0.3299165979
+winsor,principal,0,pre_2007,5,555,21,11,35,0,diferenca,principal - credito,brier,-0.00286073368,-0.007778090914,0.002297416936
+winsor,principal,0,pre_2007,5,555,21,11,35,0,diferenca,rf - principal,auroc,-0.05100766899,-0.0874429555,0.02205070953
+winsor,principal,0,pre_2007,5,555,21,11,35,0,diferenca,rf - principal,pr_auc,-0.2340583226,-0.3512066347,-0.002312759073
+winsor,principal,0,pre_2007,5,555,21,11,35,0,diferenca,rf - principal,brier,0.006963644966,0.002745382015,0.01140070753
+winsor,principal,0,pre_2007,5,555,21,11,35,0,diferenca,rf - ingenuo,auroc,0.2425985375,-0.1525506315,0.428031534
+winsor,principal,0,pre_2007,5,555,21,11,35,0,diferenca,rf - ingenuo,pr_auc,0.04052167203,-0.005995413295,0.2017243432
+winsor,principal,0,pre_2007,5,555,21,11,35,0,diferenca,rf - ingenuo,brier,0.003728662892,-0.001926165292,0.007981725942
+winsor,principal,0,pre_2007,5,555,21,11,35,0,diferenca,rf - credito,auroc,-0.06121812021,-0.1293077248,0.04686291318
+winsor,principal,0,pre_2007,5,555,21,11,35,0,diferenca,rf - credito,pr_auc,-0.04600803194,-0.210572442,0.05138920072
+winsor,principal,0,pre_2007,5,555,21,11,35,0,diferenca,rf - credito,brier,0.004102911286,0.0002470949167,0.008193866187

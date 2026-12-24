@@ -1,0 +1,400 @@
+cenario,etapa,descricao,iso,obs,y1,crises
+base_h2_pos4,E0,base bruta,AUS,151,4,2
+base_h2_pos4,E0,base bruta,BEL,151,14,7
+base_h2_pos4,E0,base bruta,CAN,151,2,1
+base_h2_pos4,E0,base bruta,CHE,151,8,4
+base_h2_pos4,E0,base bruta,DEU,151,10,5
+base_h2_pos4,E0,base bruta,DNK,151,12,6
+base_h2_pos4,E0,base bruta,ESP,151,16,8
+base_h2_pos4,E0,base bruta,FIN,151,10,5
+base_h2_pos4,E0,base bruta,FRA,151,8,4
+base_h2_pos4,E0,base bruta,GBR,151,8,4
+base_h2_pos4,E0,base bruta,IRL,151,2,1
+base_h2_pos4,E0,base bruta,ITA,151,18,9
+base_h2_pos4,E0,base bruta,JPN,151,13,7
+base_h2_pos4,E0,base bruta,NLD,151,4,2
+base_h2_pos4,E0,base bruta,NOR,151,8,4
+base_h2_pos4,E0,base bruta,PRT,151,10,5
+base_h2_pos4,E0,base bruta,SWE,151,12,6
+base_h2_pos4,E0,base bruta,USA,151,12,6
+base_h2_pos4,E0,base bruta,TOTAL,2718,171,86
+base_h2_pos4,E1,sem pos-crise,AUS,141,4,2
+base_h2_pos4,E1,sem pos-crise,BEL,113,8,5
+base_h2_pos4,E1,sem pos-crise,CAN,146,2,1
+base_h2_pos4,E1,sem pos-crise,CHE,126,8,4
+base_h2_pos4,E1,sem pos-crise,DEU,126,10,5
+base_h2_pos4,E1,sem pos-crise,DNK,121,12,6
+base_h2_pos4,E1,sem pos-crise,ESP,112,14,7
+base_h2_pos4,E1,sem pos-crise,FIN,126,10,5
+base_h2_pos4,E1,sem pos-crise,FRA,131,8,4
+base_h2_pos4,E1,sem pos-crise,GBR,131,8,4
+base_h2_pos4,E1,sem pos-crise,IRL,146,2,1
+base_h2_pos4,E1,sem pos-crise,ITA,106,15,8
+base_h2_pos4,E1,sem pos-crise,JPN,116,12,7
+base_h2_pos4,E1,sem pos-crise,NLD,141,4,2
+base_h2_pos4,E1,sem pos-crise,NOR,131,8,4
+base_h2_pos4,E1,sem pos-crise,PRT,128,8,4
+base_h2_pos4,E1,sem pos-crise,SWE,121,12,6
+base_h2_pos4,E1,sem pos-crise,USA,121,12,6
+base_h2_pos4,E1,sem pos-crise,TOTAL,2283,157,81
+base_h2_pos4,E2,sem guerras,AUS,129,4,2
+base_h2_pos4,E2,sem guerras,BEL,106,8,5
+base_h2_pos4,E2,sem guerras,CAN,134,2,1
+base_h2_pos4,E2,sem guerras,CHE,115,8,4
+base_h2_pos4,E2,sem guerras,DEU,114,10,5
+base_h2_pos4,E2,sem guerras,DNK,109,12,6
+base_h2_pos4,E2,sem guerras,ESP,104,13,7
+base_h2_pos4,E2,sem guerras,FIN,114,10,5
+base_h2_pos4,E2,sem guerras,FRA,119,8,4
+base_h2_pos4,E2,sem guerras,GBR,119,8,4
+base_h2_pos4,E2,sem guerras,IRL,134,2,1
+base_h2_pos4,E2,sem guerras,ITA,95,15,8
+base_h2_pos4,E2,sem guerras,JPN,104,11,7
+base_h2_pos4,E2,sem guerras,NLD,129,4,2
+base_h2_pos4,E2,sem guerras,NOR,119,8,4
+base_h2_pos4,E2,sem guerras,PRT,116,7,4
+base_h2_pos4,E2,sem guerras,SWE,109,12,6
+base_h2_pos4,E2,sem guerras,USA,109,12,6
+base_h2_pos4,E2,sem guerras,TOTAL,2078,154,81
+base_h2_pos4,E3,sem os 2 ultimos anos (h=3: 3),AUS,127,4,2
+base_h2_pos4,E3,sem os 2 ultimos anos (h=3: 3),BEL,104,8,5
+base_h2_pos4,E3,sem os 2 ultimos anos (h=3: 3),CAN,132,2,1
+base_h2_pos4,E3,sem os 2 ultimos anos (h=3: 3),CHE,113,8,4
+base_h2_pos4,E3,sem os 2 ultimos anos (h=3: 3),DEU,112,10,5
+base_h2_pos4,E3,sem os 2 ultimos anos (h=3: 3),DNK,107,12,6
+base_h2_pos4,E3,sem os 2 ultimos anos (h=3: 3),ESP,102,13,7
+base_h2_pos4,E3,sem os 2 ultimos anos (h=3: 3),FIN,112,10,5
+base_h2_pos4,E3,sem os 2 ultimos anos (h=3: 3),FRA,117,8,4
+base_h2_pos4,E3,sem os 2 ultimos anos (h=3: 3),GBR,117,8,4
+base_h2_pos4,E3,sem os 2 ultimos anos (h=3: 3),IRL,132,2,1
+base_h2_pos4,E3,sem os 2 ultimos anos (h=3: 3),ITA,93,15,8
+base_h2_pos4,E3,sem os 2 ultimos anos (h=3: 3),JPN,102,11,7
+base_h2_pos4,E3,sem os 2 ultimos anos (h=3: 3),NLD,127,4,2
+base_h2_pos4,E3,sem os 2 ultimos anos (h=3: 3),NOR,117,8,4
+base_h2_pos4,E3,sem os 2 ultimos anos (h=3: 3),PRT,114,7,4
+base_h2_pos4,E3,sem os 2 ultimos anos (h=3: 3),SWE,107,12,6
+base_h2_pos4,E3,sem os 2 ultimos anos (h=3: 3),USA,107,12,6
+base_h2_pos4,E3,sem os 2 ultimos anos (h=3: 3),TOTAL,2042,154,81
+base_h2_pos4,E4,rotulo observavel (crisisJST ausente),AUS,127,4,2
+base_h2_pos4,E4,rotulo observavel (crisisJST ausente),BEL,104,8,5
+base_h2_pos4,E4,rotulo observavel (crisisJST ausente),CAN,132,2,1
+base_h2_pos4,E4,rotulo observavel (crisisJST ausente),CHE,113,8,4
+base_h2_pos4,E4,rotulo observavel (crisisJST ausente),DEU,112,10,5
+base_h2_pos4,E4,rotulo observavel (crisisJST ausente),DNK,107,12,6
+base_h2_pos4,E4,rotulo observavel (crisisJST ausente),ESP,102,13,7
+base_h2_pos4,E4,rotulo observavel (crisisJST ausente),FIN,112,10,5
+base_h2_pos4,E4,rotulo observavel (crisisJST ausente),FRA,117,8,4
+base_h2_pos4,E4,rotulo observavel (crisisJST ausente),GBR,117,8,4
+base_h2_pos4,E4,rotulo observavel (crisisJST ausente),IRL,88,2,1
+base_h2_pos4,E4,rotulo observavel (crisisJST ausente),ITA,93,15,8
+base_h2_pos4,E4,rotulo observavel (crisisJST ausente),JPN,102,11,7
+base_h2_pos4,E4,rotulo observavel (crisisJST ausente),NLD,127,4,2
+base_h2_pos4,E4,rotulo observavel (crisisJST ausente),NOR,117,8,4
+base_h2_pos4,E4,rotulo observavel (crisisJST ausente),PRT,114,7,4
+base_h2_pos4,E4,rotulo observavel (crisisJST ausente),SWE,107,12,6
+base_h2_pos4,E4,rotulo observavel (crisisJST ausente),USA,107,12,6
+base_h2_pos4,E4,rotulo observavel (crisisJST ausente),TOTAL,1998,154,81
+base_h2_pos4,E5,conjunto principal,AUS,121,4,2
+base_h2_pos4,E5,conjunto principal,BEL,89,5,3
+base_h2_pos4,E5,conjunto principal,CAN,78,0,0
+base_h2_pos4,E5,conjunto principal,CHE,108,8,4
+base_h2_pos4,E5,conjunto principal,DEU,101,9,5
+base_h2_pos4,E5,conjunto principal,DNK,102,12,6
+base_h2_pos4,E5,conjunto principal,ESP,75,9,5
+base_h2_pos4,E5,conjunto principal,FIN,108,10,5
+base_h2_pos4,E5,conjunto principal,FRA,90,4,2
+base_h2_pos4,E5,conjunto principal,GBR,105,8,4
+base_h2_pos4,E5,conjunto principal,IRL,73,2,1
+base_h2_pos4,E5,conjunto principal,ITA,81,11,6
+base_h2_pos4,E5,conjunto principal,JPN,86,10,6
+base_h2_pos4,E5,conjunto principal,NLD,92,2,1
+base_h2_pos4,E5,conjunto principal,NOR,112,8,4
+base_h2_pos4,E5,conjunto principal,PRT,93,6,3
+base_h2_pos4,E5,conjunto principal,SWE,104,12,6
+base_h2_pos4,E5,conjunto principal,USA,100,10,5
+base_h2_pos4,E5,conjunto principal,TOTAL,1718,130,68
+base_h2_pos4,E6,conjunto ampliado,AUS,121,4,2
+base_h2_pos4,E6,conjunto ampliado,BEL,89,5,3
+base_h2_pos4,E6,conjunto ampliado,CAN,68,0,0
+base_h2_pos4,E6,conjunto ampliado,CHE,74,6,3
+base_h2_pos4,E6,conjunto ampliado,DEU,85,9,5
+base_h2_pos4,E6,conjunto ampliado,DNK,98,8,4
+base_h2_pos4,E6,conjunto ampliado,ESP,36,4,2
+base_h2_pos4,E6,conjunto ampliado,FIN,83,6,3
+base_h2_pos4,E6,conjunto ampliado,FRA,90,4,2
+base_h2_pos4,E6,conjunto ampliado,GBR,89,6,3
+base_h2_pos4,E6,conjunto ampliado,IRL,67,2,1
+base_h2_pos4,E6,conjunto ampliado,ITA,37,4,2
+base_h2_pos4,E6,conjunto ampliado,JPN,60,5,3
+base_h2_pos4,E6,conjunto ampliado,NLD,91,2,1
+base_h2_pos4,E6,conjunto ampliado,NOR,112,8,4
+base_h2_pos4,E6,conjunto ampliado,PRT,24,2,1
+base_h2_pos4,E6,conjunto ampliado,SWE,100,11,6
+base_h2_pos4,E6,conjunto ampliado,USA,90,9,5
+base_h2_pos4,E6,conjunto ampliado,TOTAL,1414,95,50
+robustez_h3_pos4,E0,base bruta,AUS,151,6,2
+robustez_h3_pos4,E0,base bruta,BEL,151,21,7
+robustez_h3_pos4,E0,base bruta,CAN,151,3,1
+robustez_h3_pos4,E0,base bruta,CHE,151,12,4
+robustez_h3_pos4,E0,base bruta,DEU,151,15,5
+robustez_h3_pos4,E0,base bruta,DNK,151,18,6
+robustez_h3_pos4,E0,base bruta,ESP,151,24,8
+robustez_h3_pos4,E0,base bruta,FIN,151,15,5
+robustez_h3_pos4,E0,base bruta,FRA,151,12,4
+robustez_h3_pos4,E0,base bruta,GBR,151,12,4
+robustez_h3_pos4,E0,base bruta,IRL,151,3,1
+robustez_h3_pos4,E0,base bruta,ITA,151,27,9
+robustez_h3_pos4,E0,base bruta,JPN,151,19,7
+robustez_h3_pos4,E0,base bruta,NLD,151,6,2
+robustez_h3_pos4,E0,base bruta,NOR,151,12,4
+robustez_h3_pos4,E0,base bruta,PRT,151,15,5
+robustez_h3_pos4,E0,base bruta,SWE,151,18,6
+robustez_h3_pos4,E0,base bruta,USA,151,18,6
+robustez_h3_pos4,E0,base bruta,TOTAL,2718,256,86
+robustez_h3_pos4,E1,sem pos-crise,AUS,141,6,2
+robustez_h3_pos4,E1,sem pos-crise,BEL,113,11,5
+robustez_h3_pos4,E1,sem pos-crise,CAN,146,3,1
+robustez_h3_pos4,E1,sem pos-crise,CHE,126,12,4
+robustez_h3_pos4,E1,sem pos-crise,DEU,126,15,5
+robustez_h3_pos4,E1,sem pos-crise,DNK,121,18,6
+robustez_h3_pos4,E1,sem pos-crise,ESP,112,18,7
+robustez_h3_pos4,E1,sem pos-crise,FIN,126,15,5
+robustez_h3_pos4,E1,sem pos-crise,FRA,131,11,4
+robustez_h3_pos4,E1,sem pos-crise,GBR,131,12,4
+robustez_h3_pos4,E1,sem pos-crise,IRL,146,3,1
+robustez_h3_pos4,E1,sem pos-crise,ITA,106,22,8
+robustez_h3_pos4,E1,sem pos-crise,JPN,116,16,7
+robustez_h3_pos4,E1,sem pos-crise,NLD,141,6,2
+robustez_h3_pos4,E1,sem pos-crise,NOR,131,12,4
+robustez_h3_pos4,E1,sem pos-crise,PRT,128,12,4
+robustez_h3_pos4,E1,sem pos-crise,SWE,121,18,6
+robustez_h3_pos4,E1,sem pos-crise,USA,121,18,6
+robustez_h3_pos4,E1,sem pos-crise,TOTAL,2283,228,81
+robustez_h3_pos4,E2,sem guerras,AUS,129,6,2
+robustez_h3_pos4,E2,sem guerras,BEL,106,11,5
+robustez_h3_pos4,E2,sem guerras,CAN,134,3,1
+robustez_h3_pos4,E2,sem guerras,CHE,115,12,4
+robustez_h3_pos4,E2,sem guerras,DEU,114,15,5
+robustez_h3_pos4,E2,sem guerras,DNK,109,17,6
+robustez_h3_pos4,E2,sem guerras,ESP,104,17,7
+robustez_h3_pos4,E2,sem guerras,FIN,114,14,5
+robustez_h3_pos4,E2,sem guerras,FRA,119,11,4
+robustez_h3_pos4,E2,sem guerras,GBR,119,12,4
+robustez_h3_pos4,E2,sem guerras,IRL,134,3,1
+robustez_h3_pos4,E2,sem guerras,ITA,95,21,8
+robustez_h3_pos4,E2,sem guerras,JPN,104,14,7
+robustez_h3_pos4,E2,sem guerras,NLD,129,5,2
+robustez_h3_pos4,E2,sem guerras,NOR,119,12,4
+robustez_h3_pos4,E2,sem guerras,PRT,116,10,4
+robustez_h3_pos4,E2,sem guerras,SWE,109,18,6
+robustez_h3_pos4,E2,sem guerras,USA,109,18,6
+robustez_h3_pos4,E2,sem guerras,TOTAL,2078,219,81
+robustez_h3_pos4,E3,sem os 2 ultimos anos (h=3: 3),AUS,126,6,2
+robustez_h3_pos4,E3,sem os 2 ultimos anos (h=3: 3),BEL,103,11,5
+robustez_h3_pos4,E3,sem os 2 ultimos anos (h=3: 3),CAN,131,3,1
+robustez_h3_pos4,E3,sem os 2 ultimos anos (h=3: 3),CHE,112,12,4
+robustez_h3_pos4,E3,sem os 2 ultimos anos (h=3: 3),DEU,111,15,5
+robustez_h3_pos4,E3,sem os 2 ultimos anos (h=3: 3),DNK,106,17,6
+robustez_h3_pos4,E3,sem os 2 ultimos anos (h=3: 3),ESP,101,17,7
+robustez_h3_pos4,E3,sem os 2 ultimos anos (h=3: 3),FIN,111,14,5
+robustez_h3_pos4,E3,sem os 2 ultimos anos (h=3: 3),FRA,116,11,4
+robustez_h3_pos4,E3,sem os 2 ultimos anos (h=3: 3),GBR,116,12,4
+robustez_h3_pos4,E3,sem os 2 ultimos anos (h=3: 3),IRL,131,3,1
+robustez_h3_pos4,E3,sem os 2 ultimos anos (h=3: 3),ITA,92,21,8
+robustez_h3_pos4,E3,sem os 2 ultimos anos (h=3: 3),JPN,101,14,7
+robustez_h3_pos4,E3,sem os 2 ultimos anos (h=3: 3),NLD,126,5,2
+robustez_h3_pos4,E3,sem os 2 ultimos anos (h=3: 3),NOR,116,12,4
+robustez_h3_pos4,E3,sem os 2 ultimos anos (h=3: 3),PRT,113,10,4
+robustez_h3_pos4,E3,sem os 2 ultimos anos (h=3: 3),SWE,106,18,6
+robustez_h3_pos4,E3,sem os 2 ultimos anos (h=3: 3),USA,106,18,6
+robustez_h3_pos4,E3,sem os 2 ultimos anos (h=3: 3),TOTAL,2024,219,81
+robustez_h3_pos4,E4,rotulo observavel (crisisJST ausente),AUS,126,6,2
+robustez_h3_pos4,E4,rotulo observavel (crisisJST ausente),BEL,103,11,5
+robustez_h3_pos4,E4,rotulo observavel (crisisJST ausente),CAN,131,3,1
+robustez_h3_pos4,E4,rotulo observavel (crisisJST ausente),CHE,112,12,4
+robustez_h3_pos4,E4,rotulo observavel (crisisJST ausente),DEU,111,15,5
+robustez_h3_pos4,E4,rotulo observavel (crisisJST ausente),DNK,106,17,6
+robustez_h3_pos4,E4,rotulo observavel (crisisJST ausente),ESP,101,17,7
+robustez_h3_pos4,E4,rotulo observavel (crisisJST ausente),FIN,111,14,5
+robustez_h3_pos4,E4,rotulo observavel (crisisJST ausente),FRA,116,11,4
+robustez_h3_pos4,E4,rotulo observavel (crisisJST ausente),GBR,116,12,4
+robustez_h3_pos4,E4,rotulo observavel (crisisJST ausente),IRL,87,3,1
+robustez_h3_pos4,E4,rotulo observavel (crisisJST ausente),ITA,92,21,8
+robustez_h3_pos4,E4,rotulo observavel (crisisJST ausente),JPN,101,14,7
+robustez_h3_pos4,E4,rotulo observavel (crisisJST ausente),NLD,126,5,2
+robustez_h3_pos4,E4,rotulo observavel (crisisJST ausente),NOR,116,12,4
+robustez_h3_pos4,E4,rotulo observavel (crisisJST ausente),PRT,113,10,4
+robustez_h3_pos4,E4,rotulo observavel (crisisJST ausente),SWE,106,18,6
+robustez_h3_pos4,E4,rotulo observavel (crisisJST ausente),USA,106,18,6
+robustez_h3_pos4,E4,rotulo observavel (crisisJST ausente),TOTAL,1980,219,81
+robustez_h3_pos4,E5,conjunto principal,AUS,120,6,2
+robustez_h3_pos4,E5,conjunto principal,BEL,88,7,3
+robustez_h3_pos4,E5,conjunto principal,CAN,77,0,0
+robustez_h3_pos4,E5,conjunto principal,CHE,107,12,4
+robustez_h3_pos4,E5,conjunto principal,DEU,100,13,5
+robustez_h3_pos4,E5,conjunto principal,DNK,101,16,6
+robustez_h3_pos4,E5,conjunto principal,ESP,74,12,5
+robustez_h3_pos4,E5,conjunto principal,FIN,107,14,5
+robustez_h3_pos4,E5,conjunto principal,FRA,89,6,2
+robustez_h3_pos4,E5,conjunto principal,GBR,104,12,4
+robustez_h3_pos4,E5,conjunto principal,IRL,72,3,1
+robustez_h3_pos4,E5,conjunto principal,ITA,80,15,6
+robustez_h3_pos4,E5,conjunto principal,JPN,86,13,6
+robustez_h3_pos4,E5,conjunto principal,NLD,91,3,1
+robustez_h3_pos4,E5,conjunto principal,NOR,111,12,4
+robustez_h3_pos4,E5,conjunto principal,PRT,92,9,3
+robustez_h3_pos4,E5,conjunto principal,SWE,103,18,6
+robustez_h3_pos4,E5,conjunto principal,USA,99,15,5
+robustez_h3_pos4,E5,conjunto principal,TOTAL,1701,186,68
+robustez_h3_pos4,E6,conjunto ampliado,AUS,120,6,2
+robustez_h3_pos4,E6,conjunto ampliado,BEL,88,7,3
+robustez_h3_pos4,E6,conjunto ampliado,CAN,67,0,0
+robustez_h3_pos4,E6,conjunto ampliado,CHE,73,9,3
+robustez_h3_pos4,E6,conjunto ampliado,DEU,84,13,5
+robustez_h3_pos4,E6,conjunto ampliado,DNK,97,12,4
+robustez_h3_pos4,E6,conjunto ampliado,ESP,35,6,2
+robustez_h3_pos4,E6,conjunto ampliado,FIN,82,8,3
+robustez_h3_pos4,E6,conjunto ampliado,FRA,89,6,2
+robustez_h3_pos4,E6,conjunto ampliado,GBR,88,9,3
+robustez_h3_pos4,E6,conjunto ampliado,IRL,66,3,1
+robustez_h3_pos4,E6,conjunto ampliado,ITA,36,6,2
+robustez_h3_pos4,E6,conjunto ampliado,JPN,60,6,3
+robustez_h3_pos4,E6,conjunto ampliado,NLD,90,3,1
+robustez_h3_pos4,E6,conjunto ampliado,NOR,111,12,4
+robustez_h3_pos4,E6,conjunto ampliado,PRT,23,3,1
+robustez_h3_pos4,E6,conjunto ampliado,SWE,99,16,6
+robustez_h3_pos4,E6,conjunto ampliado,USA,89,13,5
+robustez_h3_pos4,E6,conjunto ampliado,TOTAL,1397,138,50
+robustez_h2_pos2,E0,base bruta,AUS,151,4,2
+robustez_h2_pos2,E0,base bruta,BEL,151,14,7
+robustez_h2_pos2,E0,base bruta,CAN,151,2,1
+robustez_h2_pos2,E0,base bruta,CHE,151,8,4
+robustez_h2_pos2,E0,base bruta,DEU,151,10,5
+robustez_h2_pos2,E0,base bruta,DNK,151,12,6
+robustez_h2_pos2,E0,base bruta,ESP,151,16,8
+robustez_h2_pos2,E0,base bruta,FIN,151,10,5
+robustez_h2_pos2,E0,base bruta,FRA,151,8,4
+robustez_h2_pos2,E0,base bruta,GBR,151,8,4
+robustez_h2_pos2,E0,base bruta,IRL,151,2,1
+robustez_h2_pos2,E0,base bruta,ITA,151,18,9
+robustez_h2_pos2,E0,base bruta,JPN,151,13,7
+robustez_h2_pos2,E0,base bruta,NLD,151,4,2
+robustez_h2_pos2,E0,base bruta,NOR,151,8,4
+robustez_h2_pos2,E0,base bruta,PRT,151,10,5
+robustez_h2_pos2,E0,base bruta,SWE,151,12,6
+robustez_h2_pos2,E0,base bruta,USA,151,12,6
+robustez_h2_pos2,E0,base bruta,TOTAL,2718,171,86
+robustez_h2_pos2,E1,sem pos-crise,AUS,145,4,2
+robustez_h2_pos2,E1,sem pos-crise,BEL,127,12,6
+robustez_h2_pos2,E1,sem pos-crise,CAN,148,2,1
+robustez_h2_pos2,E1,sem pos-crise,CHE,136,8,4
+robustez_h2_pos2,E1,sem pos-crise,DEU,136,10,5
+robustez_h2_pos2,E1,sem pos-crise,DNK,133,12,6
+robustez_h2_pos2,E1,sem pos-crise,ESP,127,15,8
+robustez_h2_pos2,E1,sem pos-crise,FIN,136,10,5
+robustez_h2_pos2,E1,sem pos-crise,FRA,139,8,4
+robustez_h2_pos2,E1,sem pos-crise,GBR,139,8,4
+robustez_h2_pos2,E1,sem pos-crise,IRL,148,2,1
+robustez_h2_pos2,E1,sem pos-crise,ITA,124,18,9
+robustez_h2_pos2,E1,sem pos-crise,JPN,130,13,7
+robustez_h2_pos2,E1,sem pos-crise,NLD,145,4,2
+robustez_h2_pos2,E1,sem pos-crise,NOR,139,8,4
+robustez_h2_pos2,E1,sem pos-crise,PRT,136,8,4
+robustez_h2_pos2,E1,sem pos-crise,SWE,133,12,6
+robustez_h2_pos2,E1,sem pos-crise,USA,133,12,6
+robustez_h2_pos2,E1,sem pos-crise,TOTAL,2454,166,84
+robustez_h2_pos2,E2,sem guerras,AUS,133,4,2
+robustez_h2_pos2,E2,sem guerras,BEL,118,12,6
+robustez_h2_pos2,E2,sem guerras,CAN,136,2,1
+robustez_h2_pos2,E2,sem guerras,CHE,124,8,4
+robustez_h2_pos2,E2,sem guerras,DEU,124,10,5
+robustez_h2_pos2,E2,sem guerras,DNK,121,12,6
+robustez_h2_pos2,E2,sem guerras,ESP,117,14,8
+robustez_h2_pos2,E2,sem guerras,FIN,124,10,5
+robustez_h2_pos2,E2,sem guerras,FRA,127,8,4
+robustez_h2_pos2,E2,sem guerras,GBR,127,8,4
+robustez_h2_pos2,E2,sem guerras,IRL,136,2,1
+robustez_h2_pos2,E2,sem guerras,ITA,112,18,9
+robustez_h2_pos2,E2,sem guerras,JPN,118,12,7
+robustez_h2_pos2,E2,sem guerras,NLD,133,4,2
+robustez_h2_pos2,E2,sem guerras,NOR,127,8,4
+robustez_h2_pos2,E2,sem guerras,PRT,124,7,4
+robustez_h2_pos2,E2,sem guerras,SWE,121,12,6
+robustez_h2_pos2,E2,sem guerras,USA,121,12,6
+robustez_h2_pos2,E2,sem guerras,TOTAL,2243,163,84
+robustez_h2_pos2,E3,sem os 2 ultimos anos (h=3: 3),AUS,131,4,2
+robustez_h2_pos2,E3,sem os 2 ultimos anos (h=3: 3),BEL,116,12,6
+robustez_h2_pos2,E3,sem os 2 ultimos anos (h=3: 3),CAN,134,2,1
+robustez_h2_pos2,E3,sem os 2 ultimos anos (h=3: 3),CHE,122,8,4
+robustez_h2_pos2,E3,sem os 2 ultimos anos (h=3: 3),DEU,122,10,5
+robustez_h2_pos2,E3,sem os 2 ultimos anos (h=3: 3),DNK,119,12,6
+robustez_h2_pos2,E3,sem os 2 ultimos anos (h=3: 3),ESP,115,14,8
+robustez_h2_pos2,E3,sem os 2 ultimos anos (h=3: 3),FIN,122,10,5
+robustez_h2_pos2,E3,sem os 2 ultimos anos (h=3: 3),FRA,125,8,4
+robustez_h2_pos2,E3,sem os 2 ultimos anos (h=3: 3),GBR,125,8,4
+robustez_h2_pos2,E3,sem os 2 ultimos anos (h=3: 3),IRL,134,2,1
+robustez_h2_pos2,E3,sem os 2 ultimos anos (h=3: 3),ITA,110,18,9
+robustez_h2_pos2,E3,sem os 2 ultimos anos (h=3: 3),JPN,116,12,7
+robustez_h2_pos2,E3,sem os 2 ultimos anos (h=3: 3),NLD,131,4,2
+robustez_h2_pos2,E3,sem os 2 ultimos anos (h=3: 3),NOR,125,8,4
+robustez_h2_pos2,E3,sem os 2 ultimos anos (h=3: 3),PRT,122,7,4
+robustez_h2_pos2,E3,sem os 2 ultimos anos (h=3: 3),SWE,119,12,6
+robustez_h2_pos2,E3,sem os 2 ultimos anos (h=3: 3),USA,119,12,6
+robustez_h2_pos2,E3,sem os 2 ultimos anos (h=3: 3),TOTAL,2207,163,84
+robustez_h2_pos2,E4,rotulo observavel (crisisJST ausente),AUS,131,4,2
+robustez_h2_pos2,E4,rotulo observavel (crisisJST ausente),BEL,116,12,6
+robustez_h2_pos2,E4,rotulo observavel (crisisJST ausente),CAN,134,2,1
+robustez_h2_pos2,E4,rotulo observavel (crisisJST ausente),CHE,122,8,4
+robustez_h2_pos2,E4,rotulo observavel (crisisJST ausente),DEU,122,10,5
+robustez_h2_pos2,E4,rotulo observavel (crisisJST ausente),DNK,119,12,6
+robustez_h2_pos2,E4,rotulo observavel (crisisJST ausente),ESP,115,14,8
+robustez_h2_pos2,E4,rotulo observavel (crisisJST ausente),FIN,122,10,5
+robustez_h2_pos2,E4,rotulo observavel (crisisJST ausente),FRA,125,8,4
+robustez_h2_pos2,E4,rotulo observavel (crisisJST ausente),GBR,125,8,4
+robustez_h2_pos2,E4,rotulo observavel (crisisJST ausente),IRL,90,2,1
+robustez_h2_pos2,E4,rotulo observavel (crisisJST ausente),ITA,110,18,9
+robustez_h2_pos2,E4,rotulo observavel (crisisJST ausente),JPN,116,12,7
+robustez_h2_pos2,E4,rotulo observavel (crisisJST ausente),NLD,131,4,2
+robustez_h2_pos2,E4,rotulo observavel (crisisJST ausente),NOR,125,8,4
+robustez_h2_pos2,E4,rotulo observavel (crisisJST ausente),PRT,122,7,4
+robustez_h2_pos2,E4,rotulo observavel (crisisJST ausente),SWE,119,12,6
+robustez_h2_pos2,E4,rotulo observavel (crisisJST ausente),USA,119,12,6
+robustez_h2_pos2,E4,rotulo observavel (crisisJST ausente),TOTAL,2163,163,84
+robustez_h2_pos2,E5,conjunto principal,AUS,125,4,2
+robustez_h2_pos2,E5,conjunto principal,BEL,97,8,4
+robustez_h2_pos2,E5,conjunto principal,CAN,78,0,0
+robustez_h2_pos2,E5,conjunto principal,CHE,115,8,4
+robustez_h2_pos2,E5,conjunto principal,DEU,111,9,5
+robustez_h2_pos2,E5,conjunto principal,DNK,114,12,6
+robustez_h2_pos2,E5,conjunto principal,ESP,84,10,6
+robustez_h2_pos2,E5,conjunto principal,FIN,118,10,5
+robustez_h2_pos2,E5,conjunto principal,FRA,94,4,2
+robustez_h2_pos2,E5,conjunto principal,GBR,113,8,4
+robustez_h2_pos2,E5,conjunto principal,IRL,75,2,1
+robustez_h2_pos2,E5,conjunto principal,ITA,96,14,7
+robustez_h2_pos2,E5,conjunto principal,JPN,98,11,6
+robustez_h2_pos2,E5,conjunto principal,NLD,96,2,1
+robustez_h2_pos2,E5,conjunto principal,NOR,120,8,4
+robustez_h2_pos2,E5,conjunto principal,PRT,101,6,3
+robustez_h2_pos2,E5,conjunto principal,SWE,116,12,6
+robustez_h2_pos2,E5,conjunto principal,USA,110,10,5
+robustez_h2_pos2,E5,conjunto principal,TOTAL,1861,138,71
+robustez_h2_pos2,E6,conjunto ampliado,AUS,125,4,2
+robustez_h2_pos2,E6,conjunto ampliado,BEL,97,8,4
+robustez_h2_pos2,E6,conjunto ampliado,CAN,68,0,0
+robustez_h2_pos2,E6,conjunto ampliado,CHE,80,6,3
+robustez_h2_pos2,E6,conjunto ampliado,DEU,95,9,5
+robustez_h2_pos2,E6,conjunto ampliado,DNK,110,8,4
+robustez_h2_pos2,E6,conjunto ampliado,ESP,40,4,2
+robustez_h2_pos2,E6,conjunto ampliado,FIN,89,6,3
+robustez_h2_pos2,E6,conjunto ampliado,FRA,94,4,2
+robustez_h2_pos2,E6,conjunto ampliado,GBR,95,6,3
+robustez_h2_pos2,E6,conjunto ampliado,IRL,69,2,1
+robustez_h2_pos2,E6,conjunto ampliado,ITA,41,4,2
+robustez_h2_pos2,E6,conjunto ampliado,JPN,65,5,3
+robustez_h2_pos2,E6,conjunto ampliado,NLD,95,2,1
+robustez_h2_pos2,E6,conjunto ampliado,NOR,120,8,4
+robustez_h2_pos2,E6,conjunto ampliado,PRT,26,2,1
+robustez_h2_pos2,E6,conjunto ampliado,SWE,112,11,6
+robustez_h2_pos2,E6,conjunto ampliado,USA,100,9,5
+robustez_h2_pos2,E6,conjunto ampliado,TOTAL,1521,98,51

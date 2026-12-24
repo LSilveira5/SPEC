@@ -1,0 +1,117 @@
+etapa,descricao,iso,inicio,motivo,cenario
+E0,base bruta,BEL,1870,sem ano anterior na base,base_h2_pos4
+E0,base bruta,CHE,1870,sem ano anterior na base,base_h2_pos4
+E1,sem pos-crise,BEL,1934,anos 1932/1933 na janela pos-crise de 1931,base_h2_pos4
+E1,sem pos-crise,BEL,1939,anos 1937/1938 na janela pos-crise de 1934,base_h2_pos4
+E1,sem pos-crise,ESP,1924,anos 1922/1923 na janela pos-crise de 1920,base_h2_pos4
+E1,sem pos-crise,ITA,1935,anos 1933/1934 na janela pos-crise de 1930,base_h2_pos4
+E1,sem pos-crise,PRT,1923,anos 1921/1922 na janela pos-crise de 1920,base_h2_pos4
+E4b,sem dado posterior a t (D12),FIN,1991,anos 1989/1990 excluidos (D12),base_h2_pos4
+E5,conjunto principal,BEL,1876,falta 1875: d2_credito,base_h2_pos4
+E5,conjunto principal,BEL,1885,falta 1883: d2_credito; 1884: d2_credito,base_h2_pos4
+E5,conjunto principal,CAN,1907,falta 1905: inclinacao; 1906: inclinacao,base_h2_pos4
+E5,conjunto principal,ESP,1883,falta 1881: d2_credito; 1882: d2_credito,base_h2_pos4
+E5,conjunto principal,ESP,1890,falta 1888: d2_credito; 1889: d2_credito,base_h2_pos4
+E5,conjunto principal,FRA,1882,falta 1880: d2_credito; 1881: d2_credito,base_h2_pos4
+E5,conjunto principal,FRA,1889,falta 1887: d2_credito; 1888: d2_credito,base_h2_pos4
+E5,conjunto principal,ITA,1873,"falta 1871: d2_credito,d2_credito_outros; 1872: inclinacao",base_h2_pos4
+E5,conjunto principal,ITA,1921,falta 1919: inclinacao; 1920: inclinacao,base_h2_pos4
+E5,conjunto principal,JPN,1871,"falta 1870: d2_credito,inclinacao,d2_credito_outros",base_h2_pos4
+E5,conjunto principal,NLD,1921,falta 1919: d2_credito; 1920: d2_credito,base_h2_pos4
+E5,conjunto principal,PRT,1920,falta 1919: d2_credito,base_h2_pos4
+E5,conjunto principal,USA,1873,"falta 1871: d2_credito,d2_credito_outros; 1872: d2_credito",base_h2_pos4
+E6,conjunto ampliado,CHE,1910,falta 1908: ca_pib; 1909: ca_pib,base_h2_pos4
+E6,conjunto ampliado,DNK,1877,falta 1875: d2_imoveis_real; 1876: d2_imoveis_real,base_h2_pos4
+E6,conjunto ampliado,DNK,1921,falta 1919: ca_pib; 1920: ca_pib,base_h2_pos4
+E6,conjunto ampliado,ESP,1913,falta 1911: d2_imoveis_real; 1912: d2_imoveis_real,base_h2_pos4
+E6,conjunto ampliado,ESP,1920,"falta 1919: d2_imoveis_real,ca_pib",base_h2_pos4
+E6,conjunto ampliado,ESP,1931,"falta 1929: d2_imoveis_real,ca_pib; 1930: d2_imoveis_real,ca_pib",base_h2_pos4
+E6,conjunto ampliado,FIN,1877,falta 1875: d2_imoveis_real; 1876: d2_imoveis_real,base_h2_pos4
+E6,conjunto ampliado,FIN,1900,falta 1898: d2_imoveis_real; 1899: d2_imoveis_real,base_h2_pos4
+E6,conjunto ampliado,GBR,1890,falta 1888: d2_imoveis_real; 1889: d2_imoveis_real,base_h2_pos4
+E6,conjunto ampliado,ITA,1887,falta 1885: d2_imoveis_real; 1886: d2_imoveis_real,base_h2_pos4
+E6,conjunto ampliado,ITA,1893,falta 1892: d2_imoveis_real,base_h2_pos4
+E6,conjunto ampliado,ITA,1907,falta 1905: d2_imoveis_real; 1906: d2_imoveis_real,base_h2_pos4
+E6,conjunto ampliado,ITA,1930,falta 1928: d2_imoveis_real; 1929: d2_imoveis_real,base_h2_pos4
+E6,conjunto ampliado,JPN,1890,falta 1888: d2_imoveis_real; 1889: d2_imoveis_real,base_h2_pos4
+E6,conjunto ampliado,JPN,1901,falta 1899: d2_imoveis_real; 1900: d2_imoveis_real,base_h2_pos4
+E6,conjunto ampliado,JPN,1907,falta 1906: d2_imoveis_real,base_h2_pos4
+E6,conjunto ampliado,PRT,1890,falta 1888: d2_imoveis_real; 1889: d2_imoveis_real,base_h2_pos4
+E6,conjunto ampliado,PRT,1931,falta 1929: d2_imoveis_real; 1930: d2_imoveis_real,base_h2_pos4
+E0,base bruta,BEL,1870,sem ano anterior na base,robustez_h3_pos4
+E0,base bruta,CHE,1870,sem ano anterior na base,robustez_h3_pos4
+E1,sem pos-crise,BEL,1934,anos 1931/1932/1933 na janela pos-crise de 1931,robustez_h3_pos4
+E1,sem pos-crise,BEL,1939,anos 1936/1937/1938 na janela pos-crise de 1934,robustez_h3_pos4
+E1,sem pos-crise,ESP,1924,anos 1921/1922/1923 na janela pos-crise de 1920,robustez_h3_pos4
+E1,sem pos-crise,ITA,1935,anos 1932/1933/1934 na janela pos-crise de 1930,robustez_h3_pos4
+E1,sem pos-crise,PRT,1923,anos 1920/1921/1922 na janela pos-crise de 1920,robustez_h3_pos4
+E4b,sem dado posterior a t (D12),FIN,1991,anos 1988/1989/1990 excluidos (D12),robustez_h3_pos4
+E5,conjunto principal,BEL,1876,falta 1875: d2_credito,robustez_h3_pos4
+E5,conjunto principal,BEL,1885,falta 1882: d2_credito; 1883: d2_credito; 1884: d2_credito,robustez_h3_pos4
+E5,conjunto principal,CAN,1907,falta 1904: inclinacao; 1905: inclinacao; 1906: inclinacao,robustez_h3_pos4
+E5,conjunto principal,ESP,1883,falta 1880: d2_credito; 1881: d2_credito; 1882: d2_credito,robustez_h3_pos4
+E5,conjunto principal,ESP,1890,falta 1888: d2_credito; 1889: d2_credito,robustez_h3_pos4
+E5,conjunto principal,FRA,1882,falta 1879: d2_credito; 1880: d2_credito; 1881: d2_credito,robustez_h3_pos4
+E5,conjunto principal,FRA,1889,falta 1887: d2_credito; 1888: d2_credito,robustez_h3_pos4
+E5,conjunto principal,ITA,1873,"falta 1870: d2_credito,d2_credito_outros; 1871: d2_credito,d2_credito_outros; 1872: inclinacao",robustez_h3_pos4
+E5,conjunto principal,ITA,1921,falta 1919: inclinacao; 1920: inclinacao,robustez_h3_pos4
+E5,conjunto principal,JPN,1871,"falta 1870: d2_credito,inclinacao,d2_credito_outros",robustez_h3_pos4
+E5,conjunto principal,NLD,1921,falta 1919: d2_credito; 1920: d2_credito,robustez_h3_pos4
+E5,conjunto principal,PRT,1920,falta 1919: d2_credito,robustez_h3_pos4
+E5,conjunto principal,USA,1873,"falta 1870: d2_credito,d2_credito_outros; 1871: d2_credito,d2_credito_outros; 1872: d2_credito",robustez_h3_pos4
+E6,conjunto ampliado,CHE,1910,falta 1907: ca_pib; 1908: ca_pib; 1909: ca_pib,robustez_h3_pos4
+E6,conjunto ampliado,DNK,1877,falta 1875: d2_imoveis_real; 1876: d2_imoveis_real,robustez_h3_pos4
+E6,conjunto ampliado,DNK,1921,falta 1919: ca_pib; 1920: ca_pib,robustez_h3_pos4
+E6,conjunto ampliado,ESP,1913,falta 1910: d2_imoveis_real; 1911: d2_imoveis_real; 1912: d2_imoveis_real,robustez_h3_pos4
+E6,conjunto ampliado,ESP,1920,"falta 1919: d2_imoveis_real,ca_pib",robustez_h3_pos4
+E6,conjunto ampliado,ESP,1931,"falta 1929: d2_imoveis_real,ca_pib; 1930: d2_imoveis_real,ca_pib",robustez_h3_pos4
+E6,conjunto ampliado,FIN,1877,falta 1874: d2_imoveis_real; 1875: d2_imoveis_real; 1876: d2_imoveis_real,robustez_h3_pos4
+E6,conjunto ampliado,FIN,1900,falta 1897: d2_imoveis_real; 1898: d2_imoveis_real; 1899: d2_imoveis_real,robustez_h3_pos4
+E6,conjunto ampliado,GBR,1890,falta 1887: d2_imoveis_real; 1888: d2_imoveis_real; 1889: d2_imoveis_real,robustez_h3_pos4
+E6,conjunto ampliado,ITA,1887,falta 1885: d2_imoveis_real; 1886: d2_imoveis_real,robustez_h3_pos4
+E6,conjunto ampliado,ITA,1893,falta 1892: d2_imoveis_real,robustez_h3_pos4
+E6,conjunto ampliado,ITA,1907,falta 1904: d2_imoveis_real; 1905: d2_imoveis_real; 1906: d2_imoveis_real,robustez_h3_pos4
+E6,conjunto ampliado,ITA,1930,falta 1927: d2_imoveis_real; 1928: d2_imoveis_real; 1929: d2_imoveis_real,robustez_h3_pos4
+E6,conjunto ampliado,JPN,1890,falta 1887: d2_imoveis_real; 1888: d2_imoveis_real; 1889: d2_imoveis_real,robustez_h3_pos4
+E6,conjunto ampliado,JPN,1901,falta 1898: d2_imoveis_real; 1899: d2_imoveis_real; 1900: d2_imoveis_real,robustez_h3_pos4
+E6,conjunto ampliado,JPN,1907,falta 1906: d2_imoveis_real,robustez_h3_pos4
+E6,conjunto ampliado,PRT,1890,falta 1887: d2_imoveis_real; 1888: d2_imoveis_real; 1889: d2_imoveis_real,robustez_h3_pos4
+E6,conjunto ampliado,PRT,1931,falta 1928: d2_imoveis_real; 1929: d2_imoveis_real; 1930: d2_imoveis_real,robustez_h3_pos4
+E0,base bruta,BEL,1870,sem ano anterior na base,robustez_h2_pos2
+E0,base bruta,CHE,1870,sem ano anterior na base,robustez_h2_pos2
+E1,sem pos-crise,BEL,1934,anos 1932/1933 na janela pos-crise de 1931,robustez_h2_pos2
+E1,sem pos-crise,PRT,1923,anos 1921/1922 na janela pos-crise de 1920,robustez_h2_pos2
+E4b,sem dado posterior a t (D12),FIN,1991,anos 1989/1990 excluidos (D12),robustez_h2_pos2
+E5,conjunto principal,BEL,1876,falta 1874: d2_credito; 1875: d2_credito,robustez_h2_pos2
+E5,conjunto principal,BEL,1885,falta 1883: d2_credito; 1884: d2_credito,robustez_h2_pos2
+E5,conjunto principal,CAN,1907,falta 1905: inclinacao; 1906: inclinacao,robustez_h2_pos2
+E5,conjunto principal,ESP,1883,falta 1881: d2_credito; 1882: d2_credito,robustez_h2_pos2
+E5,conjunto principal,ESP,1890,falta 1888: d2_credito; 1889: d2_credito,robustez_h2_pos2
+E5,conjunto principal,FRA,1882,falta 1880: d2_credito; 1881: d2_credito,robustez_h2_pos2
+E5,conjunto principal,FRA,1889,falta 1887: d2_credito; 1888: d2_credito,robustez_h2_pos2
+E5,conjunto principal,ITA,1873,"falta 1871: d2_credito,d2_credito_outros; 1872: inclinacao",robustez_h2_pos2
+E5,conjunto principal,ITA,1921,falta 1919: inclinacao; 1920: inclinacao,robustez_h2_pos2
+E5,conjunto principal,JPN,1871,"falta 1870: d2_credito,inclinacao,d2_credito_outros",robustez_h2_pos2
+E5,conjunto principal,NLD,1921,falta 1919: d2_credito; 1920: d2_credito,robustez_h2_pos2
+E5,conjunto principal,PRT,1920,falta 1919: d2_credito,robustez_h2_pos2
+E5,conjunto principal,USA,1873,"falta 1871: d2_credito,d2_credito_outros; 1872: d2_credito",robustez_h2_pos2
+E6,conjunto ampliado,CHE,1910,falta 1908: ca_pib; 1909: ca_pib,robustez_h2_pos2
+E6,conjunto ampliado,DNK,1877,falta 1875: d2_imoveis_real; 1876: d2_imoveis_real,robustez_h2_pos2
+E6,conjunto ampliado,DNK,1921,falta 1919: ca_pib; 1920: ca_pib,robustez_h2_pos2
+E6,conjunto ampliado,ESP,1913,falta 1911: d2_imoveis_real; 1912: d2_imoveis_real,robustez_h2_pos2
+E6,conjunto ampliado,ESP,1920,"falta 1919: d2_imoveis_real,ca_pib",robustez_h2_pos2
+E6,conjunto ampliado,ESP,1924,"falta 1923: d2_imoveis_real,ca_pib",robustez_h2_pos2
+E6,conjunto ampliado,ESP,1931,"falta 1929: d2_imoveis_real,ca_pib; 1930: d2_imoveis_real,ca_pib",robustez_h2_pos2
+E6,conjunto ampliado,FIN,1877,falta 1875: d2_imoveis_real; 1876: d2_imoveis_real,robustez_h2_pos2
+E6,conjunto ampliado,FIN,1900,falta 1898: d2_imoveis_real; 1899: d2_imoveis_real,robustez_h2_pos2
+E6,conjunto ampliado,GBR,1890,falta 1888: d2_imoveis_real; 1889: d2_imoveis_real,robustez_h2_pos2
+E6,conjunto ampliado,ITA,1887,falta 1885: d2_imoveis_real; 1886: d2_imoveis_real,robustez_h2_pos2
+E6,conjunto ampliado,ITA,1893,falta 1891: d2_imoveis_real; 1892: d2_imoveis_real,robustez_h2_pos2
+E6,conjunto ampliado,ITA,1907,falta 1905: d2_imoveis_real; 1906: d2_imoveis_real,robustez_h2_pos2
+E6,conjunto ampliado,ITA,1930,falta 1928: d2_imoveis_real; 1929: d2_imoveis_real,robustez_h2_pos2
+E6,conjunto ampliado,ITA,1935,falta 1933: d2_imoveis_real; 1934: d2_imoveis_real,robustez_h2_pos2
+E6,conjunto ampliado,JPN,1890,falta 1888: d2_imoveis_real; 1889: d2_imoveis_real,robustez_h2_pos2
+E6,conjunto ampliado,JPN,1901,falta 1899: d2_imoveis_real; 1900: d2_imoveis_real,robustez_h2_pos2
+E6,conjunto ampliado,JPN,1907,falta 1905: d2_imoveis_real; 1906: d2_imoveis_real,robustez_h2_pos2
+E6,conjunto ampliado,PRT,1890,falta 1888: d2_imoveis_real; 1889: d2_imoveis_real,robustez_h2_pos2
+E6,conjunto ampliado,PRT,1931,falta 1929: d2_imoveis_real; 1930: d2_imoveis_real,robustez_h2_pos2

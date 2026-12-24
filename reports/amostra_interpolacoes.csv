@@ -1,0 +1,533 @@
+iso,variavel,ano,classe,info_ate,padrao,pagina,trecho,conferencia,categoria,afeta,usa_futuro,decisao
+AUS,cpi,1879,coincidencia plausivel,1880,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+AUS,cpi,1885,coincidencia plausivel,1885,valor repetido desde 1884,,,,repeticao,cpi,nao,fica
+AUS,cpi,1886,coincidencia plausivel,1886,valor repetido desde 1884,,,,repeticao,cpi,nao,fica
+AUS,cpi,1889,coincidencia plausivel,1889,valor repetido desde 1888,,,,repeticao,cpi,nao,fica
+AUS,cpi,1890,coincidencia plausivel,1890,valor repetido desde 1888,,,,repeticao,cpi,nao,fica
+AUS,cpi,1891,coincidencia plausivel,1892,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+AUS,cpi,1894,coincidencia plausivel,1895,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+AUS,cpi,1896,coincidencia plausivel,1896,valor repetido desde 1895,,,,repeticao,cpi,nao,fica
+AUS,cpi,1897,coincidencia plausivel,1897,valor repetido desde 1895,,,,repeticao,cpi,nao,fica
+AUS,cpi,1900,coincidencia plausivel,1901,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+AUS,cpi,1909,coincidencia plausivel,1910,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+AUS,cpi,1924,coincidencia plausivel,1925,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+AUS,cpi,1931,coincidencia plausivel,1932,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+AUS,cpi,1933,coincidencia plausivel,1933,valor repetido desde 1932,,,,repeticao,cpi,nao,fica
+AUS,cpi,1934,coincidencia plausivel,1934,valor repetido desde 1932,,,,repeticao,cpi,nao,fica
+AUS,cpi,1937,coincidencia plausivel,1938,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+AUS,cpi,1940,coincidencia plausivel,1941,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+AUS,cpi,1943,coincidencia plausivel,1944,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+AUS,cpi,1945,coincidencia plausivel,1946,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+AUS,gdp,1881,so dados: possivel (isolado),1882,ponto medio geometrico,,,,interpolacao ou media de vizinhos,gdp,sim,fica
+AUS,hpnom,1882,coincidencia plausivel,1883,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+AUS,hpnom,1884,coincidencia plausivel,1885,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+AUS,hpnom,1902,coincidencia plausivel,1903,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+AUS,hpnom,1909,coincidencia plausivel,1910,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+AUS,hpnom,1911,coincidencia plausivel,1912,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+AUS,hpnom,1916,coincidencia plausivel,1917,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+AUS,hpnom,1924,coincidencia plausivel,1924,valor repetido desde 1923,,,,repeticao,hpnom,nao,fica
+AUS,hpnom,1925,coincidencia plausivel,1925,valor repetido desde 1923,,,,repeticao,hpnom,nao,fica
+AUS,hpnom,1936,coincidencia plausivel,1937,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+AUS,hpnom,1939,so dados: possivel (isolado),1940,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+AUS,hpnom,1944,coincidencia plausivel,1944,valor repetido desde 1943,,,,repeticao,hpnom,nao,fica
+AUS,hpnom,1945,coincidencia plausivel,1945,valor repetido desde 1943,,,,repeticao,hpnom,nao,fica
+AUS,hpnom,1946,coincidencia plausivel,1946,valor repetido desde 1943,,,,repeticao,hpnom,nao,fica
+AUS,hpnom,1947,coincidencia plausivel,1947,valor repetido desde 1943,,,,repeticao,hpnom,nao,fica
+AUS,hpnom,1948,coincidencia plausivel,1948,valor repetido desde 1943,,,,repeticao,hpnom,nao,fica
+AUS,hpnom,1949,coincidencia plausivel,1949,valor repetido desde 1943,,,,repeticao,hpnom,nao,fica
+AUS,hpnom,1952,coincidencia plausivel,1953,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+AUS,hpnom,1958,coincidencia plausivel,1959,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+AUS,ltrate,1944,coincidencia plausivel,1945,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,ltrate,sim,fica
+AUS,stir,1874,coincidencia plausivel,1875,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,stir,sim,fica
+AUS,stir,1883,coincidencia plausivel,1884,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,stir,sim,fica
+AUS,stir,1885,coincidencia plausivel,1887,crescimento linear constante 1884-1887,,,,interpolacao ou media de vizinhos,stir,sim,fica
+AUS,stir,1886,coincidencia plausivel,1887,crescimento linear constante 1884-1887,,,,interpolacao ou media de vizinhos,stir,sim,fica
+AUS,stir,1894,coincidencia plausivel,1896,crescimento linear constante 1893-1896,,,,interpolacao ou media de vizinhos,stir,sim,fica
+AUS,stir,1895,coincidencia plausivel,1896,crescimento linear constante 1893-1896,,,,interpolacao ou media de vizinhos,stir,sim,fica
+AUS,stir,1916,coincidencia plausivel,1917,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,stir,sim,fica
+AUS,stir,1922,so dados: provavel,1925,crescimento linear constante 1921-1925,,,,interpolacao ou media de vizinhos,stir,sim,fica
+AUS,stir,1923,so dados: provavel,1925,crescimento linear constante 1921-1925,,,,interpolacao ou media de vizinhos,stir,sim,fica
+AUS,stir,1924,so dados: provavel,1925,crescimento linear constante 1921-1925,,,,interpolacao ou media de vizinhos,stir,sim,fica
+BEL,ca,1976,coincidencia plausivel,1977,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,ca,sim,fica
+BEL,cpi,1892,coincidencia plausivel,1893,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+BEL,cpi,1894,coincidencia plausivel,1895,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+BEL,gdp,1915,so dados: provavel,1919,crescimento linear constante 1914-1919,,,,interpolacao ou media de vizinhos,gdp,sim,fica
+BEL,gdp,1916,so dados: provavel,1919,crescimento linear constante 1914-1919,,,,interpolacao ou media de vizinhos,gdp,sim,fica
+BEL,gdp,1917,so dados: provavel,1919,crescimento linear constante 1914-1919,,,,interpolacao ou media de vizinhos,gdp,sim,fica
+BEL,gdp,1918,so dados: provavel,1919,crescimento linear constante 1914-1919,,,,interpolacao ou media de vizinhos,gdp,sim,fica
+BEL,gdp,1942,so dados: possivel (isolado),1943,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,gdp,sim,fica
+BEL,gdp,1944,so dados: possivel (isolado),1945,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,gdp,sim,fica
+BEL,gdp,1955,coincidencia plausivel,1956,ponto medio geometrico,,,,interpolacao ou media de vizinhos,gdp,sim,fica
+BEL,hpnom,1912,coincidencia plausivel,1913,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+BEL,hpnom,1965,so dados: possivel (isolado),1966,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+BEL,thh,1957,so dados: possivel (isolado),1958,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,,sim,fica
+BEL,tloans,1934,so dados: possivel (isolado),1935,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,tloans,sim,fica
+BEL,tmort,1957,so dados: possivel (isolado),1958,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,,sim,fica
+CAN,cpi,1891,coincidencia plausivel,1891,valor repetido desde 1890,,,,repeticao,cpi,nao,fica
+CAN,cpi,1892,coincidencia plausivel,1892,valor repetido desde 1890,,,,repeticao,cpi,nao,fica
+CAN,cpi,1908,coincidencia plausivel,1909,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+CAN,cpi,1910,coincidencia plausivel,1911,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+CAN,cpi,1944,so dados: possivel (isolado),1945,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+CAN,ltrate,1898,coincidencia plausivel,1899,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,ltrate,sim,fica
+CAN,ltrate,1907,coincidencia plausivel,1908,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,ltrate,sim,fica
+CAN,stir,1937,coincidencia plausivel,1938,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,stir,sim,fica
+CAN,stir,1946,coincidencia plausivel,1947,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,stir,sim,fica
+CAN,tmort,1960,so dados: possivel (isolado),1961,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,,sim,fica
+CHE,cpi,2002,so dados: possivel (isolado),2003,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+CHE,hpnom,1936,so dados: possivel (isolado),1937,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+CHE,hpnom,1979,so dados: possivel (isolado),1980,ponto medio geometrico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+CHE,ltrate,1886,coincidencia plausivel,1887,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,ltrate,sim,fica
+CHE,stir,1909,coincidencia plausivel,1910,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,stir,sim,fica
+CHE,stir,1921,coincidencia plausivel,1922,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,stir,sim,fica
+CHE,stir,1926,coincidencia plausivel,1926,valor repetido desde 1925,,,,repeticao,stir,nao,fica
+CHE,stir,1927,coincidencia plausivel,1927,valor repetido desde 1925,,,,repeticao,stir,nao,fica
+CHE,stir,1928,coincidencia plausivel,1928,valor repetido desde 1925,,,,repeticao,stir,nao,fica
+CHE,stir,1929,coincidencia plausivel,1929,valor repetido desde 1925,,,,repeticao,stir,nao,fica
+CHE,stir,1937,coincidencia plausivel,1937,valor repetido desde 1936,,,,repeticao,stir,nao,fica
+CHE,stir,1938,coincidencia plausivel,1938,valor repetido desde 1936,,,,repeticao,stir,nao,fica
+CHE,stir,1939,coincidencia plausivel,1939,valor repetido desde 1936,,,,repeticao,stir,nao,fica
+CHE,stir,1940,coincidencia plausivel,1940,valor repetido desde 1936,,,,repeticao,stir,nao,fica
+CHE,stir,1941,coincidencia plausivel,1941,valor repetido desde 1936,,,,repeticao,stir,nao,fica
+CHE,stir,1942,coincidencia plausivel,1942,valor repetido desde 1936,,,,repeticao,stir,nao,fica
+CHE,stir,1943,coincidencia plausivel,1943,valor repetido desde 1936,,,,repeticao,stir,nao,fica
+CHE,stir,1944,coincidencia plausivel,1944,valor repetido desde 1936,,,,repeticao,stir,nao,fica
+CHE,stir,1945,coincidencia plausivel,1945,valor repetido desde 1936,,,,repeticao,stir,nao,fica
+CHE,stir,1946,coincidencia plausivel,1946,valor repetido desde 1936,,,,repeticao,stir,nao,fica
+CHE,stir,1947,coincidencia plausivel,1947,valor repetido desde 1936,,,,repeticao,stir,nao,fica
+CHE,stir,1948,coincidencia plausivel,1948,valor repetido desde 1936,,,,repeticao,stir,nao,fica
+CHE,stir,1949,coincidencia plausivel,1949,valor repetido desde 1936,,,,repeticao,stir,nao,fica
+CHE,stir,1950,coincidencia plausivel,1950,valor repetido desde 1936,,,,repeticao,stir,nao,fica
+CHE,stir,1951,coincidencia plausivel,1951,valor repetido desde 1936,,,,repeticao,stir,nao,fica
+CHE,stir,1952,coincidencia plausivel,1952,valor repetido desde 1936,,,,repeticao,stir,nao,fica
+CHE,stir,1953,coincidencia plausivel,1953,valor repetido desde 1936,,,,repeticao,stir,nao,fica
+CHE,stir,1954,coincidencia plausivel,1954,valor repetido desde 1936,,,,repeticao,stir,nao,fica
+CHE,stir,1955,coincidencia plausivel,1955,valor repetido desde 1936,,,,repeticao,stir,nao,fica
+CHE,stir,1956,coincidencia plausivel,1956,valor repetido desde 1936,,,,repeticao,stir,nao,fica
+CHE,stir,1960,coincidencia plausivel,1960,valor repetido desde 1959,,,,repeticao,stir,nao,fica
+CHE,stir,1961,coincidencia plausivel,1961,valor repetido desde 1959,,,,repeticao,stir,nao,fica
+CHE,stir,1962,coincidencia plausivel,1962,valor repetido desde 1959,,,,repeticao,stir,nao,fica
+CHE,stir,1963,coincidencia plausivel,1963,valor repetido desde 1959,,,,repeticao,stir,nao,fica
+CHE,stir,1991,so dados: possivel (isolado),1992,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,stir,sim,fica
+CHE,tloans,1972,so dados: possivel (isolado),1973,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,tloans,sim,fica
+DEU,cpi,1872,coincidencia plausivel,1873,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+DEU,cpi,1899,coincidencia plausivel,1900,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+DEU,cpi,1903,coincidencia plausivel,1903,valor repetido desde 1902,,,,repeticao,cpi,nao,fica
+DEU,cpi,1904,coincidencia plausivel,1904,valor repetido desde 1902,,,,repeticao,cpi,nao,fica
+DEU,cpi,1936,coincidencia plausivel,1938,crescimento linear constante 1935-1938,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+DEU,cpi,1937,coincidencia plausivel,1938,crescimento linear constante 1935-1938,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+DEU,hpnom,2004,so dados: possivel (isolado),2005,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+DEU,ltrate,1882,coincidencia plausivel,1883,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,ltrate,sim,fica
+DEU,ltrate,1885,coincidencia plausivel,1886,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,ltrate,sim,fica
+DEU,ltrate,1892,coincidencia plausivel,1893,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,ltrate,sim,fica
+DEU,tbus,1984,so dados: possivel (isolado),1985,ponto medio geometrico,,,,interpolacao ou media de vizinhos,,sim,fica
+DEU,tmort,1927,confirmado,1928,interpolacao linear,93,1927 is a linear interpolation,tmort base=7.333; formula=7.333,interpolacao ou media de vizinhos,,sim,fica
+DEU,tmort,1967,so dados: possivel (isolado),1968,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,,sim,fica
+DNK,cpi,1892,coincidencia plausivel,1893,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+DNK,cpi,1894,coincidencia plausivel,1896,crescimento linear constante 1893-1896,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+DNK,cpi,1895,coincidencia plausivel,1896,crescimento linear constante 1893-1896,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+DNK,cpi,1899,coincidencia plausivel,1900,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+DNK,cpi,1930,coincidencia plausivel,1931,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+DNK,cpi,1933,coincidencia plausivel,1934,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+DNK,cpi,1947,so dados: possivel (isolado),1948,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+DNK,gdp,1898,coincidencia plausivel,1899,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,gdp,sim,fica
+DNK,hpnom,1892,coincidencia plausivel,1892,valor repetido desde 1891,,,,repeticao,hpnom,nao,fica
+DNK,hpnom,1893,coincidencia plausivel,1893,valor repetido desde 1891,,,,repeticao,hpnom,nao,fica
+DNK,hpnom,1896,coincidencia plausivel,1897,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+DNK,hpnom,1898,coincidencia plausivel,1898,valor repetido desde 1897,,,,repeticao,hpnom,nao,fica
+DNK,hpnom,1899,coincidencia plausivel,1899,valor repetido desde 1897,,,,repeticao,hpnom,nao,fica
+DNK,hpnom,1942,so dados: possivel (isolado),1943,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+DNK,hpnom,1952,so dados: possivel (isolado),1953,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+DNK,ltrate,1872,coincidencia plausivel,1873,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,ltrate,sim,fica
+DNK,ltrate,1889,coincidencia plausivel,1890,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,ltrate,sim,fica
+DNK,ltrate,1902,coincidencia plausivel,1903,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,ltrate,sim,fica
+DNK,ltrate,1925,coincidencia plausivel,1926,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,ltrate,sim,fica
+DNK,stir,1894,coincidencia plausivel,1895,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,stir,sim,fica
+DNK,stir,1942,coincidencia plausivel,1942,valor repetido desde 1941,,,,repeticao,stir,nao,fica
+DNK,stir,1943,coincidencia plausivel,1943,valor repetido desde 1941,,,,repeticao,stir,nao,fica
+DNK,stir,1944,coincidencia plausivel,1944,valor repetido desde 1941,,,,repeticao,stir,nao,fica
+DNK,stir,1945,coincidencia plausivel,1945,valor repetido desde 1941,,,,repeticao,stir,nao,fica
+DNK,tloans,1946,so dados: possivel (isolado),1947,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,tloans,sim,fica
+DNK,tmort,1878,coincidencia plausivel,1879,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,,sim,fica
+DNK,tmort,1913,coincidencia plausivel,1914,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,,sim,fica
+ESP,cpi,2003,so dados: possivel (isolado),2004,ponto medio geometrico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+ESP,hpnom,1979,so dados: possivel (isolado),1980,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+ESP,ltrate,1920,coincidencia plausivel,1921,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,ltrate,sim,fica
+ESP,stir,1877,coincidencia plausivel,1878,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,stir,sim,fica
+ESP,stir,1892,coincidencia plausivel,1893,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,stir,sim,fica
+ESP,stir,1895,coincidencia plausivel,1896,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,stir,sim,fica
+ESP,stir,1903,coincidencia plausivel,1904,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,stir,sim,fica
+ESP,stir,1922,coincidencia plausivel,1923,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,stir,sim,fica
+ESP,stir,1924,coincidencia plausivel,1924,valor repetido desde 1923,,,,repeticao,stir,nao,fica
+ESP,stir,1925,coincidencia plausivel,1925,valor repetido desde 1923,,,,repeticao,stir,nao,fica
+ESP,stir,1926,coincidencia plausivel,1926,valor repetido desde 1923,,,,repeticao,stir,nao,fica
+ESP,stir,1927,coincidencia plausivel,1927,valor repetido desde 1923,,,,repeticao,stir,nao,fica
+ESP,stir,1950,coincidencia plausivel,1950,valor repetido desde 1949,,,,repeticao,stir,nao,fica
+ESP,stir,1951,coincidencia plausivel,1951,valor repetido desde 1949,,,,repeticao,stir,nao,fica
+ESP,stir,1952,coincidencia plausivel,1952,valor repetido desde 1949,,,,repeticao,stir,nao,fica
+ESP,stir,1953,coincidencia plausivel,1953,valor repetido desde 1949,,,,repeticao,stir,nao,fica
+ESP,stir,1962,coincidencia plausivel,1962,valor repetido desde 1961,,,,repeticao,stir,nao,fica
+ESP,stir,1963,coincidencia plausivel,1963,valor repetido desde 1961,,,,repeticao,stir,nao,fica
+ESP,stir,1964,coincidencia plausivel,1964,valor repetido desde 1961,,,,repeticao,stir,nao,fica
+ESP,stir,1965,coincidencia plausivel,1965,valor repetido desde 1961,,,,repeticao,stir,nao,fica
+ESP,stir,1966,coincidencia plausivel,1966,valor repetido desde 1961,,,,repeticao,stir,nao,fica
+ESP,stir,1973,coincidencia plausivel,1974,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,stir,sim,fica
+ESP,thh,1961,so dados: possivel (isolado),1962,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,,sim,fica
+ESP,thh,1970,so dados: possivel (isolado),1971,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,,sim,fica
+ESP,tmort,1907,coincidencia plausivel,1908,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,,sim,fica
+ESP,tmort,1970,so dados: possivel (isolado),1971,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,,sim,fica
+ESP,tmort,1985,confirmado,1986,media dos anos vizinhos,160,1985 average of 1984 & 1986,tmort base=2.96876e+06; formula=2.96876e+06,interpolacao ou media de vizinhos,,sim,fica
+FIN,cpi,1875,coincidencia plausivel,1875,valor repetido desde 1874,,,,repeticao,cpi,nao,fica
+FIN,cpi,1876,coincidencia plausivel,1876,valor repetido desde 1874,,,,repeticao,cpi,nao,fica
+FIN,cpi,1902,coincidencia plausivel,1902,valor repetido desde 1901,,,,repeticao,cpi,nao,fica
+FIN,cpi,1903,coincidencia plausivel,1903,valor repetido desde 1901,,,,repeticao,cpi,nao,fica
+FIN,cpi,1904,coincidencia plausivel,1904,valor repetido desde 1901,,,,repeticao,cpi,nao,fica
+FIN,cpi,1905,coincidencia plausivel,1905,valor repetido desde 1901,,,,repeticao,cpi,nao,fica
+FIN,cpi,1913,coincidencia plausivel,1913,valor repetido desde 1912,,,,repeticao,cpi,nao,fica
+FIN,cpi,1914,coincidencia plausivel,1914,valor repetido desde 1912,,,,repeticao,cpi,nao,fica
+FIN,hpnom,1931,so dados: possivel (isolado),1932,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+FIN,ltrate,1873,coincidencia plausivel,1873,valor repetido desde 1872,,,,repeticao,ltrate,nao,fica
+FIN,ltrate,1874,coincidencia plausivel,1874,valor repetido desde 1872,,,,repeticao,ltrate,nao,fica
+FIN,ltrate,1875,coincidencia plausivel,1875,valor repetido desde 1872,,,,repeticao,ltrate,nao,fica
+FIN,ltrate,1876,coincidencia plausivel,1876,valor repetido desde 1872,,,,repeticao,ltrate,nao,fica
+FIN,ltrate,1877,coincidencia plausivel,1877,valor repetido desde 1872,,,,repeticao,ltrate,nao,fica
+FIN,ltrate,1878,coincidencia plausivel,1878,valor repetido desde 1872,,,,repeticao,ltrate,nao,fica
+FIN,ltrate,1881,coincidencia plausivel,1881,valor repetido desde 1880,,,,repeticao,ltrate,nao,fica
+FIN,ltrate,1882,coincidencia plausivel,1882,valor repetido desde 1880,,,,repeticao,ltrate,nao,fica
+FIN,ltrate,1883,coincidencia plausivel,1883,valor repetido desde 1880,,,,repeticao,ltrate,nao,fica
+FIN,ltrate,1884,coincidencia plausivel,1884,valor repetido desde 1880,,,,repeticao,ltrate,nao,fica
+FIN,ltrate,1885,coincidencia plausivel,1885,valor repetido desde 1880,,,,repeticao,ltrate,nao,fica
+FIN,ltrate,1898,coincidencia plausivel,1899,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,ltrate,sim,fica
+FIN,ltrate,1905,coincidencia plausivel,1906,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,ltrate,sim,fica
+FIN,ltrate,1912,coincidencia plausivel,1913,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,ltrate,sim,fica
+FIN,ltrate,1932,coincidencia plausivel,1933,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,ltrate,sim,fica
+FIN,stir,1872,coincidencia plausivel,1872,valor repetido desde 1871,,,,repeticao,stir,nao,fica
+FIN,stir,1873,coincidencia plausivel,1873,valor repetido desde 1871,,,,repeticao,stir,nao,fica
+FIN,stir,1874,coincidencia plausivel,1874,valor repetido desde 1871,,,,repeticao,stir,nao,fica
+FIN,stir,1875,coincidencia plausivel,1875,valor repetido desde 1871,,,,repeticao,stir,nao,fica
+FIN,stir,1876,coincidencia plausivel,1877,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,stir,sim,fica
+FIN,stir,1882,coincidencia plausivel,1882,valor repetido desde 1881,,,,repeticao,stir,nao,fica
+FIN,stir,1883,coincidencia plausivel,1883,valor repetido desde 1881,,,,repeticao,stir,nao,fica
+FIN,stir,1884,coincidencia plausivel,1884,valor repetido desde 1881,,,,repeticao,stir,nao,fica
+FIN,stir,1885,coincidencia plausivel,1885,valor repetido desde 1881,,,,repeticao,stir,nao,fica
+FIN,stir,1901,coincidencia plausivel,1902,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,stir,sim,fica
+FIN,stir,1903,coincidencia plausivel,1903,valor repetido desde 1902,,,,repeticao,stir,nao,fica
+FIN,stir,1904,coincidencia plausivel,1904,valor repetido desde 1902,,,,repeticao,stir,nao,fica
+FIN,stir,1905,coincidencia plausivel,1905,valor repetido desde 1902,,,,repeticao,stir,nao,fica
+FIN,stir,1906,coincidencia plausivel,1906,valor repetido desde 1902,,,,repeticao,stir,nao,fica
+FIN,stir,1915,coincidencia plausivel,1916,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,stir,sim,fica
+FIN,stir,1919,coincidencia plausivel,1920,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,stir,sim,fica
+FIN,stir,1935,coincidencia plausivel,1935,valor repetido desde 1934,,,,repeticao,stir,nao,fica
+FIN,stir,1936,coincidencia plausivel,1936,valor repetido desde 1934,,,,repeticao,stir,nao,fica
+FIN,stir,1937,coincidencia plausivel,1937,valor repetido desde 1934,,,,repeticao,stir,nao,fica
+FIN,stir,1938,coincidencia plausivel,1938,valor repetido desde 1934,,,,repeticao,stir,nao,fica
+FIN,stir,1939,coincidencia plausivel,1939,valor repetido desde 1934,,,,repeticao,stir,nao,fica
+FIN,stir,1940,coincidencia plausivel,1940,valor repetido desde 1934,,,,repeticao,stir,nao,fica
+FIN,stir,1941,coincidencia plausivel,1941,valor repetido desde 1934,,,,repeticao,stir,nao,fica
+FIN,stir,1942,coincidencia plausivel,1942,valor repetido desde 1934,,,,repeticao,stir,nao,fica
+FIN,stir,1943,coincidencia plausivel,1943,valor repetido desde 1934,,,,repeticao,stir,nao,fica
+FIN,stir,1944,coincidencia plausivel,1944,valor repetido desde 1934,,,,repeticao,stir,nao,fica
+FIN,stir,1945,coincidencia plausivel,1945,valor repetido desde 1934,,,,repeticao,stir,nao,fica
+FIN,stir,1946,coincidencia plausivel,1946,valor repetido desde 1934,,,,repeticao,stir,nao,fica
+FIN,stir,1952,coincidencia plausivel,1952,valor repetido desde 1951,,,,repeticao,stir,nao,fica
+FIN,stir,1953,coincidencia plausivel,1953,valor repetido desde 1951,,,,repeticao,stir,nao,fica
+FIN,stir,1954,coincidencia plausivel,1954,valor repetido desde 1951,,,,repeticao,stir,nao,fica
+FIN,stir,1955,coincidencia plausivel,1955,valor repetido desde 1951,,,,repeticao,stir,nao,fica
+FIN,stir,1963,coincidencia plausivel,1963,valor repetido desde 1962,,,,repeticao,stir,nao,fica
+FIN,stir,1964,coincidencia plausivel,1964,valor repetido desde 1962,,,,repeticao,stir,nao,fica
+FIN,stir,1965,coincidencia plausivel,1965,valor repetido desde 1962,,,,repeticao,stir,nao,fica
+FIN,stir,1966,coincidencia plausivel,1966,valor repetido desde 1962,,,,repeticao,stir,nao,fica
+FIN,stir,1967,coincidencia plausivel,1967,valor repetido desde 1962,,,,repeticao,stir,nao,fica
+FIN,stir,1968,coincidencia plausivel,1968,valor repetido desde 1962,,,,repeticao,stir,nao,fica
+FIN,stir,1969,coincidencia plausivel,1969,valor repetido desde 1962,,,,repeticao,stir,nao,fica
+FIN,stir,1970,coincidencia plausivel,1970,valor repetido desde 1962,,,,repeticao,stir,nao,fica
+FIN,stir,1987,documentado com comovimento,1988,defasagem da fonte,64,First date of the year used as last date of previous year,sem igualdade exata,defasagem da fonte,stir,sim,excluido
+FIN,stir,1988,documentado com comovimento,1989,defasagem da fonte,64,First date of the year used as last date of previous year,sem igualdade exata,defasagem da fonte,stir,sim,excluido
+FIN,stir,1989,documentado com comovimento,1990,defasagem da fonte,64,First date of the year used as last date of previous year,sem igualdade exata,defasagem da fonte,stir,sim,excluido
+FIN,stir,1990,documentado com comovimento,1991,defasagem da fonte,64,First date of the year used as last date of previous year,sem igualdade exata,defasagem da fonte,stir,sim,excluido
+FIN,stir,1991,documentado com comovimento,1992,defasagem da fonte,64,First date of the year used as last date of previous year,sem igualdade exata,defasagem da fonte,stir,sim,excluido
+FIN,stir,1992,documentado com comovimento,1993,defasagem da fonte,64,First date of the year used as last date of previous year,sem igualdade exata,defasagem da fonte,stir,sim,excluido
+FIN,stir,1993,documentado com comovimento,1994,defasagem da fonte,64,First date of the year used as last date of previous year,sem igualdade exata,defasagem da fonte,stir,sim,excluido
+FIN,stir,1994,documentado com comovimento,1995,defasagem da fonte,64,First date of the year used as last date of previous year,sem igualdade exata,defasagem da fonte,stir,sim,excluido
+FIN,stir,1995,documentado com comovimento,1996,defasagem da fonte,64,First date of the year used as last date of previous year,sem igualdade exata,defasagem da fonte,stir,sim,excluido
+FIN,stir,1996,documentado com comovimento,1997,defasagem da fonte,64,First date of the year used as last date of previous year,sem igualdade exata,defasagem da fonte,stir,sim,excluido
+FIN,stir,1997,documentado com comovimento,1998,defasagem da fonte,64,First date of the year used as last date of previous year,sem igualdade exata,defasagem da fonte,stir,sim,excluido
+FIN,stir,1998,confirmado,1999,defasagem da fonte,64,First date of the year used as last date of previous year,"igual em t+1 a IRL, NLD, PRT",defasagem da fonte,stir,sim,excluido
+FIN,stir,1999,confirmado,2000,defasagem da fonte,64,First date of the year used as last date of previous year,"igual em t+1 a IRL, NLD, PRT",defasagem da fonte,stir,sim,excluido
+FIN,stir,2000,confirmado,2001,defasagem da fonte,64,First date of the year used as last date of previous year,"igual em t+1 a IRL, NLD, PRT",defasagem da fonte,stir,sim,excluido
+FIN,stir,2001,confirmado,2002,defasagem da fonte,64,First date of the year used as last date of previous year,"igual em t+1 a IRL, NLD, PRT",defasagem da fonte,stir,sim,excluido
+FIN,stir,2002,confirmado,2003,defasagem da fonte,64,First date of the year used as last date of previous year,"igual em t+1 a IRL, NLD, PRT",defasagem da fonte,stir,sim,excluido
+FIN,stir,2003,confirmado,2004,defasagem da fonte,64,First date of the year used as last date of previous year,"igual em t+1 a IRL, NLD, PRT",defasagem da fonte,stir,sim,excluido
+FIN,stir,2004,confirmado,2005,defasagem da fonte,64,First date of the year used as last date of previous year,"igual em t+1 a IRL, NLD, PRT",defasagem da fonte,stir,sim,excluido
+FIN,stir,2005,confirmado,2006,defasagem da fonte,64,First date of the year used as last date of previous year,"igual em t+1 a IRL, NLD, PRT",defasagem da fonte,stir,sim,excluido
+FIN,stir,2006,confirmado,2007,defasagem da fonte,64,First date of the year used as last date of previous year,"igual em t+1 a IRL, NLD, PRT",defasagem da fonte,stir,sim,excluido
+FIN,stir,2007,confirmado,2008,defasagem da fonte,64,First date of the year used as last date of previous year,"igual em t+1 a IRL, NLD, PRT",defasagem da fonte,stir,sim,excluido
+FIN,stir,2008,confirmado,2009,defasagem da fonte,64,First date of the year used as last date of previous year,"igual em t+1 a IRL, NLD, PRT",defasagem da fonte,stir,sim,excluido
+FIN,stir,2009,confirmado,2010,defasagem da fonte,64,First date of the year used as last date of previous year,"igual em t+1 a IRL, NLD, PRT",defasagem da fonte,stir,sim,excluido
+FIN,stir,2010,confirmado,2011,defasagem da fonte,64,First date of the year used as last date of previous year,"igual em t+1 a IRL, NLD, PRT",defasagem da fonte,stir,sim,excluido
+FIN,stir,2011,confirmado,2012,defasagem da fonte,64,First date of the year used as last date of previous year,"igual em t+1 a IRL, NLD, PRT",defasagem da fonte,stir,sim,excluido
+FIN,stir,2012,confirmado,2013,defasagem da fonte,64,First date of the year used as last date of previous year,"igual em t+1 a IRL, NLD, PRT",defasagem da fonte,stir,sim,excluido
+FIN,stir,2013,confirmado,2014,defasagem da fonte,64,First date of the year used as last date of previous year,"igual em t+1 a IRL, NLD, PRT",defasagem da fonte,stir,sim,excluido
+FIN,tmort,1932,so dados: provavel,1934,crescimento log-linear constante 1931-1934,,,,interpolacao ou media de vizinhos,,sim,fica
+FIN,tmort,1933,so dados: provavel,1934,crescimento log-linear constante 1931-1934,,,,interpolacao ou media de vizinhos,,sim,fica
+FIN,tmort,1974,so dados: provavel,1979,crescimento log-linear constante 1973-1979,,,,interpolacao ou media de vizinhos,,sim,fica
+FIN,tmort,1975,so dados: provavel,1979,crescimento log-linear constante 1973-1979,,,,interpolacao ou media de vizinhos,,sim,fica
+FIN,tmort,1976,so dados: provavel,1979,crescimento log-linear constante 1973-1979,,,,interpolacao ou media de vizinhos,,sim,fica
+FIN,tmort,1977,so dados: provavel,1979,crescimento log-linear constante 1973-1979,,,,interpolacao ou media de vizinhos,,sim,fica
+FIN,tmort,1978,so dados: provavel,1979,crescimento log-linear constante 1973-1979,,,,interpolacao ou media de vizinhos,,sim,fica
+FRA,cpi,1873,coincidencia plausivel,1873,valor repetido desde 1872,,,,repeticao,cpi,nao,fica
+FRA,cpi,1874,coincidencia plausivel,1874,valor repetido desde 1872,,,,repeticao,cpi,nao,fica
+FRA,cpi,1892,coincidencia plausivel,1893,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+FRA,cpi,1901,coincidencia plausivel,1901,valor repetido desde 1900,,,,repeticao,cpi,nao,fica
+FRA,cpi,1902,coincidencia plausivel,1902,valor repetido desde 1900,,,,repeticao,cpi,nao,fica
+FRA,cpi,1904,coincidencia plausivel,1904,valor repetido desde 1903,,,,repeticao,cpi,nao,fica
+FRA,cpi,1905,coincidencia plausivel,1905,valor repetido desde 1903,,,,repeticao,cpi,nao,fica
+FRA,cpi,1906,coincidencia plausivel,1908,crescimento linear constante 1905-1908,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+FRA,cpi,1907,coincidencia plausivel,1908,crescimento linear constante 1905-1908,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+FRA,cpi,1912,coincidencia plausivel,1912,valor repetido desde 1911,,,,repeticao,cpi,nao,fica
+FRA,cpi,1913,coincidencia plausivel,1913,valor repetido desde 1911,,,,repeticao,cpi,nao,fica
+FRA,cpi,1915,coincidencia plausivel,1916,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+FRA,cpi,1933,coincidencia plausivel,1934,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+FRA,cpi,1962,so dados: possivel (isolado),1963,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+FRA,cpi,1964,so dados: possivel (isolado),1965,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+FRA,hpnom,1891,coincidencia plausivel,1891,valor repetido desde 1890,,,,repeticao,hpnom,nao,fica
+FRA,hpnom,1892,coincidencia plausivel,1892,valor repetido desde 1890,,,,repeticao,hpnom,nao,fica
+FRA,hpnom,2014,so dados: possivel (isolado),2015,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+FRA,ltrate,1962,coincidencia plausivel,1963,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,ltrate,sim,fica
+FRA,stir,1871,coincidencia plausivel,1872,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,stir,sim,fica
+FRA,stir,1941,coincidencia plausivel,1942,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,stir,sim,fica
+FRA,tloans,1902,coincidencia plausivel,1903,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,tloans,sim,fica
+FRA,tloans,1908,coincidencia plausivel,1909,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,tloans,sim,fica
+FRA,tmort,1871,coincidencia plausivel,1872,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,,sim,fica
+FRA,tmort,1891,coincidencia plausivel,1892,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,,sim,fica
+FRA,tmort,1903,coincidencia plausivel,1904,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,,sim,fica
+FRA,tmort,1908,coincidencia plausivel,1910,crescimento linear constante 1907-1910,,,,interpolacao ou media de vizinhos,,sim,fica
+FRA,tmort,1909,coincidencia plausivel,1910,crescimento linear constante 1907-1910,,,,interpolacao ou media de vizinhos,,sim,fica
+FRA,tmort,1985,so dados: provavel,1987,crescimento log-linear constante 1984-1987,,,,interpolacao ou media de vizinhos,,sim,fica
+FRA,tmort,1986,so dados: provavel,1987,crescimento log-linear constante 1984-1987,,,,interpolacao ou media de vizinhos,,sim,fica
+FRA,tmort,2005,so dados: possivel (isolado),2006,ponto medio geometrico,,,,interpolacao ou media de vizinhos,,sim,fica
+GBR,cpi,1908,so dados: possivel (isolado),1909,ponto medio geometrico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+GBR,cpi,1935,so dados: possivel (isolado),1936,ponto medio geometrico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+GBR,cpi,2003,so dados: possivel (isolado),2004,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+GBR,hpnom,1984,coincidencia plausivel,1985,ponto medio geometrico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+GBR,ltrate,1875,coincidencia plausivel,1876,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,ltrate,sim,fica
+GBR,ltrate,1883,coincidencia plausivel,1884,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,ltrate,sim,fica
+GBR,ltrate,1893,coincidencia plausivel,1894,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,ltrate,sim,fica
+GBR,thh,1959,so dados: provavel,1963,crescimento log-linear constante 1958-1963,,,,interpolacao ou media de vizinhos,,sim,fica
+GBR,thh,1960,so dados: provavel,1963,crescimento log-linear constante 1958-1963,,,,interpolacao ou media de vizinhos,,sim,fica
+GBR,thh,1961,so dados: provavel,1963,crescimento log-linear constante 1958-1963,,,,interpolacao ou media de vizinhos,,sim,fica
+GBR,thh,1962,so dados: provavel,1963,crescimento log-linear constante 1958-1963,,,,interpolacao ou media de vizinhos,,sim,fica
+GBR,thh,1995,so dados: possivel (isolado),1996,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,,sim,fica
+IRL,cpi,1935,coincidencia plausivel,1936,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+IRL,gdp,1962,so dados: possivel (isolado),1963,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,gdp,sim,fica
+IRL,gdp,2019,so dados: provavel,2019,valor repetido desde 2018,,,,repeticao,gdp,nao,fica
+IRL,gdp,2020,so dados: provavel,2020,valor repetido desde 2018,,,,repeticao,gdp,nao,fica
+IRL,tloans,1968,so documento,1969,media de taxas de crescimento vizinhas (descrita para thh),103,the average of the growth rates in 1967 and 1969,thh base=0.245973; formula=0.148408,interpolacao ou media de vizinhos,tloans,sim,fica
+IRL,tloans,1970,confirmado,1971,interpolacao linear (descrita para thh),103,filled by interpolating linearly between 1969 and 1971,thh base=238.788; formula=238.593 | tloans base=973.608; formula=973.608,interpolacao ou media de vizinhos,tloans,sim,excluido
+ITA,cpi,1954,coincidencia plausivel,1956,crescimento linear constante 1953-1956,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+ITA,cpi,1955,coincidencia plausivel,1956,crescimento linear constante 1953-1956,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+ITA,cpi,1966,coincidencia plausivel,1967,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+ITA,cpi,1968,coincidencia plausivel,1969,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+ITA,cpi,1971,coincidencia plausivel,1972,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+ITA,cpi,2004,so dados: possivel (isolado),2005,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+ITA,stir,1900,coincidencia plausivel,1901,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,stir,sim,fica
+ITA,stir,1954,coincidencia plausivel,1954,valor repetido desde 1953,,,,repeticao,stir,nao,fica
+ITA,stir,1955,coincidencia plausivel,1955,valor repetido desde 1953,,,,repeticao,stir,nao,fica
+ITA,stir,1956,coincidencia plausivel,1956,valor repetido desde 1953,,,,repeticao,stir,nao,fica
+ITA,stir,1957,coincidencia plausivel,1957,valor repetido desde 1953,,,,repeticao,stir,nao,fica
+ITA,thh,1989,confirmado,1990,media dos anos vizinhos,110,1989: average of 1988 &,thh base=163474; formula=163474,interpolacao ou media de vizinhos,tloans,sim,excluido
+ITA,tmort,1937,so dados: possivel (isolado),1938,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,,sim,fica
+JPN,cpi,1945,so dados: possivel (isolado),1946,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+JPN,tbus,1985,so documento,1986,media dos anos vizinhos,120,simple average of 1984 value and 1986 value,tbus base=217.47; formula=221.549,interpolacao ou media de vizinhos,tloans,sim,fica
+JPN,tloans,1992,so documento,1993,media dos anos vizinhos,119,simple average of 1991 value and 1993 value,tloans base=441.302; formula=473.096,interpolacao ou media de vizinhos,tloans,sim,fica
+JPN,tmort,1911,coincidencia plausivel,1912,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,,sim,fica
+NLD,cpi,1943,coincidencia plausivel,1944,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+NLD,cpi,1947,so dados: possivel (isolado),1948,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+NLD,cpi,1952,coincidencia plausivel,1952,valor repetido desde 1951,,,,repeticao,cpi,nao,fica
+NLD,cpi,1953,coincidencia plausivel,1953,valor repetido desde 1951,,,,repeticao,cpi,nao,fica
+NLD,cpi,1955,so dados: provavel,1956,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+NLD,cpi,1965,so dados: possivel (isolado),1966,ponto medio geometrico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+NLD,gdp,1949,coincidencia plausivel,1950,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,gdp,sim,fica
+NLD,hpnom,1871,so dados: provavel,1872,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1873,so dados: provavel,1874,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1875,so dados: provavel,1876,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1877,so dados: provavel,1878,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1879,so dados: provavel,1880,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1881,so dados: provavel,1882,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1883,so dados: provavel,1884,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1885,so dados: provavel,1886,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1887,so dados: provavel,1888,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1889,so dados: provavel,1890,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1891,so dados: provavel,1892,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1893,so dados: provavel,1894,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1895,coincidencia plausivel,1895,valor repetido desde 1894,,,,repeticao,hpnom,nao,fica
+NLD,hpnom,1896,coincidencia plausivel,1896,valor repetido desde 1894,,,,repeticao,hpnom,nao,fica
+NLD,hpnom,1897,so dados: provavel,1898,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1899,so dados: provavel,1900,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1901,so dados: provavel,1902,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1903,so dados: provavel,1904,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1905,so dados: provavel,1906,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1907,so dados: provavel,1908,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1909,so dados: provavel,1910,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1911,so dados: provavel,1912,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1913,so dados: provavel,1914,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1915,so dados: provavel,1916,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1917,so dados: provavel,1918,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1919,so dados: provavel,1920,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1921,so dados: provavel,1922,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1923,so dados: provavel,1924,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1925,so dados: provavel,1926,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1927,so dados: provavel,1928,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1929,so dados: provavel,1930,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1931,so dados: provavel,1932,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1933,so dados: provavel,1934,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1935,so dados: provavel,1936,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1937,so dados: provavel,1938,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1939,so dados: provavel,1940,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1941,so dados: provavel,1942,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1943,so dados: provavel,1944,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1945,so dados: provavel,1946,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1947,so dados: provavel,1948,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1949,so dados: provavel,1950,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1951,so dados: provavel,1952,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1953,so dados: provavel,1954,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1955,so dados: provavel,1956,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1957,so dados: provavel,1958,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1959,so dados: provavel,1960,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1961,so dados: provavel,1962,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1963,so dados: provavel,1964,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1965,so dados: provavel,1966,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1967,so dados: provavel,1968,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,hpnom,1969,so dados: provavel,1970,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+NLD,ltrate,1897,coincidencia plausivel,1898,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,ltrate,sim,fica
+NLD,ltrate,1941,coincidencia plausivel,1942,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,ltrate,sim,fica
+NOR,ca,1874,coincidencia plausivel,1875,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,ca,sim,fica
+NOR,cpi,1889,so dados: possivel (isolado),1890,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+NOR,ltrate,1946,coincidencia plausivel,1947,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,ltrate,sim,fica
+NOR,stir,1942,coincidencia plausivel,1942,valor repetido desde 1941,,,,repeticao,stir,nao,fica
+NOR,stir,1943,coincidencia plausivel,1943,valor repetido desde 1941,,,,repeticao,stir,nao,fica
+NOR,stir,1944,coincidencia plausivel,1944,valor repetido desde 1941,,,,repeticao,stir,nao,fica
+NOR,stir,1945,coincidencia plausivel,1945,valor repetido desde 1941,,,,repeticao,stir,nao,fica
+NOR,stir,1947,coincidencia plausivel,1947,valor repetido desde 1946,,,,repeticao,stir,nao,fica
+NOR,stir,1948,coincidencia plausivel,1948,valor repetido desde 1946,,,,repeticao,stir,nao,fica
+NOR,stir,1949,coincidencia plausivel,1949,valor repetido desde 1946,,,,repeticao,stir,nao,fica
+NOR,stir,1950,coincidencia plausivel,1950,valor repetido desde 1946,,,,repeticao,stir,nao,fica
+NOR,stir,1951,coincidencia plausivel,1951,valor repetido desde 1946,,,,repeticao,stir,nao,fica
+NOR,stir,1952,coincidencia plausivel,1952,valor repetido desde 1946,,,,repeticao,stir,nao,fica
+NOR,stir,1953,coincidencia plausivel,1953,valor repetido desde 1946,,,,repeticao,stir,nao,fica
+NOR,stir,1954,coincidencia plausivel,1954,valor repetido desde 1946,,,,repeticao,stir,nao,fica
+NOR,stir,1957,coincidencia plausivel,1957,valor repetido desde 1956,,,,repeticao,stir,nao,fica
+NOR,stir,1958,coincidencia plausivel,1958,valor repetido desde 1956,,,,repeticao,stir,nao,fica
+NOR,stir,1959,coincidencia plausivel,1959,valor repetido desde 1956,,,,repeticao,stir,nao,fica
+NOR,stir,1960,coincidencia plausivel,1960,valor repetido desde 1956,,,,repeticao,stir,nao,fica
+NOR,stir,1961,coincidencia plausivel,1961,valor repetido desde 1956,,,,repeticao,stir,nao,fica
+NOR,stir,1962,coincidencia plausivel,1962,valor repetido desde 1956,,,,repeticao,stir,nao,fica
+NOR,stir,1963,coincidencia plausivel,1963,valor repetido desde 1956,,,,repeticao,stir,nao,fica
+NOR,stir,1964,coincidencia plausivel,1964,valor repetido desde 1956,,,,repeticao,stir,nao,fica
+NOR,tmort,1871,so dados: possivel (isolado),1872,ponto medio geometrico,,,,interpolacao ou media de vizinhos,,sim,fica
+NOR,tmort,1964,so dados: possivel (isolado),1965,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,,sim,fica
+NOR,tmort,1975,confirmado,1975,extrapolacao (fator fixo),140,calculated using previous year*1.25,tmort base=32135; formula=32135,extrapolacao,,nao,fica
+NOR,tmort,1976,confirmado,1976,extrapolacao (fator fixo),140,calculated using previous year*1.25,tmort base=40168.8; formula=40168.8,extrapolacao,,nao,fica
+NOR,tmort,1977,confirmado,1977,extrapolacao (fator fixo),140,calculated using previous year*1.25,tmort base=50210.9; formula=50210.9,extrapolacao,,nao,fica
+PRT,ca,1895,coincidencia plausivel,1896,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,ca,sim,fica
+PRT,ca,1910,coincidencia plausivel,1910,valor repetido desde 1909,,,,repeticao,ca,nao,fica
+PRT,ca,1911,coincidencia plausivel,1911,valor repetido desde 1909,,,,repeticao,ca,nao,fica
+PRT,cpi,1875,coincidencia plausivel,1876,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+PRT,cpi,1892,coincidencia plausivel,1894,crescimento linear constante 1891-1894,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+PRT,cpi,1893,coincidencia plausivel,1894,crescimento linear constante 1891-1894,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+PRT,cpi,1908,coincidencia plausivel,1909,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+PRT,cpi,1916,so dados: possivel (isolado),1917,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+PRT,cpi,1998,so dados: possivel (isolado),1999,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+PRT,gdp,1898,coincidencia plausivel,1899,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,gdp,sim,fica
+PRT,ltrate,1912,coincidencia plausivel,1913,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,ltrate,sim,fica
+PRT,stir,1884,coincidencia plausivel,1885,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,stir,sim,fica
+PRT,stir,1900,coincidencia plausivel,1900,valor repetido desde 1899,,,,repeticao,stir,nao,fica
+PRT,stir,1901,coincidencia plausivel,1901,valor repetido desde 1899,,,,repeticao,stir,nao,fica
+PRT,stir,1902,coincidencia plausivel,1902,valor repetido desde 1899,,,,repeticao,stir,nao,fica
+PRT,stir,1903,coincidencia plausivel,1903,valor repetido desde 1899,,,,repeticao,stir,nao,fica
+PRT,stir,1904,coincidencia plausivel,1904,valor repetido desde 1899,,,,repeticao,stir,nao,fica
+PRT,stir,1905,coincidencia plausivel,1905,valor repetido desde 1899,,,,repeticao,stir,nao,fica
+PRT,stir,1906,coincidencia plausivel,1906,valor repetido desde 1899,,,,repeticao,stir,nao,fica
+PRT,stir,1911,coincidencia plausivel,1911,valor repetido desde 1910,,,,repeticao,stir,nao,fica
+PRT,stir,1912,coincidencia plausivel,1912,valor repetido desde 1910,,,,repeticao,stir,nao,fica
+PRT,stir,1913,coincidencia plausivel,1913,valor repetido desde 1910,,,,repeticao,stir,nao,fica
+PRT,stir,1914,coincidencia plausivel,1914,valor repetido desde 1910,,,,repeticao,stir,nao,fica
+PRT,stir,1915,coincidencia plausivel,1915,valor repetido desde 1910,,,,repeticao,stir,nao,fica
+PRT,stir,1916,coincidencia plausivel,1916,valor repetido desde 1910,,,,repeticao,stir,nao,fica
+PRT,stir,1917,coincidencia plausivel,1917,valor repetido desde 1910,,,,repeticao,stir,nao,fica
+PRT,stir,1918,coincidencia plausivel,1918,valor repetido desde 1910,,,,repeticao,stir,nao,fica
+PRT,stir,1919,coincidencia plausivel,1919,valor repetido desde 1910,,,,repeticao,stir,nao,fica
+PRT,stir,1930,coincidencia plausivel,1932,crescimento linear constante 1929-1932,,,,interpolacao ou media de vizinhos,stir,sim,fica
+PRT,stir,1931,coincidencia plausivel,1932,crescimento linear constante 1929-1932,,,,interpolacao ou media de vizinhos,stir,sim,fica
+PRT,stir,1936,coincidencia plausivel,1937,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,stir,sim,fica
+PRT,stir,1945,coincidencia plausivel,1945,valor repetido desde 1944,,,,repeticao,stir,nao,fica
+PRT,stir,1946,coincidencia plausivel,1946,valor repetido desde 1944,,,,repeticao,stir,nao,fica
+PRT,stir,1947,coincidencia plausivel,1947,valor repetido desde 1944,,,,repeticao,stir,nao,fica
+PRT,stir,1948,coincidencia plausivel,1948,valor repetido desde 1944,,,,repeticao,stir,nao,fica
+PRT,stir,1949,coincidencia plausivel,1949,valor repetido desde 1944,,,,repeticao,stir,nao,fica
+PRT,stir,1950,coincidencia plausivel,1950,valor repetido desde 1944,,,,repeticao,stir,nao,fica
+PRT,stir,1951,coincidencia plausivel,1951,valor repetido desde 1944,,,,repeticao,stir,nao,fica
+PRT,stir,1952,coincidencia plausivel,1952,valor repetido desde 1944,,,,repeticao,stir,nao,fica
+PRT,stir,1953,coincidencia plausivel,1953,valor repetido desde 1944,,,,repeticao,stir,nao,fica
+PRT,stir,1954,coincidencia plausivel,1954,valor repetido desde 1944,,,,repeticao,stir,nao,fica
+PRT,stir,1955,coincidencia plausivel,1955,valor repetido desde 1944,,,,repeticao,stir,nao,fica
+PRT,stir,1956,coincidencia plausivel,1956,valor repetido desde 1944,,,,repeticao,stir,nao,fica
+PRT,stir,1957,coincidencia plausivel,1957,valor repetido desde 1944,,,,repeticao,stir,nao,fica
+PRT,stir,1958,coincidencia plausivel,1958,valor repetido desde 1944,,,,repeticao,stir,nao,fica
+PRT,stir,1959,coincidencia plausivel,1959,valor repetido desde 1944,,,,repeticao,stir,nao,fica
+PRT,stir,1960,coincidencia plausivel,1960,valor repetido desde 1944,,,,repeticao,stir,nao,fica
+PRT,stir,1961,coincidencia plausivel,1961,valor repetido desde 1944,,,,repeticao,stir,nao,fica
+PRT,stir,1962,coincidencia plausivel,1962,valor repetido desde 1944,,,,repeticao,stir,nao,fica
+PRT,stir,1963,coincidencia plausivel,1963,valor repetido desde 1944,,,,repeticao,stir,nao,fica
+PRT,stir,1964,coincidencia plausivel,1964,valor repetido desde 1944,,,,repeticao,stir,nao,fica
+PRT,stir,1971,coincidencia plausivel,1972,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,stir,sim,fica
+PRT,tmort,1928,so dados: possivel (isolado),1929,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,,sim,fica
+PRT,tmort,1930,so dados: possivel (isolado),1931,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,,sim,fica
+PRT,tmort,2018,so dados: possivel (isolado),2019,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,,sim,fica
+SWE,cpi,1885,so dados: possivel (isolado),1886,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+SWE,cpi,1905,so dados: possivel (isolado),1906,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+SWE,cpi,1944,coincidencia plausivel,1945,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+SWE,cpi,1953,coincidencia plausivel,1954,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+SWE,cpi,1957,coincidencia plausivel,1958,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+SWE,cpi,1986,so dados: possivel (isolado),1987,ponto medio geometrico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+SWE,hpnom,1883,coincidencia plausivel,1884,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+SWE,hpnom,1892,coincidencia plausivel,1892,valor repetido desde 1891,,,,repeticao,hpnom,nao,fica
+SWE,hpnom,1893,coincidencia plausivel,1893,valor repetido desde 1891,,,,repeticao,hpnom,nao,fica
+SWE,hpnom,1927,coincidencia plausivel,1928,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+SWE,hpnom,1929,coincidencia plausivel,1930,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+SWE,hpnom,1937,coincidencia plausivel,1938,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+SWE,hpnom,1958,so dados: possivel (isolado),1959,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+SWE,hpnom,1984,so dados: possivel (isolado),1985,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+SWE,hpnom,2004,so dados: possivel (isolado),2005,ponto medio geometrico,,,,interpolacao ou media de vizinhos,hpnom,sim,fica
+SWE,stir,1871,coincidencia plausivel,1872,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,stir,sim,fica
+SWE,stir,1904,coincidencia plausivel,1905,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,stir,sim,fica
+SWE,stir,1935,coincidencia plausivel,1935,valor repetido desde 1934,,,,repeticao,stir,nao,fica
+SWE,stir,1936,coincidencia plausivel,1936,valor repetido desde 1934,,,,repeticao,stir,nao,fica
+SWE,stir,1937,coincidencia plausivel,1937,valor repetido desde 1934,,,,repeticao,stir,nao,fica
+SWE,stir,1938,coincidencia plausivel,1938,valor repetido desde 1934,,,,repeticao,stir,nao,fica
+SWE,stir,1941,coincidencia plausivel,1942,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,stir,sim,fica
+SWE,stir,1964,coincidencia plausivel,1965,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,stir,sim,fica
+SWE,thh,1872,so dados: possivel (isolado),1873,ponto medio geometrico,,,,interpolacao ou media de vizinhos,,sim,fica
+SWE,thh,1873,so dados: possivel (isolado),1874,ponto medio geometrico,,,,interpolacao ou media de vizinhos,,sim,fica
+SWE,tloans,1974,so dados: possivel (isolado),1975,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,tloans,sim,fica
+SWE,tmort,1872,so dados: possivel (isolado),1873,ponto medio geometrico,,,,interpolacao ou media de vizinhos,,sim,fica
+SWE,tmort,1873,so dados: possivel (isolado),1874,ponto medio geometrico,,,,interpolacao ou media de vizinhos,,sim,fica
+SWE,tmort,1941,so dados: possivel (isolado),1942,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,,sim,fica
+SWE,tmort,1974,so dados: possivel (isolado),1975,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,,sim,fica
+USA,cpi,1881,coincidencia plausivel,1881,valor repetido desde 1880,,,,repeticao,cpi,nao,fica
+USA,cpi,1882,coincidencia plausivel,1882,valor repetido desde 1880,,,,repeticao,cpi,nao,fica
+USA,cpi,1891,coincidencia plausivel,1891,valor repetido desde 1890,,,,repeticao,cpi,nao,fica
+USA,cpi,1892,coincidencia plausivel,1892,valor repetido desde 1890,,,,repeticao,cpi,nao,fica
+USA,cpi,1898,coincidencia plausivel,1898,valor repetido desde 1897,,,,repeticao,cpi,nao,fica
+USA,cpi,1899,coincidencia plausivel,1899,valor repetido desde 1897,,,,repeticao,cpi,nao,fica
+USA,cpi,1901,coincidencia plausivel,1902,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+USA,cpi,1914,coincidencia plausivel,1915,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+USA,cpi,1927,coincidencia plausivel,1928,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+USA,cpi,1931,coincidencia plausivel,1932,ponto medio aritmetico,,,,interpolacao ou media de vizinhos,cpi,sim,fica
+USA,stir,1938,coincidencia plausivel,1938,valor repetido desde 1937,,,,repeticao,stir,nao,fica
+USA,stir,1939,coincidencia plausivel,1939,valor repetido desde 1937,,,,repeticao,stir,nao,fica
+USA,stir,1940,coincidencia plausivel,1940,valor repetido desde 1937,,,,repeticao,stir,nao,fica
+USA,stir,1941,coincidencia plausivel,1941,valor repetido desde 1937,,,,repeticao,stir,nao,fica
+USA,stir,1942,coincidencia plausivel,1942,valor repetido desde 1937,,,,repeticao,stir,nao,fica
+USA,stir,1943,coincidencia plausivel,1943,valor repetido desde 1937,,,,repeticao,stir,nao,fica
+USA,stir,1944,coincidencia plausivel,1944,valor repetido desde 1937,,,,repeticao,stir,nao,fica
+USA,stir,1945,coincidencia plausivel,1945,valor repetido desde 1937,,,,repeticao,stir,nao,fica
