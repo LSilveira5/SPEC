@@ -1,0 +1,165 @@
+pais_no_artigo,iso3,ano_inicio,limitrofe,pagina,tabela,nota
+Angola,AGO,2016,0,27,A1,pagina impressa 25; DIVERGENCIA: Tabela 1 (p. 9 do PDF) e Tabela A2 dizem 2015
+Albania,ALB,1994,0,27,A1,pagina impressa 25
+Argentina,ARG,1980,0,27,A1,pagina impressa 25
+Argentina,ARG,1989,0,27,A1,pagina impressa 25
+Argentina,ARG,1995,1,27,A1,"pagina impressa 25; marca '5/' junto ao pais, lida como limitrofe (a legenda define limitrofe como 6/)"
+Argentina,ARG,2001,0,27,A1,pagina impressa 25
+Armenia,ARM,1994,0,27,A1,"pagina impressa 25; marca '4/' junto ao pais, sem significado claro; NAO marcada como limitrofe"
+Austria,AUT,2008,0,27,A1,pagina impressa 25
+Azerbaijan,AZE,1995,0,27,A1,pagina impressa 25
+Azerbaijan,AZE,2015,0,27,A1,pagina impressa 25
+Burundi,BDI,1994,0,27,A1,pagina impressa 25
+Belgium,BEL,2008,0,27,A1,pagina impressa 25
+Benin,BEN,1988,0,27,A1,pagina impressa 25
+Burkina Faso,BFA,1990,0,27,A1,pagina impressa 25
+Bangladesh,BGD,1987,0,27,A1,pagina impressa 25
+Bulgaria,BGR,1996,0,27,A1,pagina impressa 25
+Bosnia and Herzegovina,BIH,1992,0,27,A1,pagina impressa 25
+Belarus,BLR,1995,0,27,A1,pagina impressa 25
+Bolivia,BOL,1986,0,27,A1,pagina impressa 25
+Bolivia,BOL,1994,0,27,A1,pagina impressa 25
+Brazil,BRA,1990,1,27,A1,"pagina impressa 25; marca '5/' junto ao pais, lida como limitrofe (a legenda define limitrofe como 6/)"
+Brazil,BRA,1994,0,27,A1,pagina impressa 25
+Central African Republic,CAF,1976,0,27,A1,pagina impressa 25
+Central African Republic,CAF,1995,0,27,A1,pagina impressa 25
+Switzerland,CHE,2008,1,30,A1,"pagina impressa 28; marca '5/' junto ao pais, lida como limitrofe (a legenda define limitrofe como 6/)"
+Chile,CHL,1976,0,27,A1,pagina impressa 25
+Chile,CHL,1981,0,28,A1,pagina impressa 26
+China,CHN,1998,0,28,A1,pagina impressa 26
+Cote d'Ivoire,CIV,1988,0,28,A1,pagina impressa 26
+Cameroon,CMR,1987,0,27,A1,pagina impressa 25
+Cameroon,CMR,1995,0,27,A1,pagina impressa 25
+Democratic Republic of Congo,COD,1983,0,28,A1,pagina impressa 26
+Democratic Republic of Congo,COD,1991,0,28,A1,pagina impressa 26
+Democratic Republic of Congo,COD,1994,0,28,A1,pagina impressa 26
+Republic of Congo,COG,1992,0,30,A1,pagina impressa 28
+Republic of Congo,COG,2017,0,30,A1,pagina impressa 28; DIVERGENCIA: Tabela 1 (p. 9 do PDF) e Tabela A2 dizem 2018
+Colombia,COL,1982,0,28,A1,pagina impressa 26
+Colombia,COL,1998,0,28,A1,pagina impressa 26
+Cape Verde,CPV,1993,0,27,A1,pagina impressa 25
+Costa Rica,CRI,1987,0,28,A1,pagina impressa 26
+Costa Rica,CRI,1994,0,28,A1,pagina impressa 26
+Cyprus,CYP,2011,0,28,A1,pagina impressa 26
+Czech Republic,CZE,1996,1,28,A1,"pagina impressa 26; marca '5/' junto ao pais, lida como limitrofe (a legenda define limitrofe como 6/)"
+Germany,DEU,2008,0,28,A1,pagina impressa 26
+Djibouti,DJI,1991,0,28,A1,pagina impressa 26
+Denmark,DNK,2008,0,28,A1,pagina impressa 26
+Dominican Republic,DOM,2003,0,28,A1,pagina impressa 26
+Algeria,DZA,1990,0,27,A1,pagina impressa 25
+Ecuador,ECU,1982,0,28,A1,pagina impressa 26
+Ecuador,ECU,1998,0,28,A1,pagina impressa 26
+Egypt,EGY,1980,0,28,A1,pagina impressa 26
+Eritrea,ERI,1993,0,28,A1,pagina impressa 26
+Spain,ESP,1977,0,30,A1,pagina impressa 28
+Spain,ESP,2008,0,30,A1,pagina impressa 28
+Estonia,EST,1992,0,28,A1,pagina impressa 26
+Finland,FIN,1991,0,28,A1,pagina impressa 26
+France,FRA,2008,1,28,A1,"pagina impressa 26; marca '5/' junto ao pais, lida como limitrofe (a legenda define limitrofe como 6/)"
+United Kingdom,GBR,2007,0,31,A1,pagina impressa 29
+Georgia,GEO,1991,0,28,A1,pagina impressa 26
+Ghana,GHA,1982,0,28,A1,pagina impressa 26
+Ghana,GHA,2017,0,28,A1,pagina impressa 26; DIVERGENCIA: Tabela 1 (p. 9 do PDF) e Tabela A2 dizem 2015
+Guinea,GIN,1985,0,28,A1,pagina impressa 26
+Guinea,GIN,1993,0,28,A1,pagina impressa 26
+Guinea-Bissau,GNB,1995,0,28,A1,pagina impressa 26
+Guinea-Bissau,GNB,2014,0,28,A1,pagina impressa 26
+Equatorial Guinea,GNQ,1983,0,28,A1,pagina impressa 26
+Equatorial Guinea,GNQ,2015,0,28,A1,pagina impressa 26
+Greece,GRC,2008,0,28,A1,pagina impressa 26
+Guyana,GUY,1993,0,29,A1,pagina impressa 27
+Croatia,HRV,1998,0,28,A1,pagina impressa 26
+Haiti,HTI,1994,0,29,A1,pagina impressa 27
+Hungary,HUN,1991,0,29,A1,pagina impressa 27
+Hungary,HUN,2008,1,29,A1,"pagina impressa 27; marca '5/' junto ao pais, lida como limitrofe (a legenda define limitrofe como 6/)"
+Indonesia,IDN,1997,0,29,A1,pagina impressa 27
+India,IND,1993,0,29,A1,pagina impressa 27
+Ireland,IRL,2008,0,29,A1,pagina impressa 27
+Iceland,ISL,2008,0,29,A1,pagina impressa 27
+Israel,ISR,1983,0,29,A1,pagina impressa 27
+Italy,ITA,2008,0,29,A1,pagina impressa 27
+Jamaica,JAM,1996,0,29,A1,pagina impressa 27
+Jordan,JOR,1989,0,29,A1,pagina impressa 27
+Japan,JPN,1997,0,29,A1,pagina impressa 27
+Kazakhstan,KAZ,2008,1,29,A1,"pagina impressa 27; marca '5/' junto ao pais, lida como limitrofe (a legenda define limitrofe como 6/)"
+Kazakhstan,KAZ,2014,0,29,A1,pagina impressa 27
+Kenya,KEN,1985,0,29,A1,pagina impressa 27
+Kenya,KEN,1992,0,29,A1,pagina impressa 27
+Kyrgyz Republic,KGZ,1995,0,29,A1,pagina impressa 27
+Korea,KOR,1997,0,29,A1,pagina impressa 27
+Kuwait,KWT,1982,0,29,A1,pagina impressa 27
+Lebanon,LBN,1990,0,29,A1,pagina impressa 27
+Lebanon,LBN,2019,0,29,A1,pagina impressa 27
+Liberia,LBR,1991,0,29,A1,pagina impressa 27
+Sri Lanka,LKA,1989,0,30,A1,"pagina impressa 28; Tabela A2 traz 'Sri Lanka Jun-05', sem linha correspondente na A1"
+Sri Lanka,LKA,2023,1,30,A1,"pagina impressa 28; marca '5/' junto ao pais, lida como limitrofe (a legenda define limitrofe como 6/)"
+Lithuania,LTU,1995,0,29,A1,pagina impressa 27
+Luxembourg,LUX,2008,0,29,A1,pagina impressa 27
+Latvia,LVA,1995,0,29,A1,pagina impressa 27
+Latvia,LVA,2008,0,29,A1,pagina impressa 27
+Morocco,MAR,1980,0,29,A1,pagina impressa 27
+Moldova,MDA,2014,0,29,A1,pagina impressa 27
+Madagascar,MDG,1988,0,29,A1,pagina impressa 27
+Mexico,MEX,1981,0,29,A1,pagina impressa 27
+Mexico,MEX,1994,0,29,A1,pagina impressa 27
+North Macedonia,MKD,1993,0,30,A1,pagina impressa 28
+Mali,MLI,1987,0,29,A1,pagina impressa 27
+Mongolia,MNG,2008,0,29,A1,pagina impressa 27
+Mozambique,MOZ,1987,0,29,A1,pagina impressa 27
+Mauritania,MRT,1984,0,29,A1,pagina impressa 27
+Malaysia,MYS,1997,0,29,A1,pagina impressa 27
+Niger,NER,1983,0,30,A1,pagina impressa 28
+Nigeria,NGA,1991,0,30,A1,pagina impressa 28
+Nigeria,NGA,2009,0,30,A1,pagina impressa 28
+Nicaragua,NIC,1990,0,30,A1,pagina impressa 28
+Nicaragua,NIC,2000,0,30,A1,pagina impressa 28
+Nicaragua,NIC,2018,1,30,A1,"pagina impressa 28; marca '5/' junto ao pais, lida como limitrofe (a legenda define limitrofe como 6/)"
+Netherlands,NLD,2008,0,29,A1,pagina impressa 27
+Norway,NOR,1991,0,30,A1,pagina impressa 28
+Nepal,NPL,1988,0,29,A1,pagina impressa 27
+Panama,PAN,1988,0,30,A1,pagina impressa 28
+Peru,PER,1983,0,30,A1,pagina impressa 28
+Philippines,PHL,1983,0,30,A1,pagina impressa 28
+Philippines,PHL,1997,0,30,A1,pagina impressa 28
+Poland,POL,1992,0,30,A1,pagina impressa 28
+Portugal,PRT,2008,0,30,A1,pagina impressa 28
+Paraguay,PRY,1995,0,30,A1,pagina impressa 28
+Romania,ROU,1998,0,30,A1,pagina impressa 28
+Russia,RUS,1998,0,30,A1,pagina impressa 28
+Russia,RUS,2008,1,30,A1,"pagina impressa 28; marca '5/' junto ao pais, lida como limitrofe (a legenda define limitrofe como 6/)"
+Senegal,SEN,1988,0,30,A1,pagina impressa 28
+Sierra Leone,SLE,1990,0,30,A1,pagina impressa 28
+El Salvador,SLV,1989,0,28,A1,pagina impressa 26
+São Tomé and Príncipe,STP,1992,0,30,A1,pagina impressa 28
+São Tomé and Príncipe,STP,2016,0,30,A1,pagina impressa 28
+Slovak Republic,SVK,1998,0,30,A1,pagina impressa 28
+Slovenia,SVN,1992,0,30,A1,pagina impressa 28
+Slovenia,SVN,2008,0,30,A1,pagina impressa 28
+Sweden,SWE,1991,0,30,A1,pagina impressa 28
+Sweden,SWE,2008,1,30,A1,"pagina impressa 28; marca '5/' junto ao pais, lida como limitrofe (a legenda define limitrofe como 6/)"
+Eswatini,SWZ,1995,0,28,A1,pagina impressa 26
+Chad,TCD,1983,0,27,A1,pagina impressa 25
+Chad,TCD,1992,0,27,A1,pagina impressa 25
+Chad,TCD,2015,0,27,A1,pagina impressa 25
+Togo,TGO,1993,0,31,A1,pagina impressa 29
+Thailand,THA,1983,0,30,A1,pagina impressa 28
+Thailand,THA,1997,0,30,A1,pagina impressa 28
+Tajikistan,TJK,2016,0,30,A1,pagina impressa 28
+Tunisia,TUN,1991,0,31,A1,pagina impressa 29
+Türkiye,TUR,1982,0,31,A1,pagina impressa 29
+Türkiye,TUR,2000,0,31,A1,pagina impressa 29
+Tanzania,TZA,1987,0,30,A1,pagina impressa 28
+Uganda,UGA,1994,0,31,A1,pagina impressa 29
+Ukraine,UKR,1998,0,31,A1,pagina impressa 29
+Ukraine,UKR,2008,0,31,A1,pagina impressa 29
+Ukraine,UKR,2014,0,31,A1,pagina impressa 29
+Uruguay,URY,1981,0,31,A1,pagina impressa 29
+Uruguay,URY,2002,0,31,A1,pagina impressa 29
+United States,USA,1988,1,31,A1,"pagina impressa 29; marca '5/' junto ao pais, lida como limitrofe (a legenda define limitrofe como 6/)"
+United States,USA,2007,0,31,A1,pagina impressa 29
+Venezuela,VEN,1994,0,31,A1,pagina impressa 29
+Vietnam,VNM,1997,0,31,A1,pagina impressa 29
+Vietnam,VNM,2022,1,31,A1,"pagina impressa 29; marca '5/' junto ao pais, lida como limitrofe (a legenda define limitrofe como 6/)"
+Yemen,YEM,1996,0,31,A1,pagina impressa 29
+Zambia,ZMB,1995,0,31,A1,pagina impressa 29
+Zimbabwe,ZWE,1995,0,31,A1,pagina impressa 29

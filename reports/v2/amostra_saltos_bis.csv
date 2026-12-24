@@ -1,0 +1,7 @@
+iso,pais,ano,wdi_anterior_pct,wdi_pct,variacao_wdi_pp,bis_anterior_pct,bis_pct,variacao_bis_pp,acima_de_30pp,obs_amostra_atingidas
+HUN,Hungary,1987,21.1871,50.7116,29.5246,47.7,48,0.3,0,1987 1988
+KOR,Korea,2001,67.6685,99.6082,31.9397,93.5,89,-4.5,1,2002
+MYS,Malaysia,1990,95.6529,69.4127,-26.2402,95.2,104.7,9.5,0,1990 1991
+MYS,Malaysia,1992,73.7605,108.257,34.4968,109,108.2,-0.8,1,1992 1993
+NZL,New Zealand,1988,28.0778,68.743,40.6652,63.5,63.5,0,1,1988 1989
+ZAF,South Africa,2002,66.7849,50.1248,-16.6601,50.8,46.4,-4.4,0,2002 2003

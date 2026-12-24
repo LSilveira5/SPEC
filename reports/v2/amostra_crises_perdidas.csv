@@ -1,0 +1,104 @@
+iso,pais,inicio,etapa,filtro,motivo
+ALB,Albania,1994,E8,"deflator ate o limite em t, t-1, t-2","t=1992: deflator acima do limite: 1992=233.0% [E8]; t=1993: deflator acima do limite: 1993=125.7%, 1992=233.0% [E8]"
+ARG,Argentina,1980,E8,"deflator ate o limite em t, t-1, t-2","t=1978: deflator acima do limite: 1978=161.4%, 1977=159.4%, 1976=438.3% [E8]; t=1979: deflator acima do limite: 1979=147.4%, 1978=161.4%, 1977=159.4% [E8]"
+ARG,Argentina,1989,E8,"deflator ate o limite em t, t-1, t-2","t=1987: deflator acima do limite: 1987=127.5%, 1986=77.3%, 1985=607.4% [E8]; t=1988: deflator acima do limite: 1988=381.2%, 1987=127.5%, 1986=77.3% [E8]"
+ARM,Armenia,1994,E8,"deflator ate o limite em t, t-1, t-2","t=1992: deflator ausente em 1990 [E7]; t=1993: deflator acima do limite: 1993=1391.2%, 1992=568.8%, 1991=79.4% [E8]"
+AZE,Azerbaijan,1995,E8,"deflator ate o limite em t, t-1, t-2","t=1993: deflator acima do limite: 1993=747.1%, 1992=1065.3%, 1991=83.5% [E8]; t=1994: deflator acima do limite: 1994=1386.1%, 1993=747.1%, 1992=1065.3% [E8]"
+BDI,Burundi,1994,E3,renda media ou alta (primeira classificacao),t=1992: primeira classificacao L [E3]; t=1993: primeira classificacao L [E3]
+BEL,Belgium,2008,E1,fora dos 18 paises da JST,t=2006: pais da JST [E1]; t=2007: pais da JST [E1]
+BEN,Benin,1988,E3,renda media ou alta (primeira classificacao),t=1986: primeira classificacao L [E3]; t=1987: primeira classificacao L [E3]
+BFA,Burkina Faso,1990,E3,renda media ou alta (primeira classificacao),t=1988: primeira classificacao L [E3]; t=1989: primeira classificacao L [E3]
+BGD,Bangladesh,1987,E3,renda media ou alta (primeira classificacao),t=1985: primeira classificacao L [E3]; t=1986: primeira classificacao L [E3]
+BGR,Bulgaria,1996,E8,"deflator ate o limite em t, t-1, t-2","t=1994: deflator acima do limite: 1994=72.7%, 1993=51.1%, 1992=59.6% [E8]; t=1995: deflator acima do limite: 1995=136.3%, 1994=72.7%, 1993=51.1% [E8]"
+BIH,Bosnia and Herzegovina,1992,E7,"deflator presente em t, t-1, t-2","t=1990: deflator ausente em 1990,1989,1988 [E7]; t=1991: deflator ausente em 1990,1989 [E7]"
+BLR,Belarus,1995,E8,"deflator ate o limite em t, t-1, t-2","t=1993: deflator acima do limite: 1993=1058.7%, 1992=1030.8%, 1991=110.4% [E8]; t=1994: deflator acima do limite: 1994=1945.7%, 1993=1058.7%, 1992=1030.8% [E8]"
+BOL,"Bolivia, Plurinational State of",1986,E8,"deflator ate o limite em t, t-1, t-2","t=1984: deflator acima do limite: 1984=1443.4%, 1983=265.2%, 1982=158.3% [E8]; t=1985: deflator acima do limite: 1985=12338.7%, 1984=1443.4%, 1983=265.2% [E8]"
+BRA,Brazil,1994,E5,sem ano de inicio e quatro seguintes,t=1992: inicio ou pos-crise de 1990 (limitrofe) [E5]; t=1993: inicio ou pos-crise de 1990 (limitrofe) [E5]
+CAF,Central African Republic,1976,E3,renda media ou alta (primeira classificacao),t=1974: primeira classificacao L [E3]; t=1975: primeira classificacao L [E3]
+CAF,Central African Republic,1995,E3,renda media ou alta (primeira classificacao),t=1993: primeira classificacao L [E3]; t=1994: primeira classificacao L [E3]
+CHL,Chile,1976,E8,"deflator ate o limite em t, t-1, t-2","t=1974: deflator acima do limite: 1974=686.3%, 1973=417.6%, 1972=88.4% [E8]; t=1975: deflator acima do limite: 1975=344.8%, 1974=686.3%, 1973=417.6% [E8]"
+CHL,Chile,1981,E5,sem ano de inicio e quatro seguintes,t=1979: inicio ou pos-crise de 1976 [E5]; t=1980: inicio ou pos-crise de 1976 [E5]
+CHN,China,1998,E3,renda media ou alta (primeira classificacao),t=1996: primeira classificacao L [E3]; t=1997: primeira classificacao L [E3]
+CMR,Cameroon,1995,E8,"deflator ate o limite em t, t-1, t-2",t=1993: deflator acima do limite: 1993=55.8% [E8]; t=1994: deflator acima do limite: 1993=55.8% [E8]
+COD,"Congo, Democratic Republic of",1983,E3,renda media ou alta (primeira classificacao),t=1981: primeira classificacao L [E3]; t=1982: primeira classificacao L [E3]
+COD,"Congo, Democratic Republic of",1991,E3,renda media ou alta (primeira classificacao),t=1989: primeira classificacao L [E3]; t=1990: primeira classificacao L [E3]
+COD,"Congo, Democratic Republic of",1994,E3,renda media ou alta (primeira classificacao),t=1992: primeira classificacao L [E3]; t=1993: primeira classificacao L [E3]
+CPV,Cabo Verde,1993,E2,populacao de ao menos 1 milhao,t=1991: populacao 384586 [E2]; t=1992: populacao 393415 [E2]
+CRI,Costa Rica,1994,E8,"deflator ate o limite em t, t-1, t-2",t=1992: deflator acima do limite: 1991=64.8% [E8]; t=1993: deflator acima do limite: 1991=64.8% [E8]
+DEU,Germany,2008,E1,fora dos 18 paises da JST,t=2006: pais da JST [E1]; t=2007: pais da JST [E1]
+DJI,Djibouti,1991,E2,populacao de ao menos 1 milhao,t=1989: populacao 523355 [E2]; t=1990: populacao 579538 [E2]
+DNK,Denmark,2008,E1,fora dos 18 paises da JST,t=2006: pais da JST [E1]; t=2007: pais da JST [E1]
+ERI,Eritrea,1993,E3,renda media ou alta (primeira classificacao),t=1991: primeira classificacao L [E3]; t=1992: primeira classificacao L [E3]
+ESP,Spain,1977,E1,fora dos 18 paises da JST,t=1975: pais da JST [E1]; t=1976: pais da JST [E1]
+ESP,Spain,2008,E1,fora dos 18 paises da JST,t=2006: pais da JST [E1]; t=2007: pais da JST [E1]
+EST,Estonia,1992,E7,"deflator presente em t, t-1, t-2","t=1990: deflator ausente em 1990,1989,1988 [E7]; t=1991: deflator ausente em 1990,1989 [E7]"
+FIN,Finland,1991,E1,fora dos 18 paises da JST,t=1989: pais da JST [E1]; t=1990: pais da JST [E1]
+GBR,United Kingdom,2007,E1,fora dos 18 paises da JST,t=2005: pais da JST [E1]; t=2006: pais da JST [E1]
+GEO,Georgia,1991,E9,credito/PIB em t e em t-2,"t=1989: credito ausente em 1989,1987 [E9]; t=1990: credito ausente em 1990,1988 [E9]"
+GHA,Ghana,1982,E3,renda media ou alta (primeira classificacao),t=1980: primeira classificacao L [E3]; t=1981: primeira classificacao L [E3]
+GHA,Ghana,2017,E3,renda media ou alta (primeira classificacao),t=2015: primeira classificacao L [E3]; t=2016: primeira classificacao L [E3]
+GIN,Guinea,1985,E3,renda media ou alta (primeira classificacao),t=1983: primeira classificacao L [E3]; t=1984: primeira classificacao L [E3]
+GIN,Guinea,1993,E3,renda media ou alta (primeira classificacao),t=1991: primeira classificacao L [E3]; t=1992: primeira classificacao L [E3]
+GNB,Guinea-Bissau,1995,E3,renda media ou alta (primeira classificacao),t=1993: primeira classificacao L [E3]; t=1994: primeira classificacao L [E3]
+GNB,Guinea-Bissau,2014,E3,renda media ou alta (primeira classificacao),t=2012: primeira classificacao L [E3]; t=2013: primeira classificacao L [E3]
+GNQ,Equatorial Guinea,1983,E2,populacao de ao menos 1 milhao,t=1981: populacao 303252 [E2]; t=1982: populacao 322216 [E2]
+GNQ,Equatorial Guinea,2015,E3,renda media ou alta (primeira classificacao),t=2013: primeira classificacao L [E3]; t=2014: primeira classificacao L [E3]
+GUY,Guyana,1993,E2,populacao de ao menos 1 milhao,t=1991: populacao 747861 [E2]; t=1992: populacao 749911 [E2]
+HRV,Croatia,1998,E9,credito/PIB em t e em t-2,"t=1996: deflator acima do limite: 1994=111.8% [E8]; t=1997: credito ausente em 1997,1995 [E9]"
+HTI,Haiti,1994,E3,renda media ou alta (primeira classificacao),t=1992: primeira classificacao L [E3]; t=1993: primeira classificacao L [E3]
+IDN,Indonesia,1997,E3,renda media ou alta (primeira classificacao),t=1995: primeira classificacao L [E3]; t=1996: primeira classificacao L [E3]
+IND,India,1993,E3,renda media ou alta (primeira classificacao),t=1991: primeira classificacao L [E3]; t=1992: primeira classificacao L [E3]
+IRL,Ireland,2008,E1,fora dos 18 paises da JST,t=2006: pais da JST [E1]; t=2007: pais da JST [E1]
+ISL,Iceland,2008,E2,populacao de ao menos 1 milhao,t=2006: populacao 303782 [E2]; t=2007: populacao 311566 [E2]
+ISR,Israel,1983,E8,"deflator ate o limite em t, t-1, t-2","t=1981: deflator acima do limite: 1981=124.6%, 1980=125.4%, 1979=76.9% [E8]; t=1982: deflator acima do limite: 1982=127.2%, 1981=124.6%, 1980=125.4% [E8]"
+ITA,Italy,2008,E1,fora dos 18 paises da JST,t=2006: pais da JST [E1]; t=2007: pais da JST [E1]
+JAM,Jamaica,1996,E8,"deflator ate o limite em t, t-1, t-2","t=1994: deflator acima do limite: 1993=52.8%, 1992=60.0% [E8]; t=1995: deflator acima do limite: 1993=52.8% [E8]"
+JPN,Japan,1997,E1,fora dos 18 paises da JST,t=1995: pais da JST [E1]; t=1996: pais da JST [E1]
+KEN,Kenya,1985,E3,renda media ou alta (primeira classificacao),t=1983: primeira classificacao L [E3]; t=1984: primeira classificacao L [E3]
+KEN,Kenya,1992,E3,renda media ou alta (primeira classificacao),t=1990: primeira classificacao L [E3]; t=1991: primeira classificacao L [E3]
+KGZ,Kyrgyz Republic,1995,E8,"deflator ate o limite em t, t-1, t-2","t=1993: deflator acima do limite: 1993=754.4%, 1992=830.1%, 1991=134.8% [E8]; t=1994: deflator acima do limite: 1994=180.9%, 1993=754.4%, 1992=830.1% [E8]"
+KWT,Kuwait,1982,E8,"deflator ate o limite em t, t-1, t-2","t=1980: deflator acima do limite: 1980=40.4%, 1979=40.8% [E8]; t=1981: deflator acima do limite: 1980=40.4%, 1979=40.8% [E8]"
+LBN,Lebanon,1990,E7,"deflator presente em t, t-1, t-2","t=1988: deflator ausente em 1988,1987,1986 [E7]; t=1989: deflator ausente em 1988,1987 [E7]"
+LBR,Liberia,1991,E3,renda media ou alta (primeira classificacao),t=1989: primeira classificacao L [E3]; t=1990: primeira classificacao L [E3]
+LKA,Sri Lanka,1989,E3,renda media ou alta (primeira classificacao),t=1987: primeira classificacao L [E3]; t=1988: primeira classificacao L [E3]
+LTU,Lithuania,1995,E8,"deflator ate o limite em t, t-1, t-2","t=1993: deflator acima do limite: 1993=306.2%, 1992=942.3%, 1991=228.3% [E8]; t=1994: deflator acima do limite: 1994=61.6%, 1993=306.2%, 1992=942.3% [E8]"
+LUX,Luxembourg,2008,E2,populacao de ao menos 1 milhao,t=2006: populacao 472637 [E2]; t=2007: populacao 479993 [E2]
+LVA,Latvia,1995,E8,"deflator ate o limite em t, t-1, t-2","t=1993: deflator acima do limite: 1993=53.7%, 1992=932.5%, 1991=162.6% [E8]; t=1994: deflator acima do limite: 1993=53.7%, 1992=932.5% [E8]"
+LVA,Latvia,2008,E9,credito/PIB em t e em t-2,"t=2006: credito ausente em 2006,2004 [E9]; t=2007: credito ausente em 2007,2005 [E9]"
+MDG,Madagascar,1988,E3,renda media ou alta (primeira classificacao),t=1986: primeira classificacao L [E3]; t=1987: primeira classificacao L [E3]
+MKD,North Macedonia,1993,E7,"deflator presente em t, t-1, t-2","t=1991: deflator ausente em 1990,1989 [E7]; t=1992: deflator ausente em 1990 [E7]"
+MLI,Mali,1987,E3,renda media ou alta (primeira classificacao),t=1985: primeira classificacao L [E3]; t=1986: primeira classificacao L [E3]
+MOZ,Mozambique,1987,E3,renda media ou alta (primeira classificacao),t=1985: primeira classificacao L [E3]; t=1986: primeira classificacao L [E3]
+MRT,Mauritania,1984,E3,renda media ou alta (primeira classificacao),t=1982: primeira classificacao L [E3]; t=1983: primeira classificacao L [E3]
+NER,Niger,1983,E3,renda media ou alta (primeira classificacao),t=1981: primeira classificacao L [E3]; t=1982: primeira classificacao L [E3]
+NGA,Nigeria,1991,E3,renda media ou alta (primeira classificacao),t=1989: primeira classificacao L [E3]; t=1990: primeira classificacao L [E3]
+NGA,Nigeria,2009,E3,renda media ou alta (primeira classificacao),t=2007: primeira classificacao L [E3]; t=2008: primeira classificacao L [E3]
+NIC,Nicaragua,1990,E8,"deflator ate o limite em t, t-1, t-2","t=1988: deflator acima do limite: 1988=13611.6%, 1987=523.1%, 1986=281.5% [E8]; t=1989: deflator acima do limite: 1989=4711.2%, 1988=13611.6%, 1987=523.1% [E8]"
+NLD,Netherlands,2008,E1,fora dos 18 paises da JST,t=2006: pais da JST [E1]; t=2007: pais da JST [E1]
+NOR,Norway,1991,E1,fora dos 18 paises da JST,t=1989: pais da JST [E1]; t=1990: pais da JST [E1]
+NPL,Nepal,1988,E3,renda media ou alta (primeira classificacao),t=1986: primeira classificacao L [E3]; t=1987: primeira classificacao L [E3]
+PER,Peru,1983,E8,"deflator ate o limite em t, t-1, t-2","t=1981: deflator acima do limite: 1981=65.3%, 1979=76.3% [E8]; t=1982: deflator acima do limite: 1982=66.7%, 1981=65.3% [E8]"
+POL,Poland,1992,E7,"deflator presente em t, t-1, t-2","t=1990: deflator ausente em 1990,1989,1988 [E7]; t=1991: deflator ausente em 1990,1989 [E7]"
+PRT,Portugal,2008,E1,fora dos 18 paises da JST,t=2006: pais da JST [E1]; t=2007: pais da JST [E1]
+ROU,Romania,1998,E8,"deflator ate o limite em t, t-1, t-2","t=1996: deflator acima do limite: 1996=44.0%, 1995=43.9%, 1994=139.0% [E8]; t=1997: deflator acima do limite: 1997=135.3%, 1996=44.0%, 1995=43.9% [E8]"
+RUS,Russian Federation,1998,E8,"deflator ate o limite em t, t-1, t-2","t=1996: deflator acima do limite: 1996=46.0%, 1995=144.0%, 1994=307.3% [E8]; t=1997: deflator acima do limite: 1996=46.0%, 1995=144.0% [E8]"
+SLE,Sierra Leone,1990,E3,renda media ou alta (primeira classificacao),t=1988: primeira classificacao L [E3]; t=1989: primeira classificacao L [E3]
+STP,São Tomé and Principe,1992,E2,populacao de ao menos 1 milhao,t=1990: populacao 122980 [E2]; t=1991: populacao 125697 [E2]
+STP,São Tomé and Principe,2016,E2,populacao de ao menos 1 milhao,t=2014: populacao 196767 [E2]; t=2015: populacao 200291 [E2]
+SVK,Slovak Republic,1998,E9,credito/PIB em t e em t-2,"t=1996: credito ausente em 1996,1994 [E9]; t=1997: credito ausente em 1997,1995 [E9]"
+SVN,Slovenia,1992,E7,"deflator presente em t, t-1, t-2","t=1990: deflator ausente em 1990,1989,1988 [E7]; t=1991: deflator ausente em 1990,1989 [E7]"
+SWE,Sweden,1991,E1,fora dos 18 paises da JST,t=1989: pais da JST [E1]; t=1990: pais da JST [E1]
+SWZ,Eswatini,1995,E2,populacao de ao menos 1 milhao,t=1993: populacao 971318 [E2]; t=1994: populacao 971212 [E2]
+TCD,Chad,1983,E3,renda media ou alta (primeira classificacao),t=1981: primeira classificacao L [E3]; t=1982: primeira classificacao L [E3]
+TCD,Chad,1992,E3,renda media ou alta (primeira classificacao),t=1990: primeira classificacao L [E3]; t=1991: primeira classificacao L [E3]
+TCD,Chad,2015,E3,renda media ou alta (primeira classificacao),t=2013: primeira classificacao L [E3]; t=2014: primeira classificacao L [E3]
+TGO,Togo,1993,E3,renda media ou alta (primeira classificacao),t=1991: primeira classificacao L [E3]; t=1992: primeira classificacao L [E3]
+TUR,Türkiye,1982,E8,"deflator ate o limite em t, t-1, t-2","t=1980: deflator acima do limite: 1980=93.0%, 1979=76.7%, 1978=47.5% [E8]; t=1981: deflator acima do limite: 1981=44.1%, 1980=93.0%, 1979=76.7% [E8]"
+TUR,Türkiye,2000,E8,"deflator ate o limite em t, t-1, t-2","t=1998: deflator acima do limite: 1998=76.3%, 1997=83.1%, 1996=76.8% [E8]; t=1999: deflator acima do limite: 1999=54.1%, 1998=76.3%, 1997=83.1% [E8]"
+TZA,Tanzania,1987,E3,renda media ou alta (primeira classificacao),t=1985: primeira classificacao L [E3]; t=1986: primeira classificacao L [E3]
+UGA,Uganda,1994,E3,renda media ou alta (primeira classificacao),t=1992: primeira classificacao L [E3]; t=1993: primeira classificacao L [E3]
+UKR,Ukraine,1998,E8,"deflator ate o limite em t, t-1, t-2","t=1996: deflator acima do limite: 1996=66.1%, 1995=415.8%, 1994=953.0% [E8]; t=1997: deflator acima do limite: 1996=66.1%, 1995=415.8% [E8]"
+URY,Uruguay,1981,E8,"deflator ate o limite em t, t-1, t-2","t=1979: deflator acima do limite: 1979=79.2%, 1978=46.8%, 1977=55.6% [E8]; t=1980: deflator acima do limite: 1980=54.8%, 1979=79.2%, 1978=46.8% [E8]"
+USA,United States,2007,E1,fora dos 18 paises da JST,t=2005: pais da JST [E1]; t=2006: pais da JST [E1]
+VNM,Viet Nam,1997,E3,renda media ou alta (primeira classificacao),t=1995: primeira classificacao L [E3]; t=1996: primeira classificacao L [E3]
+ZMB,Zambia,1995,E3,renda media ou alta (primeira classificacao),t=1993: primeira classificacao L [E3]; t=1994: primeira classificacao L [E3]

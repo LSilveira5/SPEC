@@ -1,0 +1,12 @@
+cenario,grupo,descricao,obs,y1,crises,paises_com_crise,paises,portao_crises,portao_paises,portao,s6_T,s6_crises_treino,s6_crises_avaliacao,s6_paises_avaliacao,s6_crises_nos_dois,s6_obs_avaliacao,sem9597_obs,sem9597_y1,sem9597_crises,sem9597_paises_com_crise,sem9597_paises
+base,base,caso base: opcoes (*),2875,88,48,41,93,sim,sim,sim,1988,12,36,34,0,2217,2764,76,42,39,93
+a_pop_primeiro,em aberto a,populacao no primeiro ano disponivel (1960),2417,82,45,38,77,sim,sim,sim,1988,12,33,31,0,1809,2331,70,39,36,77
+a_pop_ultimo,em aberto a,populacao no ultimo ano disponivel (2025),3009,90,49,42,93,sim,sim,sim,1988,12,37,35,0,2265,2892,78,43,40,93
+b_renda_fy89,em aberto b,"so a primeira classificacao publicada (FY89, dados de 1987)",2348,72,39,33,63,sim,sim,sim,1988,12,27,26,0,1690,2241,60,33,31,63
+c_defl_fica,em aberto c,deflator ausente em algum dos 3 anos: observacao fica,2905,88,48,41,93,sim,sim,sim,1988,12,36,34,0,2232,2794,76,42,39,93
+d_lim_sem_gatilho,em aberto d,limitrofe nao dispara exclusao do inicio e 4 anos,2905,90,48,41,93,sim,sim,sim,1988,12,36,34,0,2247,2789,78,42,39,93
+r_lim_como_crise,robustez da spec,limitrofe contada como crise,2885,98,54,43,93,sim,sim,sim,1988,12,42,36,0,2227,2773,85,47,40,93
+r_inflacao_25,robustez da spec,limite de inflacao de 25%,2623,79,44,39,92,sim,sim,sim,1988,10,34,32,0,2062,2524,67,38,36,92
+x_datas_tabela1,informativo (divergencia no artigo),"anos da Tabela 1/A2: Angola 2015, Gana 2015, Rep. do Congo 2018",2875,88,48,41,93,sim,sim,sim,1988,12,36,34,0,2217,2764,76,42,39,93
+x_armenia_limitrofe,informativo (duvida de leitura),Armenia 1994 ('4/') tratada como limitrofe,2875,88,48,41,93,sim,sim,sim,1988,12,36,34,0,2217,2764,76,42,39,93
+x_sem_alta_renda,informativo (nao esta na spec),exclui tambem alta renda na primeira classificacao,2527,86,47,40,83,sim,sim,sim,1988,12,35,33,0,1942,2437,74,41,38,83

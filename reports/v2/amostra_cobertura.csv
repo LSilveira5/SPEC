@@ -1,0 +1,869 @@
+iso,pais,variavel,pais_jst,primeiro_ano,ultimo_ano,n_anos,n_anos_em_lacuna,anos_em_lacuna,primeira_classe,ano_dados_primeira_classe,obs_na_amostra_final
+ABW,Aruba,credito,0,1986,2023,38,0,,H,1987,0
+ABW,Aruba,deflator,0,1987,2025,39,0,,H,1987,0
+ABW,Aruba,populacao,0,1960,2025,66,0,,H,1987,0
+ABW,Aruba,d2_credito,0,1988,2023,36,0,,H,1987,0
+AFG,Afghanistan,credito,0,2006,2020,15,0,,L,1987,0
+AFG,Afghanistan,deflator,0,2001,2024,24,0,,L,1987,0
+AFG,Afghanistan,populacao,0,1960,2025,66,0,,L,1987,0
+AFG,Afghanistan,d2_credito,0,2008,2020,13,0,,L,1987,0
+AGO,Angola,credito,0,1995,2025,31,0,,LM,1988,11
+AGO,Angola,deflator,0,1981,2025,45,0,,LM,1988,11
+AGO,Angola,populacao,0,1960,2025,66,0,,LM,1988,11
+AGO,Angola,d2_credito,0,1997,2025,29,0,,LM,1988,11
+ALB,Albania,credito,0,1994,2025,32,0,,LM,1990,25
+ALB,Albania,deflator,0,1981,2025,45,0,,LM,1990,25
+ALB,Albania,populacao,0,1960,2025,66,0,,LM,1990,25
+ALB,Albania,d2_credito,0,1996,2025,30,0,,LM,1990,25
+AND,Andorra,credito,0,,,0,0,,H,1990,0
+AND,Andorra,deflator,0,1971,2025,55,0,,H,1990,0
+AND,Andorra,populacao,0,1960,2025,66,0,,H,1990,0
+AND,Andorra,d2_credito,0,,,0,0,,H,1990,0
+ARE,United Arab Emirates,credito,0,1973,2025,53,0,,H,1987,44
+ARE,United Arab Emirates,deflator,0,1971,2025,55,0,,H,1987,44
+ARE,United Arab Emirates,populacao,0,1960,2025,66,0,,H,1987,44
+ARE,United Arab Emirates,d2_credito,0,1975,2025,51,0,,H,1987,44
+ARG,Argentina,credito,0,1960,2025,66,0,,UM,1987,12
+ARG,Argentina,deflator,0,1961,2025,65,0,,UM,1987,12
+ARG,Argentina,populacao,0,1960,2025,66,0,,UM,1987,12
+ARG,Argentina,d2_credito,0,1962,2025,64,0,,UM,1987,12
+ARM,Armenia,credito,0,1992,2025,34,0,,LM,1991,25
+ARM,Armenia,deflator,0,1991,2025,35,0,,LM,1991,25
+ARM,Armenia,populacao,0,1960,2025,66,0,,LM,1991,25
+ARM,Armenia,d2_credito,0,1994,2025,32,0,,LM,1991,25
+ASM,American Samoa,credito,0,,,0,0,,H,1987,0
+ASM,American Samoa,deflator,0,2003,2022,20,0,,H,1987,0
+ASM,American Samoa,populacao,0,1960,2025,66,0,,H,1987,0
+ASM,American Samoa,d2_credito,0,,,0,0,,H,1987,0
+ATG,Antigua and Barbuda,credito,0,1977,2025,49,0,,UM,1987,0
+ATG,Antigua and Barbuda,deflator,0,1978,2025,48,0,,UM,1987,0
+ATG,Antigua and Barbuda,populacao,0,1960,2025,66,0,,UM,1987,0
+ATG,Antigua and Barbuda,d2_credito,0,1979,2025,47,0,,UM,1987,0
+AUS,Australia,credito,1,1960,2025,66,0,,H,1987,0
+AUS,Australia,deflator,1,1961,2025,65,0,,H,1987,0
+AUS,Australia,populacao,1,1960,2025,66,0,,H,1987,0
+AUS,Australia,d2_credito,1,1962,2025,64,0,,H,1987,0
+AUT,Austria,credito,0,2001,2025,25,0,,H,1987,16
+AUT,Austria,deflator,0,1961,2025,65,0,,H,1987,16
+AUT,Austria,populacao,0,1960,2025,66,0,,H,1987,16
+AUT,Austria,d2_credito,0,2003,2025,23,0,,H,1987,16
+AZE,Azerbaijan,credito,0,1992,2025,34,0,,LM,1991,19
+AZE,Azerbaijan,deflator,0,1991,2025,35,0,,LM,1991,19
+AZE,Azerbaijan,populacao,0,1960,2025,66,0,,LM,1991,19
+AZE,Azerbaijan,d2_credito,0,1994,2025,32,0,,LM,1991,19
+BDI,Burundi,credito,0,1964,2025,62,0,,L,1987,0
+BDI,Burundi,deflator,0,1961,2025,65,0,,L,1987,0
+BDI,Burundi,populacao,0,1960,2025,66,0,,L,1987,0
+BDI,Burundi,d2_credito,0,1966,2025,60,0,,L,1987,0
+BEL,Belgium,credito,1,2001,2024,24,0,,H,1987,0
+BEL,Belgium,deflator,1,1961,2025,65,0,,H,1987,0
+BEL,Belgium,populacao,1,1960,2025,66,0,,H,1987,0
+BEL,Belgium,d2_credito,1,2003,2024,22,0,,H,1987,0
+BEN,Benin,credito,0,1960,2025,66,0,,L,1987,0
+BEN,Benin,deflator,0,1961,2025,65,0,,L,1987,0
+BEN,Benin,populacao,0,1960,2025,66,0,,L,1987,0
+BEN,Benin,d2_credito,0,1962,2025,64,0,,L,1987,0
+BFA,Burkina Faso,credito,0,1960,2025,66,0,,L,1987,0
+BFA,Burkina Faso,deflator,0,1961,2025,65,0,,L,1987,0
+BFA,Burkina Faso,populacao,0,1960,2025,66,0,,L,1987,0
+BFA,Burkina Faso,d2_credito,0,1962,2025,64,0,,L,1987,0
+BGD,Bangladesh,credito,0,1974,2025,52,0,,L,1987,0
+BGD,Bangladesh,deflator,0,1961,2025,65,0,,L,1987,0
+BGD,Bangladesh,populacao,0,1960,2025,66,0,,L,1987,0
+BGD,Bangladesh,d2_credito,0,1976,2025,50,0,,L,1987,0
+BGR,Bulgaria,credito,0,1991,2024,34,0,,LM,1989,23
+BGR,Bulgaria,deflator,0,1981,2025,45,0,,LM,1989,23
+BGR,Bulgaria,populacao,0,1960,2025,66,0,,LM,1989,23
+BGR,Bulgaria,d2_credito,0,1993,2024,32,0,,LM,1989,23
+BHR,Bahrain,credito,0,1970,2015,46,0,,H,1987,9
+BHR,Bahrain,deflator,0,1971,2025,55,0,,H,1987,9
+BHR,Bahrain,populacao,0,1960,2025,66,0,,H,1987,9
+BHR,Bahrain,d2_credito,0,1972,2015,44,0,,H,1987,9
+BHS,"Bahamas, The",credito,0,1969,2025,57,0,,H,1987,0
+BHS,"Bahamas, The",deflator,0,1961,2025,65,0,,H,1987,0
+BHS,"Bahamas, The",populacao,0,1960,2025,66,0,,H,1987,0
+BHS,"Bahamas, The",d2_credito,0,1971,2025,55,0,,H,1987,0
+BIH,Bosnia and Herzegovina,credito,0,1997,2025,29,0,,LM,1992,25
+BIH,Bosnia and Herzegovina,deflator,0,1991,2025,35,0,,LM,1992,25
+BIH,Bosnia and Herzegovina,populacao,0,1960,2025,66,0,,LM,1992,25
+BIH,Bosnia and Herzegovina,d2_credito,0,1999,2025,27,0,,LM,1992,25
+BLR,Belarus,credito,0,1994,2021,28,0,,UM,1991,13
+BLR,Belarus,deflator,0,1991,2025,35,0,,UM,1991,13
+BLR,Belarus,populacao,0,1960,2025,66,0,,UM,1991,13
+BLR,Belarus,d2_credito,0,1996,2021,26,0,,UM,1991,13
+BLZ,Belize,credito,0,1976,2025,50,0,,LM,1987,0
+BLZ,Belize,deflator,0,1961,2025,65,0,,LM,1987,0
+BLZ,Belize,populacao,0,1960,2025,66,0,,LM,1987,0
+BLZ,Belize,d2_credito,0,1978,2025,48,0,,LM,1987,0
+BMU,Bermuda,credito,0,,,0,0,,H,1987,0
+BMU,Bermuda,deflator,0,1961,2025,65,0,,H,1987,0
+BMU,Bermuda,populacao,0,1960,2025,66,0,,H,1987,0
+BMU,Bermuda,d2_credito,0,,,0,0,,H,1987,0
+BOL,"Bolivia, Plurinational State of",credito,0,1960,2025,66,0,,LM,1987,37
+BOL,"Bolivia, Plurinational State of",deflator,0,1961,2025,65,0,,LM,1987,37
+BOL,"Bolivia, Plurinational State of",populacao,0,1960,2025,66,0,,LM,1987,37
+BOL,"Bolivia, Plurinational State of",d2_credito,0,1962,2025,64,0,,LM,1987,37
+BRA,Brazil,credito,0,1960,2025,66,0,,UM,1987,32
+BRA,Brazil,deflator,0,1961,2025,65,0,,UM,1987,32
+BRA,Brazil,populacao,0,1960,2025,66,0,,UM,1987,32
+BRA,Brazil,d2_credito,0,1962,2025,64,0,,UM,1987,32
+BRB,Barbados,credito,0,1966,2025,58,2,2010-2011,UM,1987,0
+BRB,Barbados,deflator,0,1961,2025,65,0,,UM,1987,0
+BRB,Barbados,populacao,0,1960,2025,66,0,,UM,1987,0
+BRB,Barbados,d2_credito,0,1968,2025,54,4,2010-2013,UM,1987,0
+BRN,Brunei Darussalam,credito,0,1999,2025,27,0,,H,1987,0
+BRN,Brunei Darussalam,deflator,0,1975,2025,51,0,,H,1987,0
+BRN,Brunei Darussalam,populacao,0,1960,2025,66,0,,H,1987,0
+BRN,Brunei Darussalam,d2_credito,0,2001,2025,25,0,,H,1987,0
+BTN,Bhutan,credito,0,1983,2025,43,0,,L,1987,0
+BTN,Bhutan,deflator,0,1971,2025,55,0,,L,1987,0
+BTN,Bhutan,populacao,0,1960,2025,66,0,,L,1987,0
+BTN,Bhutan,d2_credito,0,1985,2025,41,0,,L,1987,0
+BWA,Botswana,credito,0,1972,2025,54,0,,LM,1987,42
+BWA,Botswana,deflator,0,1961,2025,65,0,,LM,1987,42
+BWA,Botswana,populacao,0,1960,2025,66,0,,LM,1987,42
+BWA,Botswana,d2_credito,0,1974,2025,52,0,,LM,1987,42
+CAF,Central African Republic,credito,0,1960,2022,63,0,,L,1987,0
+CAF,Central African Republic,deflator,0,1961,2025,65,0,,L,1987,0
+CAF,Central African Republic,populacao,0,1960,2025,66,0,,L,1987,0
+CAF,Central African Republic,d2_credito,0,1962,2022,61,0,,L,1987,0
+CAN,Canada,credito,1,1960,2008,49,0,,H,1987,0
+CAN,Canada,deflator,1,1961,2025,65,0,,H,1987,0
+CAN,Canada,populacao,1,1960,2025,66,0,,H,1987,0
+CAN,Canada,d2_credito,1,1962,2008,47,0,,H,1987,0
+CHE,Switzerland,credito,1,1960,2025,66,0,,H,1987,0
+CHE,Switzerland,deflator,1,1961,2025,65,0,,H,1987,0
+CHE,Switzerland,populacao,1,1960,2025,66,0,,H,1987,0
+CHE,Switzerland,d2_credito,1,1962,2025,64,0,,H,1987,0
+CHI,Channel Islands,credito,0,,,0,0,,H,1987,0
+CHI,Channel Islands,deflator,0,2010,2023,14,0,,H,1987,0
+CHI,Channel Islands,populacao,0,1960,2025,66,0,,H,1987,0
+CHI,Channel Islands,d2_credito,0,,,0,0,,H,1987,0
+CHL,Chile,credito,0,1960,2025,66,0,,LM,1987,37
+CHL,Chile,deflator,0,1961,2025,65,0,,LM,1987,37
+CHL,Chile,populacao,0,1960,2025,66,0,,LM,1987,37
+CHL,Chile,d2_credito,0,1962,2025,64,0,,LM,1987,37
+CHN,China,credito,0,1985,2024,40,0,,L,1987,0
+CHN,China,deflator,0,1961,2025,65,0,,L,1987,0
+CHN,China,populacao,0,1960,2025,66,0,,L,1987,0
+CHN,China,d2_credito,0,1987,2024,38,0,,L,1987,0
+CIV,Côte d'Ivoire,credito,0,1960,2025,66,0,,LM,1987,45
+CIV,Côte d'Ivoire,deflator,0,1961,2025,65,0,,LM,1987,45
+CIV,Côte d'Ivoire,populacao,0,1960,2025,66,0,,LM,1987,45
+CIV,Côte d'Ivoire,d2_credito,0,1962,2025,64,0,,LM,1987,45
+CMR,Cameroon,credito,0,1960,2019,60,0,,LM,1987,39
+CMR,Cameroon,deflator,0,1961,2025,65,0,,LM,1987,39
+CMR,Cameroon,populacao,0,1960,2025,66,0,,LM,1987,39
+CMR,Cameroon,d2_credito,0,1962,2019,58,0,,LM,1987,39
+COD,"Congo, Democratic Republic of",credito,0,1963,2023,57,4,1996-1999,L,1987,0
+COD,"Congo, Democratic Republic of",deflator,0,1961,2025,65,0,,L,1987,0
+COD,"Congo, Democratic Republic of",populacao,0,1960,2025,66,0,,L,1987,0
+COD,"Congo, Democratic Republic of",d2_credito,0,1965,2023,53,6,1996-2001,L,1987,0
+COG,"Congo, Republic of",credito,0,1960,2023,64,0,,LM,1987,42
+COG,"Congo, Republic of",deflator,0,1961,2025,65,0,,LM,1987,42
+COG,"Congo, Republic of",populacao,0,1960,2025,66,0,,LM,1987,42
+COG,"Congo, Republic of",d2_credito,0,1962,2023,62,0,,LM,1987,42
+COL,Colombia,credito,0,1960,2025,64,2,1986 1989,LM,1987,40
+COL,Colombia,deflator,0,1961,2025,65,0,,LM,1987,40
+COL,Colombia,populacao,0,1960,2025,66,0,,LM,1987,40
+COL,Colombia,d2_credito,0,1962,2025,60,4,1986 1988-1989 1991,LM,1987,40
+COM,Comoros,credito,0,1982,2024,43,0,,L,1987,0
+COM,Comoros,deflator,0,1981,2025,45,0,,L,1987,0
+COM,Comoros,populacao,0,1960,2025,66,0,,L,1987,0
+COM,Comoros,d2_credito,0,1984,2024,41,0,,L,1987,0
+CPV,Cabo Verde,credito,0,1980,2025,46,0,,LM,1988,0
+CPV,Cabo Verde,deflator,0,1981,2025,45,0,,LM,1988,0
+CPV,Cabo Verde,populacao,0,1960,2025,66,0,,LM,1988,0
+CPV,Cabo Verde,d2_credito,0,1982,2025,44,0,,LM,1988,0
+CRI,Costa Rica,credito,0,1960,2025,66,0,,LM,1987,39
+CRI,Costa Rica,deflator,0,1961,2025,65,0,,LM,1987,39
+CRI,Costa Rica,populacao,0,1960,2025,66,0,,LM,1987,39
+CRI,Costa Rica,d2_credito,0,1962,2025,64,0,,LM,1987,39
+CUB,Cuba,credito,0,,,0,0,,LM,1990,0
+CUB,Cuba,deflator,0,1971,2024,54,0,,LM,1990,0
+CUB,Cuba,populacao,0,1960,2025,66,0,,LM,1990,0
+CUB,Cuba,d2_credito,0,,,0,0,,LM,1990,0
+CUW,Curaçao,credito,0,,,0,0,,H,2010,0
+CUW,Curaçao,deflator,0,2001,2025,25,0,,H,2010,0
+CUW,Curaçao,populacao,0,1960,2025,66,0,,H,2010,0
+CUW,Curaçao,d2_credito,0,,,0,0,,H,2010,0
+CYM,Cayman Islands,credito,0,,,0,0,,H,1993,0
+CYM,Cayman Islands,deflator,0,2007,2025,19,0,,H,1993,0
+CYM,Cayman Islands,populacao,0,1960,2025,66,0,,H,1993,0
+CYM,Cayman Islands,d2_credito,0,,,0,0,,H,1993,0
+CYP,Cyprus,credito,0,2001,2024,24,0,,UM,1987,15
+CYP,Cyprus,deflator,0,1976,2025,50,0,,UM,1987,15
+CYP,Cyprus,populacao,0,1960,2025,66,0,,UM,1987,15
+CYP,Cyprus,d2_credito,0,2003,2024,22,0,,UM,1987,15
+CZE,Czechia,credito,0,1993,2024,32,0,,LM,1992,23
+CZE,Czechia,deflator,0,1991,2025,35,0,,LM,1992,23
+CZE,Czechia,populacao,0,1960,2025,66,0,,LM,1992,23
+CZE,Czechia,d2_credito,0,1995,2024,30,0,,LM,1992,23
+DEU,Germany,credito,1,2001,2023,23,0,,H,1987,0
+DEU,Germany,deflator,1,1961,2025,65,0,,H,1987,0
+DEU,Germany,populacao,1,1960,2025,66,0,,H,1987,0
+DEU,Germany,d2_credito,1,2003,2023,21,0,,H,1987,0
+DJI,Djibouti,credito,0,1985,2025,40,1,1986,LM,1990,8
+DJI,Djibouti,deflator,0,2014,2025,12,0,,LM,1990,8
+DJI,Djibouti,populacao,0,1960,2025,66,0,,LM,1990,8
+DJI,Djibouti,d2_credito,0,1987,2025,38,1,1988,LM,1990,8
+DMA,Dominica,credito,0,1977,2025,49,0,,LM,1987,0
+DMA,Dominica,deflator,0,1978,2025,48,0,,LM,1987,0
+DMA,Dominica,populacao,0,1960,2025,66,0,,LM,1987,0
+DMA,Dominica,d2_credito,0,1979,2025,47,0,,LM,1987,0
+DNK,Denmark,credito,1,1960,2024,65,0,,H,1987,0
+DNK,Denmark,deflator,1,1961,2025,65,0,,H,1987,0
+DNK,Denmark,populacao,1,1960,2025,66,0,,H,1987,0
+DNK,Denmark,d2_credito,1,1962,2024,63,0,,H,1987,0
+DOM,Dominican Republic,credito,0,1960,2025,66,0,,LM,1987,44
+DOM,Dominican Republic,deflator,0,1961,2025,65,0,,LM,1987,44
+DOM,Dominican Republic,populacao,0,1960,2025,66,0,,LM,1987,44
+DOM,Dominican Republic,d2_credito,0,1962,2025,64,0,,LM,1987,44
+DZA,Algeria,credito,0,1964,2025,62,0,,UM,1987,47
+DZA,Algeria,deflator,0,1961,2025,65,0,,UM,1987,47
+DZA,Algeria,populacao,0,1960,2025,66,0,,UM,1987,47
+DZA,Algeria,d2_credito,0,1966,2025,60,0,,UM,1987,47
+ECU,Ecuador,credito,0,1960,2025,66,0,,LM,1987,42
+ECU,Ecuador,deflator,0,1961,2025,65,0,,LM,1987,42
+ECU,Ecuador,populacao,0,1960,2025,66,0,,LM,1987,42
+ECU,Ecuador,d2_credito,0,1962,2025,64,0,,LM,1987,42
+EGY,"Egypt, Arab Republic of",credito,0,1960,2025,66,0,,LM,1987,50
+EGY,"Egypt, Arab Republic of",deflator,0,1961,2025,65,0,,LM,1987,50
+EGY,"Egypt, Arab Republic of",populacao,0,1960,2025,66,0,,LM,1987,50
+EGY,"Egypt, Arab Republic of",d2_credito,0,1962,2025,64,0,,LM,1987,50
+ERI,Eritrea,credito,0,1995,2014,20,0,,L,1992,0
+ERI,Eritrea,deflator,0,1993,2011,19,0,,L,1992,0
+ERI,Eritrea,populacao,0,1960,2025,66,0,,L,1992,0
+ERI,Eritrea,d2_credito,0,1997,2014,18,0,,L,1992,0
+ESP,Spain,credito,1,2001,2025,25,0,,H,1987,0
+ESP,Spain,deflator,1,1961,2025,65,0,,H,1987,0
+ESP,Spain,populacao,1,1960,2025,66,0,,H,1987,0
+ESP,Spain,d2_credito,1,2003,2025,23,0,,H,1987,0
+EST,Estonia,credito,0,2004,2024,21,0,,UM,1991,18
+EST,Estonia,deflator,0,1991,2025,35,0,,UM,1991,18
+EST,Estonia,populacao,0,1960,2025,66,0,,UM,1991,18
+EST,Estonia,d2_credito,0,2006,2024,19,0,,UM,1991,18
+ETH,Ethiopia,credito,0,1960,2008,49,0,,L,1987,0
+ETH,Ethiopia,deflator,0,1962,2025,64,0,,L,1987,0
+ETH,Ethiopia,populacao,0,1960,2025,66,0,,L,1987,0
+ETH,Ethiopia,d2_credito,0,1962,2008,47,0,,L,1987,0
+FIN,Finland,credito,1,2001,2024,24,0,,H,1987,0
+FIN,Finland,deflator,1,1961,2025,65,0,,H,1987,0
+FIN,Finland,populacao,1,1960,2025,66,0,,H,1987,0
+FIN,Finland,d2_credito,1,2003,2024,22,0,,H,1987,0
+FJI,Fiji,credito,0,1961,2025,65,0,,LM,1987,0
+FJI,Fiji,deflator,0,1961,2025,65,0,,LM,1987,0
+FJI,Fiji,populacao,0,1960,2025,66,0,,LM,1987,0
+FJI,Fiji,d2_credito,0,1963,2025,63,0,,LM,1987,0
+FRA,France,credito,1,2001,2025,25,0,,H,1987,0
+FRA,France,deflator,1,1961,2025,65,0,,H,1987,0
+FRA,France,populacao,1,1960,2025,66,0,,H,1987,0
+FRA,France,d2_credito,1,2003,2025,23,0,,H,1987,0
+FRO,Faroe Islands,credito,0,,,0,0,,H,1987,0
+FRO,Faroe Islands,deflator,0,2009,2025,17,0,,H,1987,0
+FRO,Faroe Islands,populacao,0,1960,2025,66,0,,H,1987,0
+FRO,Faroe Islands,d2_credito,0,,,0,0,,H,1987,0
+FSM,"Micronesia, Federated States of",credito,0,1995,2021,27,0,,LM,1991,0
+FSM,"Micronesia, Federated States of",deflator,0,1971,2025,55,0,,LM,1991,0
+FSM,"Micronesia, Federated States of",populacao,0,1960,2025,66,0,,LM,1991,0
+FSM,"Micronesia, Federated States of",d2_credito,0,1997,2021,25,0,,LM,1991,0
+GAB,Gabon,credito,0,1960,2019,60,0,,UM,1987,26
+GAB,Gabon,deflator,0,1961,2025,65,0,,UM,1987,26
+GAB,Gabon,populacao,0,1960,2025,66,0,,UM,1987,26
+GAB,Gabon,d2_credito,0,1962,2019,58,0,,UM,1987,26
+GBR,United Kingdom,credito,1,1960,2024,65,0,,H,1987,0
+GBR,United Kingdom,deflator,1,1961,2025,65,0,,H,1987,0
+GBR,United Kingdom,populacao,1,1960,2025,66,0,,H,1987,0
+GBR,United Kingdom,d2_credito,1,1962,2024,63,0,,H,1987,0
+GEO,Georgia,credito,0,1995,2025,31,0,,LM,1991,25
+GEO,Georgia,deflator,0,1961,2025,65,0,,LM,1991,25
+GEO,Georgia,populacao,0,1960,2025,66,0,,LM,1991,25
+GEO,Georgia,d2_credito,0,1997,2025,29,0,,LM,1991,25
+GHA,Ghana,credito,0,1960,2025,66,0,,L,1987,0
+GHA,Ghana,deflator,0,1961,2025,65,0,,L,1987,0
+GHA,Ghana,populacao,0,1960,2025,66,0,,L,1987,0
+GHA,Ghana,d2_credito,0,1962,2025,64,0,,L,1987,0
+GIB,Gibraltar,credito,0,,,0,0,,UM,1987,0
+GIB,Gibraltar,deflator,0,,,0,0,,UM,1987,0
+GIB,Gibraltar,populacao,0,1960,2025,66,0,,UM,1987,0
+GIB,Gibraltar,d2_credito,0,,,0,0,,UM,1987,0
+GIN,Guinea,credito,0,1989,2025,37,0,,L,1987,0
+GIN,Guinea,deflator,0,1971,2025,55,0,,L,1987,0
+GIN,Guinea,populacao,0,1960,2025,66,0,,L,1987,0
+GIN,Guinea,d2_credito,0,1991,2025,35,0,,L,1987,0
+GMB,"Gambia, The",credito,0,1966,2024,57,2,2015-2016,L,1987,0
+GMB,"Gambia, The",deflator,0,1967,2025,59,0,,L,1987,0
+GMB,"Gambia, The",populacao,0,1960,2025,66,0,,L,1987,0
+GMB,"Gambia, The",d2_credito,0,1968,2024,53,4,2015-2018,L,1987,0
+GNB,Guinea-Bissau,credito,0,1990,2025,36,0,,L,1987,0
+GNB,Guinea-Bissau,deflator,0,1971,2025,55,0,,L,1987,0
+GNB,Guinea-Bissau,populacao,0,1960,2025,66,0,,L,1987,0
+GNB,Guinea-Bissau,d2_credito,0,1992,2025,34,0,,L,1987,0
+GNQ,Equatorial Guinea,credito,0,1985,2023,39,0,,L,1987,0
+GNQ,Equatorial Guinea,deflator,0,1981,2025,45,0,,L,1987,0
+GNQ,Equatorial Guinea,populacao,0,1960,2025,66,0,,L,1987,0
+GNQ,Equatorial Guinea,d2_credito,0,1987,2023,37,0,,L,1987,0
+GRC,Greece,credito,0,2001,2024,24,0,,UM,1987,16
+GRC,Greece,deflator,0,1961,2025,65,0,,UM,1987,16
+GRC,Greece,populacao,0,1960,2025,66,0,,UM,1987,16
+GRC,Greece,d2_credito,0,2003,2024,22,0,,UM,1987,16
+GRD,Grenada,credito,0,1977,2025,49,0,,LM,1987,0
+GRD,Grenada,deflator,0,1978,2025,48,0,,LM,1987,0
+GRD,Grenada,populacao,0,1960,2025,66,0,,LM,1987,0
+GRD,Grenada,d2_credito,0,1979,2025,47,0,,LM,1987,0
+GRL,Greenland,credito,0,,,0,0,,H,1987,0
+GRL,Greenland,deflator,0,1971,2023,53,0,,H,1987,0
+GRL,Greenland,populacao,0,1960,2025,66,0,,H,1987,0
+GRL,Greenland,d2_credito,0,,,0,0,,H,1987,0
+GTM,Guatemala,credito,0,1960,2025,66,0,,LM,1987,49
+GTM,Guatemala,deflator,0,1961,2025,65,0,,LM,1987,49
+GTM,Guatemala,populacao,0,1960,2025,66,0,,LM,1987,49
+GTM,Guatemala,d2_credito,0,1962,2025,64,0,,LM,1987,49
+GUM,Guam,credito,0,,,0,0,,H,1987,0
+GUM,Guam,deflator,0,2003,2022,20,0,,H,1987,0
+GUM,Guam,populacao,0,1960,2025,66,0,,H,1987,0
+GUM,Guam,d2_credito,0,,,0,0,,H,1987,0
+GUY,Guyana,credito,0,1960,2025,66,0,,L,1987,0
+GUY,Guyana,deflator,0,1961,2025,65,0,,L,1987,0
+GUY,Guyana,populacao,0,1960,2025,66,0,,L,1987,0
+GUY,Guyana,d2_credito,0,1962,2025,64,0,,L,1987,0
+HKG,"Hong Kong SAR, China",credito,0,1990,2025,36,0,,H,1987,32
+HKG,"Hong Kong SAR, China",deflator,0,1962,2025,64,0,,H,1987,32
+HKG,"Hong Kong SAR, China",populacao,0,1960,2025,66,0,,H,1987,32
+HKG,"Hong Kong SAR, China",d2_credito,0,1992,2025,34,0,,H,1987,32
+HND,Honduras,credito,0,1960,2025,66,0,,LM,1987,55
+HND,Honduras,deflator,0,1961,2025,65,0,,LM,1987,55
+HND,Honduras,populacao,0,1960,2025,66,0,,LM,1987,55
+HND,Honduras,d2_credito,0,1962,2025,64,0,,LM,1987,55
+HRV,Croatia,credito,0,2012,2024,13,0,,LM,1992,10
+HRV,Croatia,deflator,0,1991,2025,35,0,,LM,1992,10
+HRV,Croatia,populacao,0,1960,2025,66,0,,LM,1992,10
+HRV,Croatia,d2_credito,0,2014,2024,11,0,,LM,1992,10
+HTI,Haiti,credito,0,1960,2025,66,0,,L,1987,0
+HTI,Haiti,deflator,0,1961,2025,65,0,,L,1987,0
+HTI,Haiti,populacao,0,1960,2025,66,0,,L,1987,0
+HTI,Haiti,d2_credito,0,1962,2025,64,0,,L,1987,0
+HUN,Hungary,credito,0,1982,2024,43,0,,UM,1987,28
+HUN,Hungary,deflator,0,1961,2025,65,0,,UM,1987,28
+HUN,Hungary,populacao,0,1960,2025,66,0,,UM,1987,28
+HUN,Hungary,d2_credito,0,1984,2024,41,0,,UM,1987,28
+IDN,Indonesia,credito,0,1980,2025,46,0,,L,1987,0
+IDN,Indonesia,deflator,0,1961,2025,65,0,,L,1987,0
+IDN,Indonesia,populacao,0,1960,2025,66,0,,L,1987,0
+IDN,Indonesia,d2_credito,0,1982,2025,44,0,,L,1987,0
+IMN,Isle of Man,credito,0,,,0,0,,H,1987,0
+IMN,Isle of Man,deflator,0,1985,2023,39,0,,H,1987,0
+IMN,Isle of Man,populacao,0,1960,2025,66,0,,H,1987,0
+IMN,Isle of Man,d2_credito,0,,,0,0,,H,1987,0
+IND,India,credito,0,1960,2025,66,0,,L,1987,0
+IND,India,deflator,0,1961,2025,65,0,,L,1987,0
+IND,India,populacao,0,1960,2025,66,0,,L,1987,0
+IND,India,d2_credito,0,1962,2025,64,0,,L,1987,0
+IRL,Ireland,credito,1,2001,2023,23,0,,H,1987,0
+IRL,Ireland,deflator,1,1961,2025,65,0,,H,1987,0
+IRL,Ireland,populacao,1,1960,2025,66,0,,H,1987,0
+IRL,Ireland,d2_credito,1,2003,2023,21,0,,H,1987,0
+IRN,"Iran, Islamic Republic of",credito,0,1961,2016,55,1,1978,UM,1987,40
+IRN,"Iran, Islamic Republic of",deflator,0,1961,2025,65,0,,UM,1987,40
+IRN,"Iran, Islamic Republic of",populacao,0,1960,2025,66,0,,UM,1987,40
+IRN,"Iran, Islamic Republic of",d2_credito,0,1963,2016,52,2,1978 1980,UM,1987,40
+IRQ,Iraq,credito,0,1960,2025,39,27,1977-2003,UM,1987,20
+IRQ,Iraq,deflator,0,1961,2025,65,0,,UM,1987,20
+IRQ,Iraq,populacao,0,1960,2025,66,0,,UM,1987,20
+IRQ,Iraq,d2_credito,0,1962,2025,35,29,1977-2005,UM,1987,20
+ISL,Iceland,credito,0,1960,2025,66,0,,H,1987,0
+ISL,Iceland,deflator,0,1961,2025,65,0,,H,1987,0
+ISL,Iceland,populacao,0,1960,2025,66,0,,H,1987,0
+ISL,Iceland,d2_credito,0,1962,2025,64,0,,H,1987,0
+ISR,Israel,credito,0,1960,2025,66,0,,H,1987,43
+ISR,Israel,deflator,0,1961,2025,65,0,,H,1987,43
+ISR,Israel,populacao,0,1960,2025,66,0,,H,1987,43
+ISR,Israel,d2_credito,0,1962,2025,64,0,,H,1987,43
+ITA,Italy,credito,1,2001,2023,23,0,,H,1987,0
+ITA,Italy,deflator,1,1961,2025,65,0,,H,1987,0
+ITA,Italy,populacao,1,1960,2025,66,0,,H,1987,0
+ITA,Italy,d2_credito,1,2003,2023,21,0,,H,1987,0
+JAM,Jamaica,credito,0,1960,2025,66,0,,LM,1987,45
+JAM,Jamaica,deflator,0,1967,2025,59,0,,LM,1987,45
+JAM,Jamaica,populacao,0,1960,2025,66,0,,LM,1987,45
+JAM,Jamaica,d2_credito,0,1962,2025,64,0,,LM,1987,45
+JOR,Jordan,credito,0,1965,2025,61,0,,LM,1987,40
+JOR,Jordan,deflator,0,1977,2025,49,0,,LM,1987,40
+JOR,Jordan,populacao,0,1960,2025,66,0,,LM,1987,40
+JOR,Jordan,d2_credito,0,1967,2025,59,0,,LM,1987,40
+JPN,Japan,credito,1,1960,2025,66,0,,H,1987,0
+JPN,Japan,deflator,1,1961,2025,65,0,,H,1987,0
+JPN,Japan,populacao,1,1960,2025,66,0,,H,1987,0
+JPN,Japan,d2_credito,1,1962,2025,64,0,,H,1987,0
+KAZ,Kazakhstan,credito,0,1993,2025,33,0,,LM,1991,14
+KAZ,Kazakhstan,deflator,0,1991,2025,35,0,,LM,1991,14
+KAZ,Kazakhstan,populacao,0,1960,2025,66,0,,LM,1991,14
+KAZ,Kazakhstan,d2_credito,0,1995,2025,31,0,,LM,1991,14
+KEN,Kenya,credito,0,1961,2025,65,0,,L,1987,0
+KEN,Kenya,deflator,0,1961,2025,65,0,,L,1987,0
+KEN,Kenya,populacao,0,1960,2025,66,0,,L,1987,0
+KEN,Kenya,d2_credito,0,1963,2025,63,0,,L,1987,0
+KGZ,Kyrgyz Republic,credito,0,1995,2025,31,0,,LM,1991,24
+KGZ,Kyrgyz Republic,deflator,0,1988,2025,38,0,,LM,1991,24
+KGZ,Kyrgyz Republic,populacao,0,1960,2025,66,0,,LM,1991,24
+KGZ,Kyrgyz Republic,d2_credito,0,1997,2025,29,0,,LM,1991,24
+KHM,Cambodia,credito,0,1993,2025,33,0,,L,1987,0
+KHM,Cambodia,deflator,0,1976,2025,50,0,,L,1987,0
+KHM,Cambodia,populacao,0,1960,2025,66,0,,L,1987,0
+KHM,Cambodia,d2_credito,0,1995,2025,31,0,,L,1987,0
+KIR,Kiribati,credito,0,,,0,0,,LM,1987,0
+KIR,Kiribati,deflator,0,1971,2025,55,0,,LM,1987,0
+KIR,Kiribati,populacao,0,1960,2025,66,0,,LM,1987,0
+KIR,Kiribati,d2_credito,0,,,0,0,,LM,1987,0
+KNA,St. Kitts and Nevis,credito,0,1979,2025,47,0,,UM,1987,0
+KNA,St. Kitts and Nevis,deflator,0,1978,2025,48,0,,UM,1987,0
+KNA,St. Kitts and Nevis,populacao,0,1960,2025,66,0,,UM,1987,0
+KNA,St. Kitts and Nevis,d2_credito,0,1981,2025,45,0,,UM,1987,0
+KOR,Korea,credito,0,1960,2024,65,0,,UM,1987,50
+KOR,Korea,deflator,0,1961,2025,65,0,,UM,1987,50
+KOR,Korea,populacao,0,1960,2025,66,0,,UM,1987,50
+KOR,Korea,d2_credito,0,1962,2024,63,0,,UM,1987,50
+KWT,Kuwait,credito,0,1962,2025,63,1,1990,H,1987,37
+KWT,Kuwait,deflator,0,1971,2025,55,0,,H,1987,37
+KWT,Kuwait,populacao,0,1960,2025,66,0,,H,1987,37
+KWT,Kuwait,d2_credito,0,1964,2025,60,2,1990 1992,H,1987,37
+LAO,Lao PDR,credito,0,1989,2010,22,0,,L,1987,0
+LAO,Lao PDR,deflator,0,1985,2025,41,0,,L,1987,0
+LAO,Lao PDR,populacao,0,1960,2025,66,0,,L,1987,0
+LAO,Lao PDR,d2_credito,0,1991,2010,20,0,,L,1987,0
+LBN,Lebanon,credito,0,1988,2017,30,0,,LM,1987,23
+LBN,Lebanon,deflator,0,1989,2025,37,0,,LM,1987,23
+LBN,Lebanon,populacao,0,1960,2025,66,0,,LM,1987,23
+LBN,Lebanon,d2_credito,0,1990,2017,28,0,,LM,1987,23
+LBR,Liberia,credito,0,1961,2025,64,1,1990,L,1987,0
+LBR,Liberia,deflator,0,1961,2025,65,0,,L,1987,0
+LBR,Liberia,populacao,0,1960,2025,66,0,,L,1987,0
+LBR,Liberia,d2_credito,0,1963,2025,61,2,1990 1992,L,1987,0
+LBY,Libya,credito,0,1960,2025,66,0,,UM,1987,49
+LBY,Libya,deflator,0,1961,2025,65,0,,UM,1987,49
+LBY,Libya,populacao,0,1960,2025,66,0,,UM,1987,49
+LBY,Libya,d2_credito,0,1962,2025,64,0,,UM,1987,49
+LCA,St. Lucia,credito,0,1980,2025,46,0,,LM,1987,0
+LCA,St. Lucia,deflator,0,1981,2025,45,0,,LM,1987,0
+LCA,St. Lucia,populacao,0,1960,2025,66,0,,LM,1987,0
+LCA,St. Lucia,d2_credito,0,1982,2025,44,0,,LM,1987,0
+LIE,Liechtenstein,credito,0,,,0,0,,H,1994,0
+LIE,Liechtenstein,deflator,0,1971,2009,39,0,,H,1994,0
+LIE,Liechtenstein,populacao,0,1960,2025,66,0,,H,1994,0
+LIE,Liechtenstein,d2_credito,0,,,0,0,,H,1994,0
+LKA,Sri Lanka,credito,0,1960,2019,60,0,,L,1987,0
+LKA,Sri Lanka,deflator,0,1962,2025,64,0,,L,1987,0
+LKA,Sri Lanka,populacao,0,1960,2025,66,0,,L,1987,0
+LKA,Sri Lanka,d2_credito,0,1962,2019,58,0,,L,1987,0
+LSO,Lesotho,credito,0,1973,2025,53,0,,L,1987,0
+LSO,Lesotho,deflator,0,1961,2025,65,0,,L,1987,0
+LSO,Lesotho,populacao,0,1960,2025,66,0,,L,1987,0
+LSO,Lesotho,d2_credito,0,1975,2025,51,0,,L,1987,0
+LTU,Lithuania,credito,0,2010,2025,16,0,,UM,1991,12
+LTU,Lithuania,deflator,0,1991,2025,35,0,,UM,1991,12
+LTU,Lithuania,populacao,0,1960,2025,66,0,,UM,1991,12
+LTU,Lithuania,d2_credito,0,2012,2025,14,0,,UM,1991,12
+LUX,Luxembourg,credito,0,2001,2023,23,0,,H,1987,0
+LUX,Luxembourg,deflator,0,1961,2025,65,0,,H,1987,0
+LUX,Luxembourg,populacao,0,1960,2025,66,0,,H,1987,0
+LUX,Luxembourg,d2_credito,0,2003,2023,21,0,,H,1987,0
+LVA,Latvia,credito,0,2010,2024,15,0,,UM,1991,11
+LVA,Latvia,deflator,0,1991,2025,35,0,,UM,1991,11
+LVA,Latvia,populacao,0,1960,2025,66,0,,UM,1991,11
+LVA,Latvia,d2_credito,0,2012,2024,13,0,,UM,1991,11
+MAC,"Macao SAR, China",credito,0,1984,2025,42,0,,UM,1987,0
+MAC,"Macao SAR, China",deflator,0,1983,2025,43,0,,UM,1987,0
+MAC,"Macao SAR, China",populacao,0,1960,2025,66,0,,UM,1987,0
+MAC,"Macao SAR, China",d2_credito,0,1986,2025,40,0,,UM,1987,0
+MAF,St. Martin (French part),credito,0,,,0,0,,H,2010,0
+MAF,St. Martin (French part),deflator,0,,,0,0,,H,2010,0
+MAF,St. Martin (French part),populacao,0,1960,2025,66,0,,H,2010,0
+MAF,St. Martin (French part),d2_credito,0,,,0,0,,H,2010,0
+MAR,Morocco,credito,0,1960,2025,62,4,1986-1989,LM,1987,44
+MAR,Morocco,deflator,0,1967,2025,59,0,,LM,1987,44
+MAR,Morocco,populacao,0,1960,2025,66,0,,LM,1987,44
+MAR,Morocco,d2_credito,0,1962,2025,58,6,1986-1991,LM,1987,44
+MCO,Monaco,credito,0,,,0,0,,H,1994,0
+MCO,Monaco,deflator,0,1971,2025,55,0,,H,1994,0
+MCO,Monaco,populacao,0,1960,2025,66,0,,H,1994,0
+MCO,Monaco,d2_credito,0,,,0,0,,H,1994,0
+MDA,Moldova,credito,0,1991,2025,35,0,,LM,1991,22
+MDA,Moldova,deflator,0,1991,2025,35,0,,LM,1991,22
+MDA,Moldova,populacao,0,1960,2025,66,0,,LM,1991,22
+MDA,Moldova,d2_credito,0,1993,2025,33,0,,LM,1991,22
+MDG,Madagascar,credito,0,1962,2024,63,0,,L,1987,0
+MDG,Madagascar,deflator,0,1961,2025,65,0,,L,1987,0
+MDG,Madagascar,populacao,0,1960,2025,66,0,,L,1987,0
+MDG,Madagascar,d2_credito,0,1964,2024,61,0,,L,1987,0
+MDV,Maldives,credito,0,1976,2025,50,0,,L,1987,0
+MDV,Maldives,deflator,0,1971,2025,55,0,,L,1987,0
+MDV,Maldives,populacao,0,1960,2025,66,0,,L,1987,0
+MDV,Maldives,d2_credito,0,1978,2025,48,0,,L,1987,0
+MEX,Mexico,credito,0,1960,2025,66,0,,LM,1987,38
+MEX,Mexico,deflator,0,1961,2025,65,0,,LM,1987,38
+MEX,Mexico,populacao,0,1960,2025,66,0,,LM,1987,38
+MEX,Mexico,d2_credito,0,1962,2025,64,0,,LM,1987,38
+MHL,Marshall Islands,credito,0,,,0,0,,LM,1991,0
+MHL,Marshall Islands,deflator,0,1971,2025,55,0,,LM,1991,0
+MHL,Marshall Islands,populacao,0,1960,2025,66,0,,LM,1991,0
+MHL,Marshall Islands,d2_credito,0,,,0,0,,LM,1991,0
+MKD,North Macedonia,credito,0,1993,2025,33,0,,LM,1992,26
+MKD,North Macedonia,deflator,0,1991,2025,35,0,,LM,1992,26
+MKD,North Macedonia,populacao,0,1960,2025,66,0,,LM,1992,26
+MKD,North Macedonia,d2_credito,0,1995,2025,31,0,,LM,1992,26
+MLI,Mali,credito,0,1967,2025,59,0,,L,1987,0
+MLI,Mali,deflator,0,1968,2025,58,0,,L,1987,0
+MLI,Mali,populacao,0,1960,2025,66,0,,L,1987,0
+MLI,Mali,d2_credito,0,1969,2025,57,0,,L,1987,0
+MLT,Malta,credito,0,2005,2023,19,0,,UM,1987,0
+MLT,Malta,deflator,0,1971,2025,55,0,,UM,1987,0
+MLT,Malta,populacao,0,1960,2025,66,0,,UM,1987,0
+MLT,Malta,d2_credito,0,2007,2023,17,0,,UM,1987,0
+MMR,Myanmar,credito,0,1960,2020,61,0,,L,1987,0
+MMR,Myanmar,deflator,0,1961,2025,65,0,,L,1987,0
+MMR,Myanmar,populacao,0,1960,2025,66,0,,L,1987,0
+MMR,Myanmar,d2_credito,0,1962,2020,59,0,,L,1987,0
+MNE,Montenegro,credito,0,2002,2025,24,0,,UM,2006,0
+MNE,Montenegro,deflator,0,1998,2025,28,0,,UM,2006,0
+MNE,Montenegro,populacao,0,1960,2025,66,0,,UM,2006,0
+MNE,Montenegro,d2_credito,0,2004,2025,22,0,,UM,2006,0
+MNG,Mongolia,credito,0,1991,2025,35,0,,LM,1989,21
+MNG,Mongolia,deflator,0,1982,2025,44,0,,LM,1989,21
+MNG,Mongolia,populacao,0,1960,2025,66,0,,LM,1989,21
+MNG,Mongolia,d2_credito,0,1993,2025,33,0,,LM,1989,21
+MNP,Northern Mariana Islands,credito,0,,,0,0,,LM,1992,0
+MNP,Northern Mariana Islands,deflator,0,2003,2022,20,0,,LM,1992,0
+MNP,Northern Mariana Islands,populacao,0,1960,2025,66,0,,LM,1992,0
+MNP,Northern Mariana Islands,d2_credito,0,,,0,0,,LM,1992,0
+MOZ,Mozambique,credito,0,1991,2025,35,0,,L,1987,0
+MOZ,Mozambique,deflator,0,1992,2025,34,0,,L,1987,0
+MOZ,Mozambique,populacao,0,1960,2025,66,0,,L,1987,0
+MOZ,Mozambique,d2_credito,0,1993,2025,33,0,,L,1987,0
+MRT,Mauritania,credito,0,1961,2019,46,13,1992-2004,L,1987,0
+MRT,Mauritania,deflator,0,1962,2025,64,0,,L,1987,0
+MRT,Mauritania,populacao,0,1960,2025,66,0,,L,1987,0
+MRT,Mauritania,d2_credito,0,1963,2019,42,15,1992-2006,L,1987,0
+MUS,Mauritius,credito,0,1960,2025,66,0,,LM,1987,41
+MUS,Mauritius,deflator,0,1961,2025,65,0,,LM,1987,41
+MUS,Mauritius,populacao,0,1960,2025,66,0,,LM,1987,41
+MUS,Mauritius,d2_credito,0,1962,2025,64,0,,LM,1987,41
+MWI,Malawi,credito,0,1980,2024,45,0,,L,1987,0
+MWI,Malawi,deflator,0,1981,2025,45,0,,L,1987,0
+MWI,Malawi,populacao,0,1960,2025,66,0,,L,1987,0
+MWI,Malawi,d2_credito,0,1982,2024,43,0,,L,1987,0
+MYS,Malaysia,credito,0,1960,2025,66,0,,LM,1987,50
+MYS,Malaysia,deflator,0,1961,2025,65,0,,LM,1987,50
+MYS,Malaysia,populacao,0,1960,2025,66,0,,LM,1987,50
+MYS,Malaysia,d2_credito,0,1962,2025,64,0,,LM,1987,50
+NAM,Namibia,credito,0,1990,2025,36,0,,LM,1989,32
+NAM,Namibia,deflator,0,1981,2025,45,0,,LM,1989,32
+NAM,Namibia,populacao,0,1960,2025,66,0,,LM,1989,32
+NAM,Namibia,d2_credito,0,1992,2025,34,0,,LM,1989,32
+NCL,New Caledonia,credito,0,,,0,0,,UM,1987,0
+NCL,New Caledonia,deflator,0,1966,2025,43,17,2001-2017,UM,1987,0
+NCL,New Caledonia,populacao,0,1960,2025,66,0,,UM,1987,0
+NCL,New Caledonia,d2_credito,0,,,0,0,,UM,1987,0
+NER,Niger,credito,0,1960,2025,66,0,,L,1987,0
+NER,Niger,deflator,0,1961,2025,65,0,,L,1987,0
+NER,Niger,populacao,0,1960,2025,66,0,,L,1987,0
+NER,Niger,d2_credito,0,1962,2025,64,0,,L,1987,0
+NGA,Nigeria,credito,0,1960,2023,64,0,,L,1987,0
+NGA,Nigeria,deflator,0,1961,2025,65,0,,L,1987,0
+NGA,Nigeria,populacao,0,1960,2025,66,0,,L,1987,0
+NGA,Nigeria,d2_credito,0,1962,2023,62,0,,L,1987,0
+NIC,Nicaragua,credito,0,1960,2024,65,0,,LM,1987,31
+NIC,Nicaragua,deflator,0,1961,2025,65,0,,LM,1987,31
+NIC,Nicaragua,populacao,0,1960,2025,66,0,,LM,1987,31
+NIC,Nicaragua,d2_credito,0,1962,2024,63,0,,LM,1987,31
+NLD,Netherlands,credito,1,2001,2023,23,0,,H,1987,0
+NLD,Netherlands,deflator,1,1961,2025,65,0,,H,1987,0
+NLD,Netherlands,populacao,1,1960,2025,66,0,,H,1987,0
+NLD,Netherlands,d2_credito,1,2003,2023,21,0,,H,1987,0
+NOR,Norway,credito,1,1960,2025,66,0,,H,1987,0
+NOR,Norway,deflator,1,1961,2025,65,0,,H,1987,0
+NOR,Norway,populacao,1,1960,2025,66,0,,H,1987,0
+NOR,Norway,d2_credito,1,1962,2025,64,0,,H,1987,0
+NPL,Nepal,credito,0,1960,2025,66,0,,L,1987,0
+NPL,Nepal,deflator,0,1961,2025,65,0,,L,1987,0
+NPL,Nepal,populacao,0,1960,2025,66,0,,L,1987,0
+NPL,Nepal,d2_credito,0,1962,2025,64,0,,L,1987,0
+NRU,Naoero,credito,0,,,0,0,,H,2015,0
+NRU,Naoero,deflator,0,1971,2025,55,0,,H,2015,0
+NRU,Naoero,populacao,0,1960,2025,66,0,,H,2015,0
+NRU,Naoero,d2_credito,0,,,0,0,,H,2015,0
+NZL,New Zealand,credito,0,1960,2025,64,2,2011-2012,H,1987,51
+NZL,New Zealand,deflator,0,1961,2025,65,0,,H,1987,51
+NZL,New Zealand,populacao,0,1960,2025,66,0,,H,1987,51
+NZL,New Zealand,d2_credito,0,1962,2025,60,4,2011-2014,H,1987,51
+OMN,Oman,credito,0,1972,2024,53,0,,UM,1987,38
+OMN,Oman,deflator,0,1961,2025,65,0,,UM,1987,38
+OMN,Oman,populacao,0,1960,2025,66,0,,UM,1987,38
+OMN,Oman,d2_credito,0,1974,2024,51,0,,UM,1987,38
+PAK,Pakistan,credito,0,1960,2025,66,0,,L,1987,0
+PAK,Pakistan,deflator,0,1961,2025,65,0,,L,1987,0
+PAK,Pakistan,populacao,0,1960,2025,66,0,,L,1987,0
+PAK,Pakistan,d2_credito,0,1962,2025,64,0,,L,1987,0
+PAN,Panama,credito,0,1960,2025,66,0,,UM,1987,50
+PAN,Panama,deflator,0,1961,2025,65,0,,UM,1987,50
+PAN,Panama,populacao,0,1960,2025,66,0,,UM,1987,50
+PAN,Panama,d2_credito,0,1962,2025,64,0,,UM,1987,50
+PER,Peru,credito,0,1960,2024,65,0,,LM,1987,37
+PER,Peru,deflator,0,1961,2025,65,0,,LM,1987,37
+PER,Peru,populacao,0,1960,2025,66,0,,LM,1987,37
+PER,Peru,d2_credito,0,1962,2024,63,0,,LM,1987,37
+PHL,Philippines,credito,0,1960,2025,66,0,,LM,1987,45
+PHL,Philippines,deflator,0,1961,2025,65,0,,LM,1987,45
+PHL,Philippines,populacao,0,1960,2025,66,0,,LM,1987,45
+PHL,Philippines,d2_credito,0,1962,2025,64,0,,LM,1987,45
+PLW,Palau,credito,0,,,0,0,,UM,1996,0
+PLW,Palau,deflator,0,1971,2025,55,0,,UM,1996,0
+PLW,Palau,populacao,0,1960,2025,66,0,,UM,1996,0
+PLW,Palau,d2_credito,0,,,0,0,,UM,1996,0
+PNG,Papua New Guinea,credito,0,1973,2025,53,0,,LM,1987,46
+PNG,Papua New Guinea,deflator,0,1961,2025,65,0,,LM,1987,46
+PNG,Papua New Guinea,populacao,0,1960,2025,66,0,,LM,1987,46
+PNG,Papua New Guinea,d2_credito,0,1975,2025,51,0,,LM,1987,46
+POL,Poland,credito,0,1990,2024,35,0,,LM,1987,27
+POL,Poland,deflator,0,1991,2025,35,0,,LM,1987,27
+POL,Poland,populacao,0,1960,2025,66,0,,LM,1987,27
+POL,Poland,d2_credito,0,1992,2024,33,0,,LM,1987,27
+PRI,Puerto Rico (US),credito,0,,,0,0,,UM,1987,0
+PRI,Puerto Rico (US),deflator,0,1961,2025,65,0,,UM,1987,0
+PRI,Puerto Rico (US),populacao,0,1960,2025,66,0,,UM,1987,0
+PRI,Puerto Rico (US),d2_credito,0,,,0,0,,UM,1987,0
+PRK,"Korea, Democratic People’s Republic of",credito,0,,,0,0,,LM,1990,0
+PRK,"Korea, Democratic People’s Republic of",deflator,0,,,0,0,,LM,1990,0
+PRK,"Korea, Democratic People’s Republic of",populacao,0,1960,2025,66,0,,LM,1990,0
+PRK,"Korea, Democratic People’s Republic of",d2_credito,0,,,0,0,,LM,1990,0
+PRT,Portugal,credito,1,2001,2024,24,0,,UM,1987,0
+PRT,Portugal,deflator,1,1961,2025,65,0,,UM,1987,0
+PRT,Portugal,populacao,1,1960,2025,66,0,,UM,1987,0
+PRT,Portugal,d2_credito,1,2003,2024,22,0,,UM,1987,0
+PRY,Paraguay,credito,0,1960,2025,66,0,,LM,1987,50
+PRY,Paraguay,deflator,0,1961,2025,65,0,,LM,1987,50
+PRY,Paraguay,populacao,0,1960,2025,66,0,,LM,1987,50
+PRY,Paraguay,d2_credito,0,1962,2025,64,0,,LM,1987,50
+PSE,West Bank and Gaza,credito,0,1996,2025,30,0,,LM,1994,26
+PSE,West Bank and Gaza,deflator,0,1995,2025,31,0,,LM,1994,26
+PSE,West Bank and Gaza,populacao,0,1990,2025,36,0,,LM,1994,26
+PSE,West Bank and Gaza,d2_credito,0,1998,2025,28,0,,LM,1994,26
+PYF,French Polynesia,credito,0,,,0,0,,H,1990,0
+PYF,French Polynesia,deflator,0,1966,2025,60,0,,H,1990,0
+PYF,French Polynesia,populacao,0,1960,2025,66,0,,H,1990,0
+PYF,French Polynesia,d2_credito,0,,,0,0,,H,1990,0
+QAT,Qatar,credito,0,1970,2025,56,0,,H,1987,18
+QAT,Qatar,deflator,0,1971,2025,55,0,,H,1987,18
+QAT,Qatar,populacao,0,1960,2025,66,0,,H,1987,18
+QAT,Qatar,d2_credito,0,1972,2025,54,0,,H,1987,18
+ROU,Romania,credito,0,1981,2025,40,5,1991-1995,UM,1987,21
+ROU,Romania,deflator,0,1991,2025,35,0,,UM,1987,21
+ROU,Romania,populacao,0,1960,2025,66,0,,UM,1987,21
+ROU,Romania,d2_credito,0,1983,2025,36,7,1991-1997,UM,1987,21
+RUS,Russian Federation,credito,0,2001,2021,21,0,,UM,1991,12
+RUS,Russian Federation,deflator,0,1990,2025,36,0,,UM,1991,12
+RUS,Russian Federation,populacao,0,1960,2025,66,0,,UM,1991,12
+RUS,Russian Federation,d2_credito,0,2003,2021,19,0,,UM,1991,12
+RWA,Rwanda,credito,0,1964,2025,62,0,,L,1987,0
+RWA,Rwanda,deflator,0,1961,2025,65,0,,L,1987,0
+RWA,Rwanda,populacao,0,1960,2025,66,0,,L,1987,0
+RWA,Rwanda,d2_credito,0,1966,2025,60,0,,L,1987,0
+SAU,Saudi Arabia,credito,0,1960,2025,62,4,2018-2021,H,1987,46
+SAU,Saudi Arabia,deflator,0,1961,2025,65,0,,H,1987,46
+SAU,Saudi Arabia,populacao,0,1960,2025,66,0,,H,1987,46
+SAU,Saudi Arabia,d2_credito,0,1962,2025,58,6,2018-2023,H,1987,46
+SDN,Sudan,credito,0,1960,2022,63,0,,L,1987,0
+SDN,Sudan,deflator,0,1961,2025,65,0,,L,1987,0
+SDN,Sudan,populacao,0,1960,2025,66,0,,L,1987,0
+SDN,Sudan,d2_credito,0,1962,2022,61,0,,L,1987,0
+SEN,Senegal,credito,0,1960,2025,66,0,,LM,1987,50
+SEN,Senegal,deflator,0,1961,2025,65,0,,LM,1987,50
+SEN,Senegal,populacao,0,1960,2025,66,0,,LM,1987,50
+SEN,Senegal,d2_credito,0,1962,2025,64,0,,LM,1987,50
+SGP,Singapore,credito,0,1963,2020,58,0,,H,1987,52
+SGP,Singapore,deflator,0,1961,2025,65,0,,H,1987,52
+SGP,Singapore,populacao,0,1960,2025,66,0,,H,1987,52
+SGP,Singapore,d2_credito,0,1965,2020,56,0,,H,1987,52
+SLB,Solomon Islands,credito,0,1978,2025,48,0,,L,1987,0
+SLB,Solomon Islands,deflator,0,1981,2025,45,0,,L,1987,0
+SLB,Solomon Islands,populacao,0,1960,2025,66,0,,L,1987,0
+SLB,Solomon Islands,d2_credito,0,1980,2025,46,0,,L,1987,0
+SLE,Sierra Leone,credito,0,1960,2025,66,0,,L,1987,0
+SLE,Sierra Leone,deflator,0,1961,2025,65,0,,L,1987,0
+SLE,Sierra Leone,populacao,0,1960,2025,66,0,,L,1987,0
+SLE,Sierra Leone,d2_credito,0,1962,2025,64,0,,L,1987,0
+SLV,El Salvador,credito,0,1965,2025,61,0,,LM,1987,50
+SLV,El Salvador,deflator,0,1966,2025,60,0,,LM,1987,50
+SLV,El Salvador,populacao,0,1960,2025,66,0,,LM,1987,50
+SLV,El Salvador,d2_credito,0,1967,2025,59,0,,LM,1987,50
+SMR,San Marino,credito,0,,,0,0,,H,1991,0
+SMR,San Marino,deflator,0,1998,2023,26,0,,H,1991,0
+SMR,San Marino,populacao,0,1960,2025,66,0,,H,1991,0
+SMR,San Marino,d2_credito,0,,,0,0,,H,1991,0
+SOM,"Somalia, Fed. Rep.",credito,0,1960,2025,38,28,1990-2017,L,1987,0
+SOM,"Somalia, Fed. Rep.",deflator,0,1961,2025,65,0,,L,1987,0
+SOM,"Somalia, Fed. Rep.",populacao,0,1960,2025,66,0,,L,1987,0
+SOM,"Somalia, Fed. Rep.",d2_credito,0,1962,2025,34,30,1990-2019,L,1987,0
+SRB,Serbia,credito,0,1997,2025,29,0,,UM,2006,21
+SRB,Serbia,deflator,0,1996,2025,30,0,,UM,2006,21
+SRB,Serbia,populacao,0,1960,2025,66,0,,UM,2006,21
+SRB,Serbia,d2_credito,0,1999,2025,27,0,,UM,2006,21
+SSD,South Sudan,credito,0,2011,2025,15,0,,LM,2011,1
+SSD,South Sudan,deflator,0,2009,2015,7,0,,LM,2011,1
+SSD,South Sudan,populacao,0,1960,2025,66,0,,LM,2011,1
+SSD,South Sudan,d2_credito,0,2013,2025,13,0,,LM,2011,1
+STP,São Tomé and Principe,credito,0,1995,2025,31,0,,L,1987,0
+STP,São Tomé and Principe,deflator,0,1971,2025,55,0,,L,1987,0
+STP,São Tomé and Principe,populacao,0,1960,2025,66,0,,L,1987,0
+STP,São Tomé and Principe,d2_credito,0,1997,2025,29,0,,L,1987,0
+SUR,Suriname,credito,0,1967,2025,59,0,,UM,1987,0
+SUR,Suriname,deflator,0,1961,2025,65,0,,UM,1987,0
+SUR,Suriname,populacao,0,1960,2025,66,0,,UM,1987,0
+SUR,Suriname,d2_credito,0,1969,2025,57,0,,UM,1987,0
+SVK,Slovak Republic,credito,0,2006,2024,19,0,,LM,1992,16
+SVK,Slovak Republic,deflator,0,1991,2025,35,0,,LM,1992,16
+SVK,Slovak Republic,populacao,0,1960,2025,66,0,,LM,1992,16
+SVK,Slovak Republic,d2_credito,0,2008,2024,17,0,,LM,1992,16
+SVN,Slovenia,credito,0,2004,2024,21,0,,UM,1992,13
+SVN,Slovenia,deflator,0,1991,2025,35,0,,UM,1992,13
+SVN,Slovenia,populacao,0,1960,2025,66,0,,UM,1992,13
+SVN,Slovenia,d2_credito,0,2006,2024,19,0,,UM,1992,13
+SWE,Sweden,credito,1,1960,2024,65,0,,H,1987,0
+SWE,Sweden,deflator,1,1961,2025,65,0,,H,1987,0
+SWE,Sweden,populacao,1,1960,2025,66,0,,H,1987,0
+SWE,Sweden,d2_credito,1,1962,2024,63,0,,H,1987,0
+SWZ,Eswatini,credito,0,1970,2025,56,0,,LM,1987,24
+SWZ,Eswatini,deflator,0,1971,2025,55,0,,LM,1987,24
+SWZ,Eswatini,populacao,0,1960,2025,66,0,,LM,1987,24
+SWZ,Eswatini,d2_credito,0,1972,2025,54,0,,LM,1987,24
+SXM,Sint Maarten (Dutch part),credito,0,,,0,0,,H,2010,0
+SXM,Sint Maarten (Dutch part),deflator,0,2010,2025,16,0,,H,2010,0
+SXM,Sint Maarten (Dutch part),populacao,0,1960,2025,66,0,,H,2010,0
+SXM,Sint Maarten (Dutch part),d2_credito,0,,,0,0,,H,2010,0
+SYC,Seychelles,credito,0,1971,2025,55,0,,UM,1987,0
+SYC,Seychelles,deflator,0,1961,2025,65,0,,UM,1987,0
+SYC,Seychelles,populacao,0,1960,2025,66,0,,UM,1987,0
+SYC,Seychelles,d2_credito,0,1973,2025,53,0,,UM,1987,0
+SYR,Syrian Arab Republic,credito,0,1960,2011,52,0,,LM,1987,43
+SYR,Syrian Arab Republic,deflator,0,1961,2022,62,0,,LM,1987,43
+SYR,Syrian Arab Republic,populacao,0,1960,2025,66,0,,LM,1987,43
+SYR,Syrian Arab Republic,d2_credito,0,1962,2011,50,0,,LM,1987,43
+TCA,Turks and Caicos Islands,credito,0,,,0,0,,H,2009,0
+TCA,Turks and Caicos Islands,deflator,0,2008,2025,18,0,,H,2009,0
+TCA,Turks and Caicos Islands,populacao,0,1960,2025,66,0,,H,2009,0
+TCA,Turks and Caicos Islands,d2_credito,0,,,0,0,,H,2009,0
+TCD,Chad,credito,0,1960,2021,62,0,,L,1987,0
+TCD,Chad,deflator,0,1961,2025,65,0,,L,1987,0
+TCD,Chad,populacao,0,1960,2025,66,0,,L,1987,0
+TCD,Chad,d2_credito,0,1962,2021,60,0,,L,1987,0
+TGO,Togo,credito,0,1960,2025,66,0,,L,1987,0
+TGO,Togo,deflator,0,1961,2025,65,0,,L,1987,0
+TGO,Togo,populacao,0,1960,2025,66,0,,L,1987,0
+TGO,Togo,d2_credito,0,1962,2025,64,0,,L,1987,0
+THA,Thailand,credito,0,1960,2025,66,0,,LM,1987,45
+THA,Thailand,deflator,0,1961,2025,65,0,,LM,1987,45
+THA,Thailand,populacao,0,1960,2025,66,0,,LM,1987,45
+THA,Thailand,d2_credito,0,1962,2025,64,0,,LM,1987,45
+TJK,Tajikistan,credito,0,1998,2023,26,0,,LM,1991,18
+TJK,Tajikistan,deflator,0,1986,2025,40,0,,LM,1991,18
+TJK,Tajikistan,populacao,0,1960,2025,66,0,,LM,1991,18
+TJK,Tajikistan,d2_credito,0,2000,2023,24,0,,LM,1991,18
+TKM,Turkmenistan,credito,0,,,0,0,,LM,1991,0
+TKM,Turkmenistan,deflator,0,1988,2025,38,0,,LM,1991,0
+TKM,Turkmenistan,populacao,0,1960,2025,66,0,,LM,1991,0
+TKM,Turkmenistan,d2_credito,0,,,0,0,,LM,1991,0
+TLS,Timor-Leste,credito,0,2002,2025,24,0,,L,2001,0
+TLS,Timor-Leste,deflator,0,1991,2025,35,0,,L,2001,0
+TLS,Timor-Leste,populacao,0,1960,2025,66,0,,L,2001,0
+TLS,Timor-Leste,d2_credito,0,2004,2025,22,0,,L,2001,0
+TON,Tonga,credito,0,1975,2025,51,0,,LM,1987,0
+TON,Tonga,deflator,0,1982,2025,44,0,,LM,1987,0
+TON,Tonga,populacao,0,1960,2025,66,0,,LM,1987,0
+TON,Tonga,d2_credito,0,1977,2025,49,0,,LM,1987,0
+TTO,Trinidad and Tobago,credito,0,1960,2025,66,0,,UM,1987,50
+TTO,Trinidad and Tobago,deflator,0,1961,2025,65,0,,UM,1987,50
+TTO,Trinidad and Tobago,populacao,0,1960,2025,66,0,,UM,1987,50
+TTO,Trinidad and Tobago,d2_credito,0,1962,2025,64,0,,UM,1987,50
+TUN,Tunisia,credito,0,1961,2025,65,0,,LM,1987,50
+TUN,Tunisia,deflator,0,1962,2025,64,0,,LM,1987,50
+TUN,Tunisia,populacao,0,1960,2025,66,0,,LM,1987,50
+TUN,Tunisia,d2_credito,0,1963,2025,63,0,,LM,1987,50
+TUR,Türkiye,credito,0,1960,2025,66,0,,LM,1987,26
+TUR,Türkiye,deflator,0,1961,2025,65,0,,LM,1987,26
+TUR,Türkiye,populacao,0,1960,2025,66,0,,LM,1987,26
+TUR,Türkiye,d2_credito,0,1962,2025,64,0,,LM,1987,26
+TUV,Tuvalu,credito,0,,,0,0,,LM,2009,0
+TUV,Tuvalu,deflator,0,1971,2025,55,0,,LM,2009,0
+TUV,Tuvalu,populacao,0,1960,2025,66,0,,LM,2009,0
+TUV,Tuvalu,d2_credito,0,,,0,0,,LM,2009,0
+TZA,Tanzania,credito,0,1990,2025,36,0,,L,1987,0
+TZA,Tanzania,deflator,0,1991,2025,35,0,,L,1987,0
+TZA,Tanzania,populacao,0,1960,2025,66,0,,L,1987,0
+TZA,Tanzania,d2_credito,0,1992,2025,34,0,,L,1987,0
+UGA,Uganda,credito,0,1960,2025,66,0,,L,1987,0
+UGA,Uganda,deflator,0,1983,2025,43,0,,L,1987,0
+UGA,Uganda,populacao,0,1960,2025,66,0,,L,1987,0
+UGA,Uganda,d2_credito,0,1962,2025,64,0,,L,1987,0
+UKR,Ukraine,credito,0,1992,2025,34,0,,LM,1991,11
+UKR,Ukraine,deflator,0,1988,2025,38,0,,LM,1991,11
+UKR,Ukraine,populacao,0,1960,2025,66,0,,LM,1991,11
+UKR,Ukraine,d2_credito,0,1994,2025,32,0,,LM,1991,11
+URY,Uruguay,credito,0,1960,2025,66,0,,UM,1987,22
+URY,Uruguay,deflator,0,1961,2025,65,0,,UM,1987,22
+URY,Uruguay,populacao,0,1960,2025,66,0,,UM,1987,22
+URY,Uruguay,d2_credito,0,1962,2025,64,0,,UM,1987,22
+USA,United States,credito,1,1960,2025,66,0,,H,1987,0
+USA,United States,deflator,1,1961,2025,65,0,,H,1987,0
+USA,United States,populacao,1,1960,2025,66,0,,H,1987,0
+USA,United States,d2_credito,1,1962,2025,64,0,,H,1987,0
+UZB,Uzbekistan,credito,0,2013,2025,13,0,,LM,1991,9
+UZB,Uzbekistan,deflator,0,1988,2025,38,0,,LM,1991,9
+UZB,Uzbekistan,populacao,0,1960,2025,66,0,,LM,1991,9
+UZB,Uzbekistan,d2_credito,0,2015,2025,11,0,,LM,1991,9
+VCT,St. Vincent and the Grenadines,credito,0,1975,2025,51,0,,LM,1987,0
+VCT,St. Vincent and the Grenadines,deflator,0,1961,2025,65,0,,LM,1987,0
+VCT,St. Vincent and the Grenadines,populacao,0,1960,2025,66,0,,LM,1987,0
+VCT,St. Vincent and the Grenadines,d2_credito,0,1977,2025,49,0,,LM,1987,0
+VEN,"Venezuela, República Bolivariana de",credito,0,1960,2015,56,0,,UM,1987,30
+VEN,"Venezuela, República Bolivariana de",deflator,0,1961,2025,65,0,,UM,1987,30
+VEN,"Venezuela, República Bolivariana de",populacao,0,1960,2025,66,0,,UM,1987,30
+VEN,"Venezuela, República Bolivariana de",d2_credito,0,1962,2015,54,0,,UM,1987,30
+VGB,British Virgin Islands,credito,0,,,0,0,,H,2015,0
+VGB,British Virgin Islands,deflator,0,,,0,0,,H,2015,0
+VGB,British Virgin Islands,populacao,0,1960,2025,66,0,,H,2015,0
+VGB,British Virgin Islands,d2_credito,0,,,0,0,,H,2015,0
+VIR,Virgin Islands (US),credito,0,,,0,0,,H,1987,0
+VIR,Virgin Islands (US),deflator,0,2003,2022,20,0,,H,1987,0
+VIR,Virgin Islands (US),populacao,0,1960,2025,66,0,,H,1987,0
+VIR,Virgin Islands (US),d2_credito,0,,,0,0,,H,1987,0
+VNM,Viet Nam,credito,0,1992,2022,30,1,1994,L,1987,0
+VNM,Viet Nam,deflator,0,1986,2025,40,0,,L,1987,0
+VNM,Viet Nam,populacao,0,1960,2025,66,0,,L,1987,0
+VNM,Viet Nam,d2_credito,0,1995,2022,27,1,1996,L,1987,0
+VUT,Vanuatu,credito,0,1979,2025,47,0,,LM,1987,0
+VUT,Vanuatu,deflator,0,1980,2025,46,0,,LM,1987,0
+VUT,Vanuatu,populacao,0,1960,2025,66,0,,LM,1987,0
+VUT,Vanuatu,d2_credito,0,1981,2025,45,0,,LM,1987,0
+WSM,Samoa,credito,0,1970,2025,56,0,,LM,1987,0
+WSM,Samoa,deflator,0,1971,2025,55,0,,LM,1987,0
+WSM,Samoa,populacao,0,1960,2025,66,0,,LM,1987,0
+WSM,Samoa,d2_credito,0,1972,2025,54,0,,LM,1987,0
+XKX,Kosovo,credito,0,2008,2025,18,0,,LM,2008,13
+XKX,Kosovo,deflator,0,2009,2025,17,0,,LM,2008,13
+XKX,Kosovo,populacao,0,1960,2025,66,0,,LM,2008,13
+XKX,Kosovo,d2_credito,0,2010,2025,16,0,,LM,2008,13
+YEM,"Yemen, Republic of",credito,0,1990,2013,24,0,,LM,1987,15
+YEM,"Yemen, Republic of",deflator,0,1991,2018,28,0,,LM,1987,15
+YEM,"Yemen, Republic of",populacao,0,1960,2025,66,0,,LM,1987,15
+YEM,"Yemen, Republic of",d2_credito,0,1992,2013,22,0,,LM,1987,15
+ZAF,South Africa,credito,0,1965,2025,60,1,1991,LM,1987,53
+ZAF,South Africa,deflator,0,1961,2025,65,0,,LM,1987,53
+ZAF,South Africa,populacao,0,1960,2025,66,0,,LM,1987,53
+ZAF,South Africa,d2_credito,0,1967,2025,57,2,1991 1993,LM,1987,53
+ZMB,Zambia,credito,0,1965,2025,61,0,,L,1987,0
+ZMB,Zambia,deflator,0,1961,2025,65,0,,L,1987,0
+ZMB,Zambia,populacao,0,1960,2025,66,0,,L,1987,0
+ZMB,Zambia,d2_credito,0,1967,2025,59,0,,L,1987,0
+ZWE,Zimbabwe,credito,0,1984,2023,37,3,2006-2008,LM,1987,20
+ZWE,Zimbabwe,deflator,0,1961,2025,65,0,,LM,1987,20
+ZWE,Zimbabwe,populacao,0,1960,2025,66,0,,LM,1987,20
+ZWE,Zimbabwe,d2_credito,0,1986,2023,33,5,2006-2010,LM,1987,20

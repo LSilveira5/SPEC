@@ -1,0 +1,111 @@
+cenario,etapa,descricao,obs,y1,crises,paises_com_crise,paises,obs_removidas,y1_removidos,crises_perdidas
+base,E0,"painel: economias do WDI, t 1960-2025",14322,302,151,117,217,0,0,0
+base,E1,fora dos 18 paises da JST,13134,272,136,103,199,1188,30,15
+base,E2,populacao de ao menos 1 milhao,8771,254,127,96,142,4363,18,9
+base,E3,renda media ou alta (primeira classificacao),5975,170,85,64,97,2796,84,42
+base,E4,janela t+1..t+2 dentro de 1970-2025 e t <= 2023,5040,170,85,64,97,935,0,0
+base,E5,sem ano de inicio e quatro seguintes,4578,163,83,63,97,462,7,2
+base,E6,janela sem crise limitrofe,4565,163,83,63,97,13,0,0
+base,E7,"deflator presente em t, t-1, t-2",3751,150,77,59,96,814,13,6
+base,E8,"deflator ate o limite em t, t-1, t-2",3352,96,52,45,96,399,54,25
+base,E9,credito/PIB em t e em t-2,2875,88,48,41,93,477,8,4
+a_pop_primeiro,E0,"painel: economias do WDI, t 1960-2025",14322,302,151,117,217,0,0,0
+a_pop_primeiro,E1,fora dos 18 paises da JST,13134,272,136,103,199,1188,30,15
+a_pop_primeiro,E2,populacao de ao menos 1 milhao,7854,236,118,88,119,5280,36,18
+a_pop_primeiro,E3,renda media ou alta (primeira classificacao),5346,162,81,60,81,2508,74,37
+a_pop_primeiro,E4,janela t+1..t+2 dentro de 1970-2025 e t <= 2023,4455,162,81,60,81,891,0,0
+a_pop_primeiro,E5,sem ano de inicio e quatro seguintes,4016,155,79,59,81,439,7,2
+a_pop_primeiro,E6,janela sem crise limitrofe,4003,155,79,59,81,13,0,0
+a_pop_primeiro,E7,"deflator presente em t, t-1, t-2",3238,142,73,55,80,765,13,6
+a_pop_primeiro,E8,"deflator ate o limite em t, t-1, t-2",2864,90,49,42,80,374,52,24
+a_pop_primeiro,E9,credito/PIB em t e em t-2,2417,82,45,38,77,447,8,4
+a_pop_ultimo,E0,"painel: economias do WDI, t 1960-2025",14322,302,151,117,217,0,0,0
+a_pop_ultimo,E1,fora dos 18 paises da JST,13134,272,136,103,199,1188,30,15
+a_pop_ultimo,E2,populacao de ao menos 1 milhao,9372,260,130,98,142,3762,12,6
+a_pop_ultimo,E3,renda media ou alta (primeira classificacao),6402,174,87,66,97,2970,86,43
+a_pop_ultimo,E4,janela t+1..t+2 dentro de 1970-2025 e t <= 2023,5335,174,87,66,97,1067,0,0
+a_pop_ultimo,E5,sem ano de inicio e quatro seguintes,4866,167,85,65,97,469,7,2
+a_pop_ultimo,E6,janela sem crise limitrofe,4853,167,85,65,97,13,0,0
+a_pop_ultimo,E7,"deflator presente em t, t-1, t-2",3936,152,78,60,96,917,15,7
+a_pop_ultimo,E8,"deflator ate o limite em t, t-1, t-2",3520,98,53,46,96,416,54,25
+a_pop_ultimo,E9,credito/PIB em t e em t-2,3009,90,49,42,93,511,8,4
+b_renda_fy89,E0,"painel: economias do WDI, t 1960-2025",14322,302,151,117,217,0,0,0
+b_renda_fy89,E1,fora dos 18 paises da JST,13134,272,136,103,199,1188,30,15
+b_renda_fy89,E2,populacao de ao menos 1 milhao,8771,254,127,96,142,4363,18,9
+b_renda_fy89,E3,renda media ou alta (primeira classificacao),3905,116,58,42,64,4866,138,69
+b_renda_fy89,E4,janela t+1..t+2 dentro de 1970-2025 e t <= 2023,3304,116,58,42,64,601,0,0
+b_renda_fy89,E5,sem ano de inicio e quatro seguintes,2992,111,56,41,64,312,5,2
+b_renda_fy89,E6,janela sem crise limitrofe,2985,111,56,41,64,7,0,0
+b_renda_fy89,E7,"deflator presente em t, t-1, t-2",2877,107,54,40,64,108,4,2
+b_renda_fy89,E8,"deflator ate o limite em t, t-1, t-2",2610,73,39,33,64,267,34,15
+b_renda_fy89,E9,credito/PIB em t e em t-2,2348,72,39,33,63,262,1,0
+c_defl_fica,E0,"painel: economias do WDI, t 1960-2025",14322,302,151,117,217,0,0,0
+c_defl_fica,E1,fora dos 18 paises da JST,13134,272,136,103,199,1188,30,15
+c_defl_fica,E2,populacao de ao menos 1 milhao,8771,254,127,96,142,4363,18,9
+c_defl_fica,E3,renda media ou alta (primeira classificacao),5975,170,85,64,97,2796,84,42
+c_defl_fica,E4,janela t+1..t+2 dentro de 1970-2025 e t <= 2023,5040,170,85,64,97,935,0,0
+c_defl_fica,E5,sem ano de inicio e quatro seguintes,4578,163,83,63,97,462,7,2
+c_defl_fica,E6,janela sem crise limitrofe,4565,163,83,63,97,13,0,0
+c_defl_fica,E7,"deflator presente em t, t-1, t-2",4565,163,83,63,97,0,0,0
+c_defl_fica,E8,"deflator ate o limite em t, t-1, t-2",4137,101,57,48,97,428,62,26
+c_defl_fica,E9,credito/PIB em t e em t-2,2905,88,48,41,93,1232,13,9
+d_lim_sem_gatilho,E0,"painel: economias do WDI, t 1960-2025",14322,302,151,117,217,0,0,0
+d_lim_sem_gatilho,E1,fora dos 18 paises da JST,13134,272,136,103,199,1188,30,15
+d_lim_sem_gatilho,E2,populacao de ao menos 1 milhao,8771,254,127,96,142,4363,18,9
+d_lim_sem_gatilho,E3,renda media ou alta (primeira classificacao),5975,170,85,64,97,2796,84,42
+d_lim_sem_gatilho,E4,janela t+1..t+2 dentro de 1970-2025 e t <= 2023,5040,170,85,64,97,935,0,0
+d_lim_sem_gatilho,E5,sem ano de inicio e quatro seguintes,4612,167,84,64,97,428,3,1
+d_lim_sem_gatilho,E6,janela sem crise limitrofe,4599,167,84,64,97,13,0,0
+d_lim_sem_gatilho,E7,"deflator presente em t, t-1, t-2",3785,154,78,60,96,814,13,6
+d_lim_sem_gatilho,E8,"deflator ate o limite em t, t-1, t-2",3382,98,52,45,96,403,56,26
+d_lim_sem_gatilho,E9,credito/PIB em t e em t-2,2905,90,48,41,93,477,8,4
+r_lim_como_crise,E0,"painel: economias do WDI, t 1960-2025",14322,328,164,120,217,0,0,0
+r_lim_como_crise,E1,fora dos 18 paises da JST,13134,290,145,104,199,1188,38,19
+r_lim_como_crise,E2,populacao de ao menos 1 milhao,8771,272,136,97,142,4363,18,9
+r_lim_como_crise,E3,renda media ou alta (primeira classificacao),5975,184,92,65,97,2796,88,44
+r_lim_como_crise,E4,janela t+1..t+2 dentro de 1970-2025 e t <= 2023,5040,184,92,65,97,935,0,0
+r_lim_como_crise,E5,sem ano de inicio e quatro seguintes,4578,176,90,65,97,462,8,2
+r_lim_como_crise,E6,janela sem crise limitrofe,4578,176,90,65,97,0,0,0
+r_lim_como_crise,E7,"deflator presente em t, t-1, t-2",3764,163,84,61,96,814,13,6
+r_lim_como_crise,E8,"deflator ate o limite em t, t-1, t-2",3363,107,58,47,96,401,56,26
+r_lim_como_crise,E9,credito/PIB em t e em t-2,2885,98,54,43,93,478,9,4
+r_inflacao_25,E0,"painel: economias do WDI, t 1960-2025",14322,302,151,117,217,0,0,0
+r_inflacao_25,E1,fora dos 18 paises da JST,13134,272,136,103,199,1188,30,15
+r_inflacao_25,E2,populacao de ao menos 1 milhao,8771,254,127,96,142,4363,18,9
+r_inflacao_25,E3,renda media ou alta (primeira classificacao),5975,170,85,64,97,2796,84,42
+r_inflacao_25,E4,janela t+1..t+2 dentro de 1970-2025 e t <= 2023,5040,170,85,64,97,935,0,0
+r_inflacao_25,E5,sem ano de inicio e quatro seguintes,4578,163,83,63,97,462,7,2
+r_inflacao_25,E6,janela sem crise limitrofe,4565,163,83,63,97,13,0,0
+r_inflacao_25,E7,"deflator presente em t, t-1, t-2",3751,150,77,59,96,814,13,6
+r_inflacao_25,E8,"deflator ate o limite em t, t-1, t-2",3062,87,48,43,95,689,63,29
+r_inflacao_25,E9,credito/PIB em t e em t-2,2623,79,44,39,92,439,8,4
+x_datas_tabela1,E0,"painel: economias do WDI, t 1960-2025",14322,302,151,117,217,0,0,0
+x_datas_tabela1,E1,fora dos 18 paises da JST,13134,272,136,103,199,1188,30,15
+x_datas_tabela1,E2,populacao de ao menos 1 milhao,8771,254,127,96,142,4363,18,9
+x_datas_tabela1,E3,renda media ou alta (primeira classificacao),5975,170,85,64,97,2796,84,42
+x_datas_tabela1,E4,janela t+1..t+2 dentro de 1970-2025 e t <= 2023,5040,170,85,64,97,935,0,0
+x_datas_tabela1,E5,sem ano de inicio e quatro seguintes,4578,163,83,63,97,462,7,2
+x_datas_tabela1,E6,janela sem crise limitrofe,4565,163,83,63,97,13,0,0
+x_datas_tabela1,E7,"deflator presente em t, t-1, t-2",3751,150,77,59,96,814,13,6
+x_datas_tabela1,E8,"deflator ate o limite em t, t-1, t-2",3352,96,52,45,96,399,54,25
+x_datas_tabela1,E9,credito/PIB em t e em t-2,2875,88,48,41,93,477,8,4
+x_armenia_limitrofe,E0,"painel: economias do WDI, t 1960-2025",14322,300,150,116,217,0,0,0
+x_armenia_limitrofe,E1,fora dos 18 paises da JST,13134,270,135,102,199,1188,30,15
+x_armenia_limitrofe,E2,populacao de ao menos 1 milhao,8771,252,126,95,142,4363,18,9
+x_armenia_limitrofe,E3,renda media ou alta (primeira classificacao),5975,168,84,63,97,2796,84,42
+x_armenia_limitrofe,E4,janela t+1..t+2 dentro de 1970-2025 e t <= 2023,5040,168,84,63,97,935,0,0
+x_armenia_limitrofe,E5,sem ano de inicio e quatro seguintes,4578,161,82,62,97,462,7,2
+x_armenia_limitrofe,E6,janela sem crise limitrofe,4563,161,82,62,97,15,0,0
+x_armenia_limitrofe,E7,"deflator presente em t, t-1, t-2",3750,149,76,58,96,813,12,6
+x_armenia_limitrofe,E8,"deflator ate o limite em t, t-1, t-2",3352,96,52,45,96,398,53,24
+x_armenia_limitrofe,E9,credito/PIB em t e em t-2,2875,88,48,41,93,477,8,4
+x_sem_alta_renda,E0,"painel: economias do WDI, t 1960-2025",14322,302,151,117,217,0,0,0
+x_sem_alta_renda,E1,fora dos 18 paises da JST,13134,272,136,103,199,1188,30,15
+x_sem_alta_renda,E2,populacao de ao menos 1 milhao,8771,254,127,96,142,4363,18,9
+x_sem_alta_renda,E3,renda media ou alta (primeira classificacao),5442,164,82,61,87,3329,90,45
+x_sem_alta_renda,E4,janela t+1..t+2 dentro de 1970-2025 e t <= 2023,4581,164,82,61,87,861,0,0
+x_sem_alta_renda,E5,sem ano de inicio e quatro seguintes,4134,157,80,60,87,447,7,2
+x_sem_alta_renda,E6,janela sem crise limitrofe,4121,157,80,60,87,13,0,0
+x_sem_alta_renda,E7,"deflator presente em t, t-1, t-2",3307,144,74,56,86,814,13,6
+x_sem_alta_renda,E8,"deflator ate o limite em t, t-1, t-2",2924,94,51,44,86,383,50,23
+x_sem_alta_renda,E9,credito/PIB em t e em t-2,2527,86,47,40,83,397,8,4

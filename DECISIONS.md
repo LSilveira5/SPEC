@@ -54,6 +54,20 @@ Investigação de 2026-12-24, pedida pelo Luciano. Detalhe em `reports/amostra_i
 - **Q6. Suíça, `stir` de 1987.** O valor (0,5625) aparece em janeiro e fevereiro de 1988 na série do banco central suíço, e em nenhum mês de 1987. Possível defasagem isolada, não confirmada. 1 obs., y=0. **Mantida na amostra e declarada, por decisão do Luciano.** De 1989 a 2020 a série é o valor de dezembro, sem defasagem, mas às vezes longe da média anual.
 - **Limite do levantamento:** o auditor comparou `stir` e `ltrate` com séries do FRED, a partir de 1950 conforme o país, e só a Finlândia aparece adiantada de forma sistemática. Antes disso, e nas outras variáveis, uma defasagem sem nota pode não ter sido detectada.
 
+## Questões abertas (v2, Fase 1)
+
+Registradas em 2026-12-24, no portão da seção 4 da `SPEC_v2.md`. **Todas pendentes do Luciano**; o caso base usa opções provisórias. Contagens em observações / y=1 / crises avaliáveis / países com crise. Caso base: 2875/88/48/41, em 93 países. Detalhe em `reports/v2/amostra.md`.
+
+- **Q7. População mínima.** Provisório: 1 milhão no próprio ano `t`. No primeiro ano da série: 2417/82/45/38. No último ano: 3009/90/49/42, com informação futura.
+- **Q8. Primeira classificação de renda.** Provisório: a primeira de cada país. Só a primeira publicada (FY89, dados de 1987): 2348/72/39/33. Nas duas, 10 economias de alta renda entram (348 obs.), e Índia, China, Indonésia e outras saem por baixa renda. Sem as de alta renda: 2527/86/47/40.
+- **Q9. Deflator ausente e crise limítrofe.** Provisório: deflator ausente exclui, e a limítrofe também exclui o ano de início e os quatro seguintes. As duas opções vão além da letra da spec. Leitura literal das duas: 2935/90/48/41.
+- **Q10. Contagem do portão.** Pela seção 4 (crises na amostra): 48 em 41, e as 24 combinações de Q7 a Q9 passam (mínimo 37 em 31). Só no período de avaliação da seção 6 (T = 1988): 36 em 34, e 12 das 24 ficam abaixo de 30 (mínimo 25 em 24).
+- **Q11. Síria.** Crédito de até 2.194% do PIB, provável erro na fonte. 43 obs., todas y=0; o desvio-padrão da variável vai de 0,082 para 0,246 com elas. Sem a Síria: 2832/88/48/41.
+- **Q12. Irã.** O ano fiscal termina em março, e o dado de `t` inclui meses de `t+1`. Conflita com a regra inviolável 1; a D12 é o precedente. 40 obs., todas y=0. Sem o Irã: 2835/88/48/41. Sem Síria e Irã: 2792/88/48/41.
+- **Q13. Anos divergentes no artigo.** Angola, Gana e República do Congo têm anos diferentes na Tabela A1 e nas Tabelas 1 e A2. Provisório: A1. As contagens não mudam.
+- **Q14. Texto da `SPEC_v2.md`, seção 2.** A série do BIS para o Brasil começa no 4º trimestre de 1993 em moeda local, mas só no 1º de 1996 em % do PIB. Corrigir a spec depende de aprovação.
+- **Saltos na fonte.** 48 saltos de crédito acima de 30 p.p. alimentam a amostra, 37 deles da Síria. Em alguns países, o BIS não mostra o salto, o que sugere quebra na série do Banco Mundial. Nada foi corrigido, e a série primária do FMI não foi consultada.
+
 ## Auditoria
 
 | Data | Fase | Parecer | Ressalvas |
@@ -64,12 +78,13 @@ Investigação de 2026-12-24, pedida pelo Luciano. Detalhe em `reports/amostra_i
 | 2026-12-24 | 3 | Aprovado com ressalvas; nenhum problema bloqueante. Previsões, métricas e intervalos refeitos sem divergência; critério "há sinal" atendido na leitura literal | Sem 2007-2008, o resultado é inconclusivo e depende do tamanho do bloco. Faltam testes das colunas de convergência, de `src/fase3.py` e da calibração. Dois trechos da leitura a corrigir |
 | 2026-12-24 | 4 | Aprovado com ressalvas; nenhum problema bloqueante. Seleção, previsões, métricas e intervalos refeitos sem divergência; critério "ML agrega valor" não atendido, nas três condições | `src/fase4.py` sem testes e trechos da leitura imprecisos: corrigidos depois do parecer, sem alterar números. A regra dos 5 casos (D22) pode prejudicar o Random Forest: vale em 14 das 49 origens |
 | 2026-12-24 | 5 | Aprovado com ressalvas; nenhum problema bloqueante. Números do README, previsões do gráfico e instalação em ambiente novo conferidos | Quatro ajustes de texto no README e teste de `src/fase5.py`: feitos depois do parecer, sem nova auditoria. O repositório git (SPEC, seção 8, item 1) foi criado depois do parecer; por isso o histórico não comprova a ordem entre desenho e resultados |
+| 2026-12-24 | v2, 1 | Aprovado com ressalvas; nenhum problema bloqueante. Caso base, alternativas e datas de crise refeitos com código próprio, sem diferença | Nove ressalvas de texto, registro e ambiente: tratadas depois do parecer, sem mudar o caso base e sem nova auditoria. As decisões pendentes estão em Q7 a Q14 |
 
 Os agentes `dados` e `auditor` não estavam registrados na sessão. Foram executados por agentes genéricos instruídos a seguir `.claude/agents/`, nos modelos ali indicados; as restrições de ferramentas valeram só por instrução.
 
 ## Especificações testadas
 
-Inclui as que não funcionaram. Nenhum modelo foi rodado nas Fases 1 e 2.
+Inclui as que não funcionaram. Nenhum modelo foi rodado nas Fases 1 e 2 da v1, nem na Fase 1 da v2.
 
 | Data | Fase | Especificação | Amostra (obs. / crises) | AUROC | Brier | Observação |
 |---|---|---|---|---|---|---|
