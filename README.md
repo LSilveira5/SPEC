@@ -68,7 +68,7 @@ A amostra principal tem 1.694 observações e 67 crises. Filtros e contagens por
 - **Poucas crises, muito concentradas.** Das 24 crises avaliadas, 13 são de 2007-2008.
 - **Distinguir anos é mais fácil que distinguir países.** Um diagnóstico da auditoria, feito depois dos resultados, indica que boa parte da ordenação vem de separar anos de risco global.
 - **Pseudo tempo real.** A base traz dados revisados, não os disponíveis em cada data, e as crises são datadas em retrospecto, com datas que variam entre autores.
-- **O Random Forest foi testado em uma única configuração de projeto:** grade pequena e quatro variáveis. Nas 14 primeiras origens, havia poucas crises para escolher hiperparâmetros e valeu uma regra fixa, que pode prejudicá-lo. O resultado não vale para ML em geral.
+- **O Random Forest foi testado com um desenho restrito:** grade pequena e quatro variáveis. Nas 14 primeiras origens, havia poucas crises para escolher hiperparâmetros e valeu uma regra fixa, que pode prejudicá-lo. Um teste feito depois dos resultados, com folhas maiores na grade, também não superou o logit: AUROC de 0,681 e Brier de 0,0618 ([reports/fase4_grade.md](reports/fase4_grade.md)). O resultado não vale para ML em geral.
 - **A fonte pode ter outros problemas não documentados.** Alguns valores suspeitos ficaram na amostra e estão declarados em [reports/amostra_interpolacoes.md](reports/amostra_interpolacoes.md).
 - **Associação preditiva, não causalidade.** Nada aqui autoriza conclusões sobre o Brasil ou outras economias emergentes.
 
@@ -83,11 +83,12 @@ py -3.12 -m venv .venv
 .venv\Scripts\python src\features.py
 .venv\Scripts\python src\evaluate.py
 .venv\Scripts\python src\fase4.py
+.venv\Scripts\python src\fase4_grade.py
 .venv\Scripts\python src\fase5.py
 .venv\Scripts\python -m pytest -q
 ```
 
-`load.py` baixa a base do site oficial e confere o SHA-256. `fase4.py` levou cerca de 9 minutos com 12 processos; os demais, menos de 2 minutos cada.
+`load.py` baixa a base do site oficial e confere o SHA-256. `fase4.py` levou cerca de 9 minutos com 12 processos, e `fase4_grade.py` (teste posterior), 7; os demais, menos de 2 minutos cada.
 
 ## Onde está cada coisa
 
@@ -97,6 +98,7 @@ py -3.12 -m venv .venv
 | [DECISIONS.md](DECISIONS.md) | Decisões, pareceres da auditoria e todas as especificações testadas |
 | [reports/fase3_resultados.md](reports/fase3_resultados.md) | Ingênuo e logits, com robustezes |
 | [reports/fase4_resultados.md](reports/fase4_resultados.md) | Random Forest, com robustezes |
+| [reports/fase4_grade.md](reports/fase4_grade.md) | Teste posterior: Random Forest com grade maior |
 | [reports/fase5_resultados.md](reports/fase5_resultados.md) | Comparação final |
 
 ## Dados e licença
