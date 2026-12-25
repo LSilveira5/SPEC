@@ -4,7 +4,7 @@
   "previsao": "inicio de crise bancaria em 2026 ou 2027",
   "arquivo": "termometro_t2025.csv",
   "sha256_do_arquivo": "54411e57ad84120cf4ca553155e1549a9531cbee4fbb22fe2123d14978c690aa",
-  "commit_do_codigo": null,
+  "commit_do_codigo": "9cbb5e76e22c80a8b1e9627de48a250a8ca9f204",
   "commit_observacao": "commit_do_codigo e preenchido pela sessao principal depois do commit",
   "versao_dos_dados": {
     "BIS": "WS_TC(2.0), 4o trimestre, Q.<pais>.P.B.M.770.A (bancos) e Q.<pais>.P.A.M.770.A (total)",
