@@ -1,16 +1,17 @@
 cenario,grupo,descricao,obs,y1,crises,paises_com_crise,paises,portao_crises,portao_paises,portao,s6_T,s6_crises_treino,s6_crises_avaliacao,s6_paises_avaliacao,s6_crises_nos_dois,s6_obs_avaliacao,sem9597_obs,sem9597_y1,sem9597_crises,sem9597_paises_com_crise,sem9597_paises
-base,base,caso base: D26 a D36,2810,86,47,40,92,sim,sim,sim,1988,12,35,33,0,2168,2702,74,41,38,92
-a_pop_primeiro,alternativa a D26,populacao no primeiro ano disponivel (1960),2354,80,44,37,76,sim,sim,sim,1988,12,32,30,0,1762,2271,68,38,35,76
-a_pop_ultimo,alternativa a D26,populacao no ultimo ano disponivel (2025),2944,88,48,41,92,sim,sim,sim,1988,12,36,34,0,2216,2830,76,42,39,92
-b_renda_fy89,alternativa a D27,"so a primeira classificacao publicada (FY89, dados de 1987)",2283,70,38,32,62,sim,sim,sim,1988,12,26,25,0,1641,2179,58,32,30,62
-c_defl_fica,alternativa a D28,deflator ausente em algum dos 3 anos: observacao fica,2840,86,47,40,92,sim,sim,sim,1988,12,35,33,0,2183,2732,74,41,38,92
-d_lim_sem_gatilho,alternativa a D28,limitrofe nao dispara exclusao do inicio e 4 anos,2840,88,47,40,92,sim,sim,sim,1988,12,35,33,0,2198,2727,76,41,38,92
-r_lim_como_crise,robustez da spec,limitrofe contada como crise,2820,96,53,42,92,sim,sim,sim,1988,12,41,35,0,2178,2711,83,46,39,92
-r_inflacao_25,robustez da spec,limite de inflacao de 25%,2582,77,43,38,91,sim,sim,sim,1988,10,33,31,0,2032,2484,65,37,35,91
-x_datas_tabela1,informativo (divergencia no artigo),"anos da Tabela 1/A2: Angola 2015, Gana 2015, Rep. do Congo 2018",2810,86,47,40,92,sim,sim,sim,1988,12,35,33,0,2168,2702,74,41,38,92
-x_armenia_limitrofe,informativo (duvida de leitura),Armenia 1994 ('4/') tratada como limitrofe,2810,86,47,40,92,sim,sim,sim,1988,12,35,33,0,2168,2702,74,41,38,92
-x_sem_alta_renda,informativo (nao esta na spec),exclui tambem alta renda na primeira classificacao,2464,84,46,39,82,sim,sim,sim,1988,12,34,32,0,1895,2377,72,40,37,82
-r_sem_siria,robustez D30,exclui a Siria,2767,86,47,40,91,sim,sim,sim,1988,12,35,33,0,2144,2662,74,41,38,91
-r_mantem_zimbabue,robustez D32,mantem o Zimbabue com t ate 2005,2825,88,48,41,92,sim,sim,sim,1988,12,36,34,0,2181,2717,76,42,39,92
-r_sem_quebras,robustez D34,retira as quebras de serie conhecidas (t = ano e ano+1),2791,86,47,40,92,sim,sim,sim,1988,12,35,33,0,2150,2683,74,41,38,92
-x_sem_exclusoes_fonte,sensibilidade D31-D33,sem nenhuma das exclusoes por problema na fonte,2875,88,48,41,93,sim,sim,sim,1988,12,36,34,0,2217,2764,76,42,39,93
+base,base,caso base: D26 a D41,2808,85,47,40,92,sim,sim,sim,1988,12,35,33,0,2168,2700,73,41,38,92
+a_pop_primeiro,alternativa a D26,populacao no primeiro ano disponivel (1960),2352,79,44,37,76,sim,sim,sim,1988,12,32,30,0,1762,2269,67,38,35,76
+a_pop_ultimo,alternativa a D26,populacao no ultimo ano disponivel (2025),2942,87,48,41,92,sim,sim,sim,1988,12,36,34,0,2216,2828,75,42,39,92
+b_renda_fy89,alternativa a D27,"so a primeira classificacao publicada (FY89, dados de 1987)",2281,69,38,32,62,sim,sim,sim,1988,12,26,25,0,1641,2177,57,32,30,62
+c_defl_fica,alternativa a D28,deflator ausente em algum dos 3 anos: observacao fica,2838,85,47,40,92,sim,sim,sim,1988,12,35,33,0,2183,2730,73,41,38,92
+d_lim_sem_gatilho,alternativa a D28,limitrofe nao dispara exclusao do inicio e 4 anos,2838,87,47,40,92,sim,sim,sim,1988,12,35,33,0,2198,2725,75,41,38,92
+r_lim_como_crise,robustez da spec,limitrofe contada como crise,2818,95,53,42,92,sim,sim,sim,1988,12,41,35,0,2178,2709,82,46,39,92
+r_inflacao_25,robustez da spec,limite de inflacao de 25%,2580,76,43,38,91,sim,sim,sim,1988,10,33,31,0,2032,2482,64,37,35,91
+x_datas_tabela1,informativo (divergencia no artigo),"anos da Tabela 1/A2: Angola 2015, Gana 2015, Rep. do Congo 2018",2808,85,47,40,92,sim,sim,sim,1988,12,35,33,0,2168,2700,73,41,38,92
+x_armenia_limitrofe,informativo (duvida de leitura),Armenia 1994 ('4/') tratada como limitrofe,2808,85,47,40,92,sim,sim,sim,1988,12,35,33,0,2168,2700,73,41,38,92
+x_sem_alta_renda,informativo (nao esta na spec),exclui tambem alta renda na primeira classificacao,2462,83,46,39,82,sim,sim,sim,1988,12,34,32,0,1895,2375,71,40,37,82
+r_sem_siria,robustez D30,exclui a Siria,2765,85,47,40,91,sim,sim,sim,1988,12,35,33,0,2144,2660,73,41,38,91
+r_mantem_zimbabue,robustez D32,mantem o Zimbabue com t ate 2005,2823,87,48,41,92,sim,sim,sim,1988,12,36,34,0,2181,2715,75,42,39,92
+r_sem_quebras,robustez D34 e D39,retira as quebras de serie conhecidas (t = ano e ano+1),2783,85,47,40,92,sim,sim,sim,1988,12,35,33,0,2144,2675,73,41,38,92
+r_sem_nicaragua,robustez D41,"retira a Nicaragua em t = 1979, 1980, 1983 e 1984",2804,85,47,40,92,sim,sim,sim,1988,12,35,33,0,2168,2696,73,41,38,92
+x_sem_exclusoes_fonte,sensibilidade D31-D33 e D37,sem nenhuma das exclusoes por problema na fonte,2875,88,48,41,93,sim,sim,sim,1988,12,36,34,0,2217,2764,76,42,39,93

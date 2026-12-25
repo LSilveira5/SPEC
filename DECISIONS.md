@@ -44,8 +44,14 @@ D1 a D13 aprovadas pelo Luciano em 2026-12-24. D14 a D24 foram tomadas sob a aut
 | 2026-12-24 | v2, 1 | D34. Quebras de série conhecidas ficam no caso base e saem só como robustez, em `t` = ano da quebra e o seguinte: Coreia 2001, Malásia 1990 e 1992, Nova Zelândia 1988, Hungria 1987, África do Sul 2002, Trinidad e Tobago 2001, Polônia 2002 e 2004, Tajiquistão 2004 | Q16. A busca de quebras não foi exaustiva; retirá-las do caso base seria seletivo | Luciano |
 | 2026-12-24 | v2, 1 | D35. Angola, Gana e República do Congo com os anos da Tabela A1 | Q13. Não altera as contagens | Luciano |
 | 2026-12-24 | v2, 1 | D36. Corrigido o texto da SPEC_v2, seção 2, sobre o início da série do BIS para o Brasil | Q14 | Luciano |
+| 2026-12-24 | v2, 1 | D37. El Salvador excluído em `t` = 1986 e 1987 | Q17. PIB e crédito em dólar: a desvalorização de 1986 distorce a variação de dois anos. Os outros anos em dólar, até 2000, ficam. Não perde crise | Luciano |
+| 2026-12-24 | v2, 1 | D38. Kuwait mantido em `t` = 2022 e 2023 | Q18. A variável só usa valores posteriores à quebra | Luciano |
+| 2026-12-24 | v2, 1 | D39. A robustez da D34 passa a incluir Quirguistão 2007, Jordânia 2008 e a recuperação do Tajiquistão (`t` = 2006 e 2007) | Q19 | Luciano |
+| 2026-12-24 | v2, 1 | D40. Seção 4 da SPEC_v2 cita a correção da Síria, as exclusões e o tratamento das quebras | Q20. A spec dizia que nada era corrigido | Luciano |
+| 2026-12-24 | v2, 1 | D41. Nicarágua mantida no caso base. Robustez: sem `t` = 1979, 1980, 1983 e 1984 | Q21. Saltos sem causa encontrada, presentes também no FMI | Luciano |
+| 2026-12-24 | v2, 3 | D42. Desenho da Fase 3 como descrito na Q22, com a robustez da D41 acrescentada à lista fechada | Q22. Fixado antes de rodar qualquer modelo da v2 | Luciano |
 
-D26 a D36 foram aprovadas antes de rodar qualquer modelo da v2. Contagem esperada do caso base: 2810/86/47/40.
+D26 a D42 foram aprovadas antes de rodar qualquer modelo da v2. Contagem esperada do caso base: 2808/85/47/40 (2810/86/47/40 antes da D37).
 
 D14 a D24 foram fixadas antes de rodar qualquer modelo. D15, D18 a D22 e D24 foram completadas depois do parecer da Fase 2, também antes de qualquer modelo. D23 foi completada depois da Fase 3 e antes de rodar o Random Forest.
 
@@ -84,12 +90,12 @@ Registradas em 2026-12-24, no portão da seção 4 da `SPEC_v2.md`. **Resolvidas
   - **Q11, causa encontrada.** O PIB da Síria no WDI está na libra nova (100 antigas = 1 nova, desde 1/1/2026), e o crédito, na antiga. Opções: dividir a razão por 100 (2875/88/48/41, desvio-padrão 0,081) ou excluir (2832/88/48/41).
   - **Q15. PIB convertido por câmbio.** No Equador (1988 a 1995, 8 obs., y=0) e no Zimbábue (até 2005, 15 obs., duas y=1, uma crise), o deflator não mede a inflação local, e o filtro de 40% não funciona. Sem os dois, com a Síria corrigida e sem o Irã: 2812/86/47/40.
   - **Q16. Kuwait 2020 e quebras de série.** O crédito do Kuwait cai 95% em 2020 na própria fonte: excluir `t` = 2020 e 2021 (2 obs., y=0) leva a 2810/86/47/40. Outras 19 obs., todas y=0, cruzam quebras conhecidas em 8 países: retirá-las como robustez dá 2791/86/47/40.
-- **Q17. El Salvador.** PIB e crédito em dólar até 2000, como no Equador; a desvalorização de 1986 distorce `t` = 1986 e 1987 (este com y=1). Está na amostra. Sem os dois: 2808/85/47/40. Sem todo `t` até 2000: 2783/84/46/39. **Em aberto; decidir antes da Fase 3.**
-- **Q18. Kuwait 2022 e 2023.** A variável usa só valores posteriores à quebra de 2020, com outra cobertura. 2 obs., y=0. **Em aberto.**
-- **Q19. Robustez da D34.** Acrescentar Quirguistão 2007 e Jordânia 2008, e, quando a série cai e volta, também os anos da recuperação (Tajiquistão, `t` = 2006 e 2007). Todas y=0. **Em aberto.**
-- **Q20. Seção 4 da SPEC_v2.** Citar D30 a D33, porque hoje ela diz que saltos não são corrigidos. **Em aberto.**
-- **Q21. Nicarágua, 1979 e 1983.** O crédito nominal sobe 80% e cai 41% em um ano, também na série do FMI. Causa não encontrada. Atinge `t` = 1979, 1980, 1983 e 1984, todas y=0. O país responde por 24% da soma de quadrados da variável na primeira janela de treino dos emergentes. **Em aberto.**
-- **Q22. Desenho da Fase 3.** Proposta, para fixar antes de rodar qualquer modelo. **Em aberto.**
+- **Q17. El Salvador.** PIB e crédito em dólar até 2000, como no Equador; a desvalorização de 1986 distorce `t` = 1986 e 1987 (este com y=1). Está na amostra. Sem os dois: 2808/85/47/40. Sem todo `t` até 2000: 2783/84/46/39. **Resolvida: D37.**
+- **Q18. Kuwait 2022 e 2023.** A variável usa só valores posteriores à quebra de 2020, com outra cobertura. 2 obs., y=0. **Resolvida: D38.**
+- **Q19. Robustez da D34.** Acrescentar Quirguistão 2007 e Jordânia 2008, e, quando a série cai e volta, também os anos da recuperação (Tajiquistão, `t` = 2006 e 2007). Todas y=0. **Resolvida: D39.**
+- **Q20. Seção 4 da SPEC_v2.** Citar D30 a D33, porque hoje ela diz que saltos não são corrigidos. **Resolvida: D40.**
+- **Q21. Nicarágua, 1979 e 1983.** O crédito nominal sobe 80% e cai 41% em um ano, também na série do FMI. Causa não encontrada. Atinge `t` = 1979, 1980, 1983 e 1984, todas y=0. O país responde por 24% da soma de quadrados da variável na primeira janela de treino dos emergentes. **Resolvida: D41.**
+- **Q22. Desenho da Fase 3.** Fixado antes de rodar qualquer modelo. **Aprovado: D42.**
   - Origens T = 1988 a 2023, iguais para todos os modelos e robustezes; tudo reajustado a cada origem. As datas da JST acabam em `t` = 2018, então o treino das avançadas para de crescer em T = 2020.
   - Avançadas: a amostra principal da v1 (1694/127/67).
   - AUROC dentro do ano: junta os pares de todos os anos, empate vale 1/2; anos sem as duas classes não entram.
@@ -100,7 +106,15 @@ Registradas em 2026-12-24, no portão da seção 4 da `SPEC_v2.md`. **Resolvidas
   - Alertas: probabilidade prevista de ao menos 10% e 20%; crise captada = ao menos um alerta em um dos dois anos anteriores.
   - Recorte sem `t` de 1995 a 1997 só na avaliação. Recorte sem 2007-2008 como diagnóstico, fora do critério.
   - PR-AUC e calibração como na D20.
-  - Robustezes, lista fechada: limítrofe como crise, inflação de 25%, sem Síria, mantém Zimbábue, sem quebras, h=3, pós-crise de 2 anos, winsorização de 1% e 99% só no treino e bootstrap por país. O critério de sucesso vale só para o caso base.
+  - Robustezes, lista fechada: limítrofe como crise, inflação de 25%, sem Síria, mantém Zimbábue, sem quebras, sem os quatro anos da Nicarágua (D41), h=3, pós-crise de 2 anos, winsorização de 1% e 99% só no treino e bootstrap por país. O critério de sucesso vale só para o caso base.
+- **Q23. Lacunas da Q22,** apontadas pelo auditor em 2026-12-24. Proposta da sessão principal; fechar antes de rodar qualquer modelo. **Em aberto.**
+  - h=3 e pós-crise de 2 anos valem para os dois grupos, no treino e na avaliação.
+  - Winsorização: limites do treino de cada modelo (no C, dos dois grupos juntos), aplicados também às observações previstas.
+  - Recorte sem 2007-2008: como na D19, inclusive o diagnóstico pré-2007.
+  - Bootstrap por país: 2.000 réplicas, semente e percentis da D18.
+  - Réplica sem y=1, ou sem nenhum par válido no AUROC dentro do ano: descartada, sorteada de novo e contada, como na D18.
+  - Blocos de 3 e 10 anos: só como sensibilidade do caso base, como na D18.
+  - Com h=3: última origem 2022, crise captada nos três anos anteriores e recorte asiático sem `t` de 1994 a 1997.
 
 ## Auditoria
 
@@ -115,12 +129,13 @@ Registradas em 2026-12-24, no portão da seção 4 da `SPEC_v2.md`. **Resolvidas
 | 2026-12-24 | v2, 1 | Aprovado com ressalvas; nenhum problema bloqueante. Caso base, alternativas e datas de crise refeitos com código próprio, sem diferença | Nove ressalvas de texto, registro e ambiente: tratadas depois do parecer, sem mudar o caso base e sem nova auditoria. As decisões pendentes estão em Q7 a Q14 |
 | 2026-12-24 | v2, 1 (após D26 a D36) | Aprovado com ressalvas; nenhum problema bloqueante. Caso base, 15 cenários e 24 combinações refeitos sem diferença; séries do FMI baixadas de novo | El Salvador, Kuwait, lista de quebras e texto da spec: Q17 a Q20. Erro sobre Chipre e omissões na investigação do FMI: corrigidos depois do parecer, sem mudar a amostra |
 | 2026-12-24 | v2, 2 | Aprovado com ressalvas; nenhum problema bloqueante. Painéis refeitos dos brutos em 12 cenários e nas avançadas, sem diferença; 53 de 64 erros introduzidos foram detectados pelos testes | Lacunas nos testes e dois textos: corrigidos depois do parecer, sem nova auditoria. Nicarágua: Q21 |
+| 2026-12-24 | v2, 1 e 2 (após D37 a D42) | Aprovado com ressalvas; nenhum problema bloqueante. 16 cenários e 24 combinações refeitos dos brutos, sem diferença; 24 de 30 erros introduzidos foram detectados pelos testes | Desenho da Fase 3 com lacunas: Q23. Testes de `load.py` e textos: corrigidos depois do parecer, sem nova auditoria e sem mudar a amostra |
 
 Os agentes `dados` e `auditor` não estavam registrados na sessão. Foram executados por agentes genéricos instruídos a seguir `.claude/agents/`, nos modelos ali indicados; as restrições de ferramentas valeram só por instrução.
 
 ## Especificações testadas
 
-Inclui as que não funcionaram. Nenhum modelo foi rodado nas Fases 1 e 2 da v1, nem na Fase 1 da v2.
+Inclui as que não funcionaram. Nenhum modelo foi rodado nas Fases 1 e 2 da v1, nem nas Fases 1 e 2 da v2.
 
 | Data | Fase | Especificação | Amostra (obs. / crises) | AUROC | Brier | Observação |
 |---|---|---|---|---|---|---|

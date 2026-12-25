@@ -38,7 +38,8 @@ Fixar cada arquivo por hash e data de acesso. Não localizei um arquivo de dados
 - Alvo da v1: crise começa em `t+1` ou `t+2`. Saem o ano de início e os quatro seguintes.
 - Crises limítrofes ("borderline"): as observações cuja janela contém uma delas saem da amostra. Robustez: contá-las como crise.
 - **Inflação alta:** sai a observação com deflator acima de 40% em `t`, `t-1` ou `t-2`. Robustez: limite de 25%.
-- Sem interpolação. Saltos de crédito/PIB acima de 30 p.p. em um ano são listados e verificados na fonte, não corrigidos.
+- Sem interpolação. Saltos de crédito/PIB acima de 30 p.p. em um ano são listados e verificados na fonte, não corrigidos. Única correção: a unidade da Síria, por fator oficial (D30).
+- **Problemas documentados na fonte** saem da amostra: Irã; Zimbábue com `t` até 2005; Equador com `t` de 1988 a 1995; Kuwait com `t` = 2020 e 2021; El Salvador com `t` = 1986 e 1987 (D31 a D33 e D37). Quebras de série conhecidas ficam e saem só como robustez (D34 e D39).
 - Último `t` avaliável: 2023, sujeito à cobertura.
 
 **Portão da Fase 1:** seguir somente se restarem ao menos 30 crises avaliáveis em 15 países. Com menos, parar e rever o desenho antes de rodar qualquer modelo.

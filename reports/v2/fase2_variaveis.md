@@ -17,12 +17,13 @@ Emergentes, contra `amostra_alternativas.csv`:
 
 | cenário | obs/y=1/crises/países | Fase 1 | primeira origem T (crises no treino) | origem na Fase 1 | ok |
 | --- | --- | --- | --- | --- | --- |
-| base | 2810/86/47/40 | 2810/86/47/40 | 1988 (12) | 1988 (12) | sim |
-| r_lim_como_crise | 2820/96/53/42 | 2820/96/53/42 | 1988 (12) | 1988 (12) | sim |
-| r_inflacao_25 | 2582/77/43/38 | 2582/77/43/38 | 1988 (10) | 1988 (10) | sim |
-| r_sem_siria | 2767/86/47/40 | 2767/86/47/40 | 1988 (12) | 1988 (12) | sim |
-| r_mantem_zimbabue | 2825/88/48/41 | 2825/88/48/41 | 1988 (12) | 1988 (12) | sim |
-| r_sem_quebras | 2791/86/47/40 | 2791/86/47/40 | 1988 (12) | 1988 (12) | sim |
+| base | 2808/85/47/40 | 2808/85/47/40 | 1988 (12) | 1988 (12) | sim |
+| r_lim_como_crise | 2818/95/53/42 | 2818/95/53/42 | 1988 (12) | 1988 (12) | sim |
+| r_inflacao_25 | 2580/76/43/38 | 2580/76/43/38 | 1988 (10) | 1988 (10) | sim |
+| r_sem_siria | 2765/85/47/40 | 2765/85/47/40 | 1988 (12) | 1988 (12) | sim |
+| r_mantem_zimbabue | 2823/87/48/41 | 2823/87/48/41 | 1988 (12) | 1988 (12) | sim |
+| r_sem_quebras | 2783/85/47/40 | 2783/85/47/40 | 1988 (12) | 1988 (12) | sim |
+| r_sem_nicaragua | 2804/85/47/40 | 2804/85/47/40 | 1988 (12) | 1988 (12) | sim |
 | x_sem_exclusoes_fonte | 2875/88/48/41 | 2875/88/48/41 | 1988 (12) | 1988 (12) | sim |
 
 | painel | obs/y=1/crises | Fase 1 da v1 | esperado | ok |
@@ -45,6 +46,7 @@ Emergentes contra `filtros()` e `preparar()` de `src/v2/load.py`; avançadas con
 | r_sem_siria | 0 | 0 | 0.0e+00 | sim |
 | r_mantem_zimbabue | 0 | 0 | 0.0e+00 | sim |
 | r_sem_quebras | 0 | 0 | 0.0e+00 | sim |
+| r_sem_nicaragua | 0 | 0 | 0.0e+00 | sim |
 | x_sem_exclusoes_fonte | 0 | 0 | 0.0e+00 | sim |
 | avançadas | 0 | 0 | 0.0e+00 | sim |
 
@@ -60,7 +62,7 @@ Para cada corte t, muda-se tudo o que é posterior a t e recalculam-se variável
 | crises posteriores a t+2 apagadas | 1960 a 2024 (65) | 0 / 0 / 0 | 0 / 57 / 57 | sim |
 
 - A máscara em t usa datas de crise até t+2 (limítrofe na janela), como o próprio y. Nenhum outro dado posterior a t entra.
-- A classe de renda é fixa por país e não foi alterada no teste. Nas 613 observações anteriores à primeira classificação do país (610 antes de 1987 e três da Sérvia: 1999, 2004 e 2005) ela é informação posterior, como registra `amostra.md`.
+- A classe de renda é fixa por país e não foi alterada no teste. Nas 612 observações anteriores à primeira classificação do país (609 antes de 1987 e três da Sérvia: 1999, 2004 e 2005) ela é informação posterior, como registra `amostra.md`.
 - O teste cobre o código, não a fonte: não detecta séries revisadas nem valores que já embutem dados futuros.
 - Nas avançadas, a mesma verificação está em `reports/fase2_variaveis.md`, da v1.
 
@@ -68,14 +70,14 @@ Para cada corte t, muda-se tudo o que é posterior a t e recalculam-se variável
 
 | estatística | emergentes | avançadas | emergentes, t <= 1986 | avançadas, t <= 1986 |
 | --- | --- | --- | --- | --- |
-| n | 2810 | 1694 | 610 | 1254 |
-| média | 0.0179 | 0.0189 | 0.0188 | 0.0166 |
-| desvio-padrão | 0.0757 | 0.0635 | 0.0475 | 0.0493 |
+| n | 2808 | 1694 | 609 | 1254 |
+| média | 0.0180 | 0.0189 | 0.0190 | 0.0166 |
+| desvio-padrão | 0.0756 | 0.0635 | 0.0474 | 0.0493 |
 | mínimo | -0.8508 | -0.5146 | -0.3768 | -0.2937 |
-| p1 | -0.2055 | -0.1549 | -0.0796 | -0.1379 |
-| p5 | -0.0806 | -0.0755 | -0.0383 | -0.0605 |
-| p25 | -0.0122 | -0.0084 | -0.0058 | -0.0059 |
-| mediana | 0.0150 | 0.0161 | 0.0153 | 0.0152 |
+| p1 | -0.2056 | -0.1549 | -0.0793 | -0.1379 |
+| p5 | -0.0804 | -0.0755 | -0.0365 | -0.0605 |
+| p25 | -0.0122 | -0.0084 | -0.0053 | -0.0059 |
+| mediana | 0.0151 | 0.0161 | 0.0154 | 0.0152 |
 | p75 | 0.0468 | 0.0461 | 0.0375 | 0.0411 |
 | p95 | 0.1319 | 0.1169 | 0.1026 | 0.0889 |
 | p99 | 0.2401 | 0.1987 | 0.1665 | 0.1460 |
@@ -91,9 +93,9 @@ Parcela da soma dos quadrados dos desvios em relação à média do painel. Mede
 
 | painel | n | mais distante | distância em desvios-padrão | % da soma de quadrados: 1 obs. | 5 obs. | 1% das obs. | país com maior peso | obs. a mais de 5 desvios | desvio sem as 5 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| emergentes | 2810 | CYP 2019 | 11.5 | 4.7 | 14.1 | 33.3 (29 obs.) | CYP: 17.2% (15 obs.) | 12 | 0.0702 |
+| emergentes | 2808 | CYP 2019 | 11.5 | 4.7 | 14.1 | 33.4 (29 obs.) | CYP: 17.2% (15 obs.) | 12 | 0.0701 |
 | avançadas | 1694 | IRL 2015 | 8.4 | 4.2 | 12.1 | 26.7 (17 obs.) | IRL: 16.4% (72 obs.) | 8 | 0.0597 |
-| emergentes, t <= 1986 | 610 | NIC 1984 | 8.3 | 11.4 | 28.0 | 32.2 (7 obs.) | NIC: 24.2% (16 obs.) | 3 | 0.0405 |
+| emergentes, t <= 1986 | 609 | NIC 1984 | 8.4 | 11.5 | 28.2 | 32.4 (7 obs.) | NIC: 24.3% (16 obs.) | 3 | 0.0403 |
 | avançadas, t <= 1986 | 1254 | CHE 1922 | 6.5 | 3.4 | 13.2 | 22.5 (13 obs.) | CHE: 18.3% (86 obs.) | 3 | 0.0461 |
 
 **Extrapolação:** 14 de 2168 observações emergentes com t >= 1988 ficam fora do intervalo entre mínimo e máximo das avançadas no treino da mesma origem (t <= T-2).
@@ -110,12 +112,12 @@ As mais distantes da média de cada painel. "Não investigada" quer dizer que os
 | CYP | 2018 | -0.8090 | -10.9 | crédito −24% em 2018; o FMI mostra o mesmo |
 | QAT | 2020 | 0.5678 | +7.3 | PIB −17% e crédito +13% em 2020 |
 | CYP | 2017 | -0.5161 | -7.1 | não investigada |
-| KWT | 1991 | -0.4698 | -6.4 | 1990 ausente na fonte; variação de 1989 a 1991 sem verificação |
+| KWT | 1991 | -0.4698 | -6.5 | 1990 ausente na fonte; variação de 1989 a 1991 sem verificação |
 | CYP | 2008 | 0.4929 | +6.3 | crédito +28% em 2008; o FMI mostra o mesmo |
 | CYP | 2009 | 0.4568 | +5.8 | crédito +28% em 2008; o FMI mostra o mesmo |
 | NZL | 1988 | 0.4419 | +5.6 | provável quebra de série em 1988 (D34) |
 | NZL | 1989 | 0.4399 | +5.6 | provável quebra de série em 1988 (D34) |
-| NIC | 1984 | -0.3768 | -5.2 | não investigada |
+| NIC | 1984 | -0.3768 | -5.2 | crédito nominal −41% em 1983, também no FMI; causa não encontrada (D41) |
 | KOR | 2002 | 0.4104 | +5.2 | quebra de série em 2001 (D34) |
 | QAT | 2022 | -0.3727 | -5.2 | não investigada |
 | CYP | 2022 | -0.3577 | -5.0 | não investigada |
@@ -127,7 +129,7 @@ As mais distantes da média de cada painel. "Não investigada" quer dizer que os
 | EST | 2006 | 0.3594 | +4.5 | não investigada |
 | HKG | 1992 | -0.3102 | -4.3 | não investigada |
 | QAT | 2016 | 0.3362 | +4.2 | não investigada |
-| CYP | 2020 | -0.2884 | -4.0 | não investigada |
+| CYP | 2020 | -0.2884 | -4.1 | não investigada |
 | GRC | 2022 | -0.2877 | -4.0 | não investigada |
 | MYS | 1993 | 0.3195 | +4.0 | provável quebra de série em 1992 (D34) |
 | CYP | 2023 | -0.2810 | -4.0 | não investigada |
@@ -136,15 +138,15 @@ As mais distantes da média de cada painel. "Não investigada" quer dizer que os
 
 | país | t | d2_credito | desvios da média | causa registrada |
 | --- | --- | --- | --- | --- |
-| NIC | 1984 | -0.3768 | -8.3 | não investigada |
-| NIC | 1983 | -0.2454 | -5.6 | não investigada |
+| NIC | 1984 | -0.3768 | -8.4 | crédito nominal −41% em 1983, também no FMI; causa não encontrada (D41) |
+| NIC | 1983 | -0.2454 | -5.6 | crédito nominal −41% em 1983, também no FMI; causa não encontrada (D41) |
 | MYS | 1986 | 0.2658 | +5.2 | não investigada |
-| NIC | 1979 | 0.2541 | +5.0 | não investigada |
-| NIC | 1980 | 0.2246 | +4.3 | não investigada |
+| NIC | 1979 | 0.2541 | +5.0 | crédito nominal +80% em 1979, também no FMI; causa não encontrada (D41) |
+| NIC | 1980 | 0.2246 | +4.3 | crédito nominal +80% em 1979, também no FMI; causa não encontrada (D41) |
 | DZA | 1972 | 0.1953 | +3.7 | não investigada |
-| MYS | 1985 | 0.1825 | +3.4 | não investigada |
-| JOR | 1979 | 0.1670 | +3.1 | não investigada |
+| MYS | 1985 | 0.1825 | +3.5 | não investigada |
 | MEX | 1978 | -0.1292 | -3.1 | não investigada |
+| JOR | 1979 | 0.1670 | +3.1 | não investigada |
 | DZA | 1969 | 0.1668 | +3.1 | não investigada |
 | MYS | 1981 | 0.1628 | +3.0 | não investigada |
 | KWT | 1977 | 0.1579 | +2.9 | não investigada |
@@ -187,18 +189,19 @@ As mais distantes da média de cada painel. "Não investigada" quer dizer que os
 
 Nada foi cortado nem transformado. O peso acima é uma indicação: a influência real também depende de y, que não foi olhado.
 
-- **Primeira janela dos emergentes (t <= 1986):** é a mais concentrada. Cinco observações somam 28% da soma de quadrados, e a Nicarágua, com 16 observações, 24%. O crédito/PIB do país vai de 25,9% (1978) a 48,0% (1979) e de 55,2% (1982) a 28,0% (1983): saltos abaixo do limiar de 30 p.p., por isso fora da lista da Fase 1 e sem causa registrada. O crédito em moeda local do FMI mostra os mesmos movimentos (+80% em 1979 e −41% em 1983). Esses pontos estão em todas as janelas de treino dos modelos B e C e pesam mais nas primeiras.
+- **Primeira janela dos emergentes (t <= 1986):** é a mais concentrada. Cinco observações somam 28% da soma de quadrados, e a Nicarágua, com 16 observações, 24%. O crédito/PIB do país vai de 25,9% (1978) a 48,0% (1979) e de 55,2% (1982) a 28,0% (1983): saltos abaixo do limiar de 30 p.p., por isso fora da lista da Fase 1 e sem causa registrada. O crédito em moeda local do FMI mostra os mesmos movimentos (+80% em 1979 e −41% em 1983). Esses pontos estão em todas as janelas de treino dos modelos B e C e pesam mais nas primeiras. Os quatro da Nicarágua saem na robustez da D41.
 - **Chipre:** 15 observações somam 17% da soma de quadrados da amostra inteira. O FMI confirma os movimentos de 2008 e 2018, e os demais anos não foram investigados. Os valores de 2016 em diante só entram no treino a partir de T = 2018.
-- **Quebras da D34:** Nova Zelândia 1988-1989, Coreia 2002 e Malásia 1992-1993 estão entre os 25 maiores e saem só na robustez. **Kuwait 1991** também é extremo e não está na D34.
+- **Quebras da D34 e da D39:** Nova Zelândia 1988-1989, Coreia 2002 e Malásia 1992-1993 estão entre os 25 maiores e saem só na robustez. **Kuwait 1991** também é extremo e não está na lista.
 - **Avançadas (treino do modelo A):** Suíça 1922 e 1937 e Alemanha 1920 são os maiores até 1986. Irlanda e Espanha 2005-2007 e Irlanda 2014-2016 só entram depois.
 
-## Pendências que afetam esses pontos
+## Casos decididos em D37 a D41
 
-Valor de `d2_credito` e, entre parênteses, a posição por distância da média na amostra inteira. Todas continuam na amostra.
+Valor de `d2_credito` e, entre parênteses, a posição por distância da média na amostra inteira. As mantidas continuam no caso base.
 
-- **Q17, El Salvador** (PIB e crédito em dólar): SLV 1986: -0.075 (364ª); SLV 1987: -0.147 (107ª). A de 1986 está na primeira janela de treino.
-- **Q18, Kuwait** (depois da quebra de 2020): KWT 2022: -0.024 (1057ª); KWT 2023: -0.001 (1867ª).
-- **Q19, outras quebras:** KGZ 2007: -0.017 (1230ª); KGZ 2008: +0.031 (2071ª); JOR 2008: -0.224 (47ª); JOR 2009: -0.261 (30ª); TJK 2006: +0.029 (2237ª); TJK 2007: +0.055 (1157ª).
+- **D37, El Salvador** em t = 1986 e 1987 (PIB e crédito em dólar): fora da amostra.
+- **D38, Kuwait** (depois da quebra de 2020; mantido): KWT 2022: -0.024 (1053ª); KWT 2023: -0.001 (1864ª).
+- **D39, só na robustez sem quebras:** KGZ 2007: -0.017 (1227ª); KGZ 2008: +0.031 (2074ª); JOR 2008: -0.224 (47ª); JOR 2009: -0.261 (30ª); TJK 2006: +0.029 (2236ª); TJK 2007: +0.055 (1159ª).
+- **D41, só na robustez sem esses anos:** NIC 1979: +0.254 (51ª); NIC 1980: +0.225 (65ª); NIC 1983: -0.245 (35ª); NIC 1984: -0.377 (10ª).
 
 ## Contagens por país
 
@@ -278,7 +281,7 @@ Valor de `d2_credito` e, entre parênteses, a posição por distância da média
 | SAU | 46/0/0 | 46/0/0 |
 | SEN | 50/2/1 | 50/2/1 |
 | SGP | 52/0/0 | 52/0/0 |
-| SLV | 50/2/1 | 50/2/1 |
+| SLV | 48/1/1 | 48/1/1 |
 | SRB | 21/0/0 | 21/0/0 |
 | SSD | 1/0/0 | 1/0/0 |
 | SVK | 16/0/0 | 16/0/0 |

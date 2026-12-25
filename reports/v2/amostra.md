@@ -6,16 +6,16 @@ Gerado por `python src/v2/load.py`. Nenhum modelo, correlação ou comparação 
 
 Exigido: ao menos 30 crises avaliáveis e ao menos 15 países com crise avaliável. Vale a contagem da seção 4; a do período da seção 6 é relatada ao lado (D29).
 
-**Caso base: portão SIM.** Amostra: 2810 observações, 86 com y=1, 92 países.
+**Caso base: portão SIM.** Amostra: 2808 observações, 85 com y=1, 92 países.
 
 | contagem | crises avaliáveis | países com crise |
 |---|---|---|
 | seção 4 (amostra inteira; vale para o portão) | 47 | 40 |
 | seção 6 (só t >= T = 1988) | 35 | 33 |
 
-Pela seção 4, 15 dos 15 cenários passam (mínimo: 38 crises e 32 países). Contando só o período da seção 6, ficam abaixo de 30 crises ou 15 países: `b_renda_fy89` (26 em 25).
+Pela seção 4, 16 dos 16 cenários passam (mínimo: 38 crises e 32 países). Contando só o período da seção 6, ficam abaixo de 30 crises ou 15 países: `b_renda_fy89` (26 em 25).
 
-**Definição de crise avaliável:** basta uma observação pré-crise (t = início-1 ou início-2) que sobreviva a todos os filtros. Exigir as duas daria 39 crises.
+**Definição de crise avaliável:** basta uma observação pré-crise (t = início-1 ou início-2) que sobreviva a todos os filtros. Exigir as duas daria 38 crises.
 
 ### Combinações das alternativas a D26-D28 (24 = 3 x 2 x 2 x 2)
 
@@ -25,7 +25,7 @@ Pela seção 4, 15 dos 15 cenários passam (mínimo: 38 crises e 32 países). Co
 | seção 6 (t>=T) | 24-37 | 23-35 | a=primeiro, b=fy89, c=sai, d=dispara | 4 | 12 |
 | sem t 1995-1997 | 30-43 | 28-40 | a=primeiro, b=fy89, c=sai, d=dispara | 4 | 0 |
 
-Letras: (a) população (D26), (b) renda (D27), (c) deflator ausente e (d) gatilho da limítrofe (D28). Todas as combinações, com obs., y=1 e países, em `amostra_combinacoes.csv`; as exclusões D30-D33 valem em todas.
+Letras: (a) população (D26), (b) renda (D27), (c) deflator ausente e (d) gatilho da limítrofe (D28). Todas as combinações, com obs., y=1 e países, em `amostra_combinacoes.csv`; a correção D30 e as exclusões D31-D33 e D37 valem em todas.
 
 ## Filtros, na ordem (caso base)
 
@@ -41,35 +41,36 @@ Letras: (a) população (D26), (b) renda (D27), (c) deflator ausente e (d) gatil
 | E7 | deflator presente em t, t-1, t-2 | 3751 | 814 | 150 | 77 | 6 | 96 | 59 |
 | E8 | deflator até o limite em t, t-1, t-2 | 3352 | 399 | 96 | 52 | 25 | 96 | 45 |
 | E9 | crédito/PIB em t e em t-2 | 2875 | 477 | 88 | 48 | 4 | 93 | 41 |
-| E10 | sem problema documentado na fonte (D31-D33) | 2810 | 65 | 86 | 47 | 1 | 92 | 40 |
+| E10 | sem problema documentado na fonte (D31-D33 e D37) | 2808 | 67 | 85 | 47 | 1 | 92 | 40 |
 
 Em E0 a E3 o alvo só existe onde a janela é observável; 'crises' conta as sistêmicas com alguma observação pré-crise ainda presente. Todos os cenários em `amostra_filtros.csv`; por país em `amostra_por_pais.csv`.
 
 ## Decisões e robustezes
 
-O caso base segue as decisões D26 a D36 de `DECISIONS.md`, aprovadas pelo Luciano antes de qualquer modelo da v2: população em t (D26); primeira classificação de renda de cada país (D27); deflator ausente exclui e a limítrofe dispara a exclusão do ano de início e dos quatro seguintes (D28); portão pela seção 4 (D29); Síria dividida por 100 (D30); Irã, Zimbábue até 2005, Equador 1988-1995 e Kuwait 2020-2021 excluídos (D31-D33); quebras de série mantidas (D34); Angola, Gana e República do Congo pela Tabela A1 (D35); texto da spec sobre o BIS corrigido (D36).
+O caso base segue as decisões D26 a D41 de `DECISIONS.md`, aprovadas pelo Luciano antes de qualquer modelo da v2: população em t (D26); primeira classificação de renda de cada país (D27); deflator ausente exclui e a limítrofe dispara a exclusão do ano de início e dos quatro seguintes (D28); portão pela seção 4 (D29); Síria dividida por 100 (D30); Irã, Zimbábue até 2005, Equador 1988-1995 e Kuwait 2020-2021 excluídos (D31-D33); quebras de série mantidas (D34 e D39); Angola, Gana e República do Congo pela Tabela A1 (D35); texto da spec sobre o BIS corrigido (D36); El Salvador excluído em t = 1986 e 1987 (D37); Kuwait 2022-2023 mantido (D38); seção 4 da spec atualizada (D40); Nicarágua mantida, com robustez (D41).
 
-D28 vai além da letra da spec, que só manda sair a observação com deflator acima de 40% e a observação cuja janela contém crise limítrofe. A leitura literal das duas partes juntas dá **2870/88/47/40** (obs./y=1/crises/países com crise).
+D28 vai além da letra da spec, que só manda sair a observação com deflator acima de 40% e a observação cuja janela contém crise limítrofe. A leitura literal das duas partes juntas dá **2868/87/47/40** (obs./y=1/crises/países com crise).
 
 Cada linha abaixo muda uma coisa.
 
 | cenário | descrição | obs | y=1 | crises aval. | países c/ crise | países | portão |
 |---|---|---|---|---|---|---|---|
-| base | caso base: D26 a D36 | 2810 | 86 | 47 | 40 | 92 | sim |
-| a_pop_primeiro | população no primeiro ano disponível (1960) | 2354 | 80 | 44 | 37 | 76 | sim |
-| a_pop_ultimo | população no último ano disponível (2025) | 2944 | 88 | 48 | 41 | 92 | sim |
-| b_renda_fy89 | só a primeira classificação publicada (FY89, dados de 1987) | 2283 | 70 | 38 | 32 | 62 | sim |
-| c_defl_fica | deflator ausente em algum dos 3 anos: observação fica | 2840 | 86 | 47 | 40 | 92 | sim |
-| d_lim_sem_gatilho | limítrofe não dispara a exclusão do início e 4 anos | 2840 | 88 | 47 | 40 | 92 | sim |
-| r_lim_como_crise | limítrofe contada como crise | 2820 | 96 | 53 | 42 | 92 | sim |
-| r_inflacao_25 | limite de inflação de 25% | 2582 | 77 | 43 | 38 | 91 | sim |
-| x_datas_tabela1 | anos da Tabela 1/A2: Angola 2015, Gana 2015, Rep. do Congo 2018 | 2810 | 86 | 47 | 40 | 92 | sim |
-| x_armenia_limitrofe | Armênia 1994 ('4/') tratada como limítrofe | 2810 | 86 | 47 | 40 | 92 | sim |
-| x_sem_alta_renda | exclui também alta renda na primeira classificação | 2464 | 84 | 46 | 39 | 82 | sim |
-| r_sem_siria | Síria excluída (robustez D30) | 2767 | 86 | 47 | 40 | 91 | sim |
-| r_mantem_zimbabue | Zimbábue com t até 2005 mantido (robustez D32) | 2825 | 88 | 48 | 41 | 92 | sim |
-| r_sem_quebras | sem as quebras de série conhecidas, t = ano e ano+1 (robustez D34) | 2791 | 86 | 47 | 40 | 92 | sim |
-| x_sem_exclusoes_fonte | sem nenhuma das exclusões por problema na fonte (D31-D33) | 2875 | 88 | 48 | 41 | 93 | sim |
+| base | caso base: D26 a D41 | 2808 | 85 | 47 | 40 | 92 | sim |
+| a_pop_primeiro | população no primeiro ano disponível (1960) | 2352 | 79 | 44 | 37 | 76 | sim |
+| a_pop_ultimo | população no último ano disponível (2025) | 2942 | 87 | 48 | 41 | 92 | sim |
+| b_renda_fy89 | só a primeira classificação publicada (FY89, dados de 1987) | 2281 | 69 | 38 | 32 | 62 | sim |
+| c_defl_fica | deflator ausente em algum dos 3 anos: observação fica | 2838 | 85 | 47 | 40 | 92 | sim |
+| d_lim_sem_gatilho | limítrofe não dispara a exclusão do início e 4 anos | 2838 | 87 | 47 | 40 | 92 | sim |
+| r_lim_como_crise | limítrofe contada como crise | 2818 | 95 | 53 | 42 | 92 | sim |
+| r_inflacao_25 | limite de inflação de 25% | 2580 | 76 | 43 | 38 | 91 | sim |
+| x_datas_tabela1 | anos da Tabela 1/A2: Angola 2015, Gana 2015, Rep. do Congo 2018 | 2808 | 85 | 47 | 40 | 92 | sim |
+| x_armenia_limitrofe | Armênia 1994 ('4/') tratada como limítrofe | 2808 | 85 | 47 | 40 | 92 | sim |
+| x_sem_alta_renda | exclui também alta renda na primeira classificação | 2462 | 83 | 46 | 39 | 82 | sim |
+| r_sem_siria | Síria excluída (robustez D30) | 2765 | 85 | 47 | 40 | 91 | sim |
+| r_mantem_zimbabue | Zimbábue com t até 2005 mantido (robustez D32) | 2823 | 87 | 48 | 41 | 92 | sim |
+| r_sem_quebras | sem as quebras de série conhecidas, t = ano e ano+1 (robustez D34 e D39) | 2783 | 85 | 47 | 40 | 92 | sim |
+| r_sem_nicaragua | Nicarágua sem t = 1979, 1980, 1983 e 1984 (robustez D41) | 2804 | 85 | 47 | 40 | 92 | sim |
+| x_sem_exclusoes_fonte | sem nenhuma das exclusões por problema na fonte (D31-D33 e D37) | 2875 | 88 | 48 | 41 | 93 | sim |
 
 ## Contagem pela seção 6 (só datas)
 
@@ -90,27 +91,29 @@ T = primeiro ano em que o treino de emergentes (t <= T-2) contém ao menos 10 cr
 | x_sem_alta_renda | 46 | 1988 | 12 | 34 | 32 | 1895 |
 | r_sem_siria | 47 | 1988 | 12 | 35 | 33 | 2144 |
 | r_mantem_zimbabue | 48 | 1988 | 12 | 36 | 34 | 2181 |
-| r_sem_quebras | 47 | 1988 | 12 | 35 | 33 | 2150 |
+| r_sem_quebras | 47 | 1988 | 12 | 35 | 33 | 2144 |
+| r_sem_nicaragua | 47 | 1988 | 12 | 35 | 33 | 2168 |
 | x_sem_exclusoes_fonte | 48 | 1988 | 12 | 36 | 34 | 2217 |
 
 ## Recorte sem t de 1995 a 1997
 
 | cenário | obs | y=1 | crises | países c/ crise | países |
 |---|---|---|---|---|---|
-| base | 2702 | 74 | 41 | 38 | 92 |
-| a_pop_primeiro | 2271 | 68 | 38 | 35 | 76 |
-| a_pop_ultimo | 2830 | 76 | 42 | 39 | 92 |
-| b_renda_fy89 | 2179 | 58 | 32 | 30 | 62 |
-| c_defl_fica | 2732 | 74 | 41 | 38 | 92 |
-| d_lim_sem_gatilho | 2727 | 76 | 41 | 38 | 92 |
-| r_lim_como_crise | 2711 | 83 | 46 | 39 | 92 |
-| r_inflacao_25 | 2484 | 65 | 37 | 35 | 91 |
-| x_datas_tabela1 | 2702 | 74 | 41 | 38 | 92 |
-| x_armenia_limitrofe | 2702 | 74 | 41 | 38 | 92 |
-| x_sem_alta_renda | 2377 | 72 | 40 | 37 | 82 |
-| r_sem_siria | 2662 | 74 | 41 | 38 | 91 |
-| r_mantem_zimbabue | 2717 | 76 | 42 | 39 | 92 |
-| r_sem_quebras | 2683 | 74 | 41 | 38 | 92 |
+| base | 2700 | 73 | 41 | 38 | 92 |
+| a_pop_primeiro | 2269 | 67 | 38 | 35 | 76 |
+| a_pop_ultimo | 2828 | 75 | 42 | 39 | 92 |
+| b_renda_fy89 | 2177 | 57 | 32 | 30 | 62 |
+| c_defl_fica | 2730 | 73 | 41 | 38 | 92 |
+| d_lim_sem_gatilho | 2725 | 75 | 41 | 38 | 92 |
+| r_lim_como_crise | 2709 | 82 | 46 | 39 | 92 |
+| r_inflacao_25 | 2482 | 64 | 37 | 35 | 91 |
+| x_datas_tabela1 | 2700 | 73 | 41 | 38 | 92 |
+| x_armenia_limitrofe | 2700 | 73 | 41 | 38 | 92 |
+| x_sem_alta_renda | 2375 | 71 | 40 | 37 | 82 |
+| r_sem_siria | 2660 | 73 | 41 | 38 | 91 |
+| r_mantem_zimbabue | 2715 | 75 | 42 | 39 | 92 |
+| r_sem_quebras | 2675 | 73 | 41 | 38 | 92 |
+| r_sem_nicaragua | 2696 | 73 | 41 | 38 | 92 |
 | x_sem_exclusoes_fonte | 2764 | 76 | 42 | 39 | 93 |
 
 ## Crises perdidas (caso base)
@@ -120,7 +123,7 @@ T = primeiro ano em que o treino de emergentes (t <= T-2) contém ao menos 10 cr
 | etapa | filtro | crises |
 |---|---|---|
 | E1 | fora dos 18 países da JST | 15 |
-| E10 | sem problema documentado na fonte (D31-D33) | 1 |
+| E10 | sem problema documentado na fonte (D31-D33 e D37) | 1 |
 | E2 | população de ao menos 1 milhão | 9 |
 | E3 | renda média ou alta (primeira classificação) | 42 |
 | E5 | sem ano de início e quatro seguintes | 2 |
@@ -128,13 +131,13 @@ T = primeiro ano em que o treino de emergentes (t <= T-2) contém ao menos 10 cr
 | E8 | deflator até o limite em t, t-1, t-2 | 25 |
 | E9 | crédito/PIB em t e em t-2 | 4 |
 
-Das 47 avaliáveis, 8 têm só uma observação pré-crise.
+Das 47 avaliáveis, 9 têm só uma observação pré-crise.
 
 ## Composição da amostra
 
-**Alta renda na primeira classificação:** 10 economias, que somam 346 das 2810 observações: Austria; Bahrain; Hong Kong SAR, China; Israel; Kuwait; New Zealand; Qatar; Saudi Arabia; Singapore; United Arab Emirates.
+**Alta renda na primeira classificação:** 10 economias, que somam 346 das 2808 observações: Austria; Bahrain; Hong Kong SAR, China; Israel; Kuwait; New Zealand; Qatar; Saudi Arabia; Singapore; United Arab Emirates.
 
-**Já de alta renda em t:** das 2200 observações com t >= 1987, 514 são de países classificados como alta renda no próprio ano t (dados do ano-calendário t na OGHIST). São 'emergentes' só pela classificação inicial.
+**Já de alta renda em t:** das 2199 observações com t >= 1987, 514 são de países classificados como alta renda no próprio ano t (dados do ano-calendário t na OGHIST). São 'emergentes' só pela classificação inicial.
 
 **Excluídos por baixa renda na primeira classificação:** 42 crises se perdem nesse filtro. Os países fora da JST com ao menos 50 milhões de habitantes em 2025 que saem por ele:
 
@@ -159,9 +162,9 @@ Das 47 avaliáveis, 8 têm só uma observação pré-crise.
 
 `FD.AST.PRVT.GD.ZS` da Síria é dividido por 100 em todos os anos. O PIB do WDI está na libra nova e o crédito, na antiga (nota do próprio WDI; conferência com o FMI em `investigacao_fmi.md`). Depois da correção, o crédito/PIB é 8,1% em 1970, 7,5% em 1990, 8,5% em 2000, 21,9% em 2010.
 
-Desvio-padrão de d2 na amostra do caso base (2810 obs.): 0,247 com o valor da fonte e 0,076 com a correção. Robustez sem a Síria (`r_sem_siria`): 2767/86/47/40. O fator vale para o arquivo com o hash fixado; o script para se o hash ou a nota do país mudarem.
+Desvio-padrão de d2 na amostra do caso base (2808 obs.): 0,247 com o valor da fonte e 0,076 com a correção. Robustez sem a Síria (`r_sem_siria`): 2765/85/47/40. O fator vale para o arquivo com o hash fixado; o script para se o hash ou a nota do país mudarem.
 
-## Exclusões por problema documentado na fonte (D31-D33)
+## Exclusões por problema documentado na fonte (D31-D33 e D37)
 
 Última etapa dos filtros (E10). Perdas contadas sobre a amostra que chega a ela:
 
@@ -171,8 +174,9 @@ Desvio-padrão de d2 na amostra do caso base (2810 obs.): 0,247 com o valor da f
 | Zimbabwe | até 2005 | D32 | PIB convertido por câmbio: o deflator não mede a inflação local | 15 | 2 | 1 |
 | Ecuador | 1988-1995 | D32 | PIB convertido por câmbio: o deflator não mede a inflação local | 8 | 0 | 0 |
 | Kuwait | 2020-2021 | D33 | crédito cai 95% em 2020 na própria fonte; a janela de dois anos cruza a quebra | 2 | 0 | 0 |
+| El Salvador | 1986-1987 | D37 | PIB e crédito em dólar: a desvalorização de 1986 distorce a variação | 2 | 1 | 0 |
 
-Total: 65 observações e 1 crise(s). Robustezes: `r_mantem_zimbabue` e `x_sem_exclusoes_fonte`. Segundo `investigacao_fmi.md` (contado na amostra anterior, de 2875 observações), 192 observações em 15 países não têm inflação ao consumidor nem no WDI nem na IFS; nelas, o problema do deflator convertido por câmbio não pôde ser testado.
+Total: 67 observações e 1 crise(s). Robustezes: `r_mantem_zimbabue` e `x_sem_exclusoes_fonte`. Segundo `investigacao_fmi.md` (contado na amostra anterior, de 2875 observações), 192 observações em 15 países não têm inflação ao consumidor nem no WDI nem na IFS; nelas, o problema do deflator convertido por câmbio não pôde ser testado.
 
 ## Brasil
 
@@ -212,7 +216,7 @@ Saltos que restam na amostra, com a leitura de `investigacao_fmi.md` (investiga�
 | New Zealand | 1988 | 40.7 | 1988 1989 | provável quebra: crédito +163% dentro da série do FMI; BIS estável |
 | Qatar | 2020 | 36.7 | 2020 2021 | movimento real do PIB: crédito +13%, PIB -17% |
 
-**Quebras de série abaixo ou acima de 30 p.p. (D34):** 10 quebras em 8 países ficam no caso base e saem só em `r_sem_quebras`: Korea 2001; Malaysia 1990, 1992; New Zealand 1988; Hungary 1987; South Africa 2002; Trinidad and Tobago 2001; Poland 2002, 2004; Tajikistan 2004. Abaixo do limiar, o FMI mostra: na Malásia 1990 e na África do Sul 2002, queda dentro da própria série, que o BIS não mostra; na Hungria 1987, crédito que passa do banco central para os bancos comerciais; em Trinidad e Tobago 2001, troca de série; na Polônia 2002 e 2004 e no Tajiquistão 2004, série nova que cai e volta sem a antiga acompanhar. A busca de quebras não foi exaustiva.
+**Quebras de série abaixo ou acima de 30 p.p. (D34 e D39):** 13 anos em 10 países ficam no caso base e saem só em `r_sem_quebras`: Korea 2001; Malaysia 1990, 1992; New Zealand 1988; Hungary 1987; South Africa 2002; Trinidad and Tobago 2001; Poland 2002, 2004; Tajikistan 2004, 2006; Kyrgyz Republic 2007; Jordan 2008. Abaixo do limiar, o FMI mostra: na Malásia 1990 e na África do Sul 2002, queda dentro da própria série, que o BIS não mostra; na Hungria 1987, crédito que passa do banco central para os bancos comerciais; em Trinidad e Tobago 2001, troca de série; na Polônia 2002 e 2004 e no Tajiquistão 2004, série nova que cai e volta sem a antiga acompanhar (2006 é a recuperação do Tajiquistão). Quirguistão 2007 e Jordânia 2008 são quebras possíveis. A busca de quebras não foi exaustiva.
 
 Casos que pedem atenção:
 
@@ -253,7 +257,7 @@ Nenhum.
 - Ano fiscal: o Banco Mundial atribui o ano fiscal ao ano-calendário com a maior parte dos meses (https://datahelpdesk.worldbank.org/knowledgebase/articles/201203). Se termina antes de 30 de junho, o ano t inclui meses de t+1. Países da amostra nessa situação: nenhum. Outros 2 países da amostra usam ano fiscal que termina em 30/06 ou depois (sem meses de t+1).
 - O deflator e a população são séries revisadas (pseudo tempo real).
 - População com nota de interpolação em anos da amostra (só afeta o limiar de 1 milhão): Albania, Mongolia, West Bank and Gaza.
-- Classificação de renda: 613 das 2810 observações têm t anterior ao ano dos dados da classificação usada (a primeira é de 1987, publicada em 1988). Selecionar países por ela usa informação posterior nesses t. A spec pede a primeira disponível; não há alternativa dentro da fonte.
+- Classificação de renda: 612 das 2808 observações têm t anterior ao ano dos dados da classificação usada (a primeira é de 1987, publicada em 1988). Selecionar países por ela usa informação posterior nesses t. A spec pede a primeira disponível; não há alternativa dentro da fonte.
 - Datas de crise começam em 1970: 192 observações com t de 1969 a 1973 podem estar em pós-crise de um episódio anterior a 1970, que a base não mostra.
 
 ## Datas de crise: duas extrações

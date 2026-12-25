@@ -1,10 +1,10 @@
-"""Alvo, amostra e variavel da v2 (SPEC_v2 secoes 4 e 5; D26 a D35).
+"""Alvo, amostra e variavel da v2 (SPEC_v2 secoes 4 e 5; D26 a D41).
 
 Uso (na raiz do projeto):  .venv/Scripts/python src/v2/features.py
 Gera reports/v2/fase2_variaveis.md. Nao treina modelos nem relaciona a variavel com crises.
 
 `painel_emergentes` e `painel_avancadas` montam os paineis reais. A mascara nao usa
-`filtros()` de src/v2/load.py: de la vem os dados, as listas D31-D34 e a referencia do relatorio.
+`filtros()` de src/v2/load.py: de la vem os dados, as listas D31-D34, D37, D39 e D41 e a referencia do relatorio.
 
 Os modulos `load` e `features` importados por nome sao os da v1. O load.py da v2 e
 carregado por caminho, e src/v2 sai do sys.path para nao os encobrir.
@@ -153,19 +153,21 @@ def carregar_dados() -> dict:
 
 
 def exclusoes(L, fonte: bool = True, manter_zimbabue: bool = False, sem_siria: bool = False,
-              sem_quebras: bool = False) -> list:
-    """Lista para `exclusions`: D31-D33 (`fonte`) e as robustezes das D30, D32 e D34."""
+              sem_quebras: bool = False, sem_nicaragua: bool = False) -> list:
+    """Lista para `exclusions`: D31-D33 e D37 (`fonte`) e as robustezes das D30, D32, D34/D39 e D41."""
     lista = [{"iso": i, "anos": range(a, b + 1)} for i, a, b, _, _ in L.EXCLUSOES_FONTE
              if fonte and not (manter_zimbabue and i == "ZWE")]
     if sem_siria:
         lista.append({"iso": "SYR", "anos": None})
     if sem_quebras:
         lista += [{"iso": i, "anos": [a, a + 1]} for i, anos in L.QUEBRAS.items() for a in anos]
+    if sem_nicaragua:
+        lista.append({"iso": "NIC", "anos": L.NICARAGUA})
     return lista
 
 
 def painel_emergentes(dados: dict, excl: dict | None = None, **parametros) -> pd.DataFrame:
-    """Painel real dos emergentes. Sem argumentos, o caso base (D26 a D35).
+    """Painel real dos emergentes. Sem argumentos, o caso base (D26 a D41).
 
     `excl`: opcoes de `exclusoes`. `parametros`: h, post, max_inflation, borderline_as_crisis.
     """
@@ -187,9 +189,10 @@ CENARIOS = {
     "r_sem_siria": ({"sem_siria": True}, {}),
     "r_mantem_zimbabue": ({"manter_zimbabue": True}, {}),
     "r_sem_quebras": ({"sem_quebras": True}, {}),
+    "r_sem_nicaragua": ({"sem_nicaragua": True}, {}),
     "x_sem_exclusoes_fonte": ({"fonte": False}, {}),
 }
-ESPERADO_BASE, ESPERADO_AVANCADAS = (2810, 86, 47, 40), (1694, 127, 67)
+ESPERADO_BASE, ESPERADO_AVANCADAS = (2808, 85, 47, 40), (1694, 127, 67)
 FIM_1O_TREINO = 1986          # t <= T-2 com T = 1988
 
 # Leituras ja registradas: (grupo, iso, primeiro t, ultimo t, texto)
@@ -199,7 +202,7 @@ CAUSAS = [
     ("E", "QAT", 2020, 2021, "PIB −17% e crédito +13% em 2020"),
     ("E", "KWT", 2015, 2016, "PIB −26% e crédito +8% em 2015"),
     ("E", "KWT", 1991, 1991, "1990 ausente na fonte; variação de 1989 a 1991 sem verificação"),
-    ("E", "KWT", 2022, 2023, "posterior à quebra de 2020, com outra cobertura (Q18, em aberto)"),
+    ("E", "KWT", 2022, 2023, "posterior à quebra de 2020, com outra cobertura (mantido, D38)"),
     ("E", "NZL", 1988, 1989, "provável quebra de série em 1988 (D34)"),
     ("E", "KOR", 2001, 2002, "quebra de série em 2001 (D34)"),
     ("E", "MYS", 1990, 1991, "provável quebra de série em 1990 (D34)"),
@@ -209,10 +212,11 @@ CAUSAS = [
     ("E", "TTO", 2001, 2002, "troca de série em 2001 (D34)"),
     ("E", "POL", 2002, 2005, "quebras de série em 2002 e 2004 (D34)"),
     ("E", "TJK", 2004, 2005, "quebra de série em 2004 (D34)"),
-    ("E", "TJK", 2006, 2007, "recuperação depois da quebra de 2004 (Q19, em aberto)"),
-    ("E", "KGZ", 2007, 2008, "possível quebra em 2007 (Q19, em aberto)"),
-    ("E", "JOR", 2008, 2009, "possível quebra em 2008 (Q19, em aberto)"),
-    ("E", "SLV", 1986, 1987, "PIB e crédito em dólar; desvalorização de 1986 (Q17, em aberto)"),
+    ("E", "TJK", 2006, 2007, "recuperação depois da quebra de 2004 (D39)"),
+    ("E", "KGZ", 2007, 2008, "possível quebra em 2007 (D39)"),
+    ("E", "JOR", 2008, 2009, "possível quebra em 2008 (D39)"),
+    ("E", "NIC", 1979, 1980, "crédito nominal +80% em 1979, também no FMI; causa não encontrada (D41)"),
+    ("E", "NIC", 1983, 1984, "crédito nominal −41% em 1983, também no FMI; causa não encontrada (D41)"),
     ("A", "IRL", 2015, 2016, "PIB nominal +35% em 2015 (v1, Fase 2)"),
     ("A", "DEU", 1920, 1920, "PIB nominal multiplicado por 2,7 em um ano (v1, Fase 2)"),
     ("A", "JPN", 1993, 1994, "possível quebra em 1993 (Q4)"),
@@ -224,9 +228,9 @@ LEITURA = """## Pontos que podem dominar um logit
 
 Nada foi cortado nem transformado. O peso acima é uma indicação: a influência real também depende de y, que não foi olhado.
 
-- **Primeira janela dos emergentes (t <= 1986):** é a mais concentrada. Cinco observações somam 28% da soma de quadrados, e a Nicarágua, com 16 observações, 24%. O crédito/PIB do país vai de 25,9% (1978) a 48,0% (1979) e de 55,2% (1982) a 28,0% (1983): saltos abaixo do limiar de 30 p.p., por isso fora da lista da Fase 1 e sem causa registrada. O crédito em moeda local do FMI mostra os mesmos movimentos (+80% em 1979 e −41% em 1983). Esses pontos estão em todas as janelas de treino dos modelos B e C e pesam mais nas primeiras.
+- **Primeira janela dos emergentes (t <= 1986):** é a mais concentrada. Cinco observações somam 28% da soma de quadrados, e a Nicarágua, com 16 observações, 24%. O crédito/PIB do país vai de 25,9% (1978) a 48,0% (1979) e de 55,2% (1982) a 28,0% (1983): saltos abaixo do limiar de 30 p.p., por isso fora da lista da Fase 1 e sem causa registrada. O crédito em moeda local do FMI mostra os mesmos movimentos (+80% em 1979 e −41% em 1983). Esses pontos estão em todas as janelas de treino dos modelos B e C e pesam mais nas primeiras. Os quatro da Nicarágua saem na robustez da D41.
 - **Chipre:** 15 observações somam 17% da soma de quadrados da amostra inteira. O FMI confirma os movimentos de 2008 e 2018, e os demais anos não foram investigados. Os valores de 2016 em diante só entram no treino a partir de T = 2018.
-- **Quebras da D34:** Nova Zelândia 1988-1989, Coreia 2002 e Malásia 1992-1993 estão entre os 25 maiores e saem só na robustez. **Kuwait 1991** também é extremo e não está na D34.
+- **Quebras da D34 e da D39:** Nova Zelândia 1988-1989, Coreia 2002 e Malásia 1992-1993 estão entre os 25 maiores e saem só na robustez. **Kuwait 1991** também é extremo e não está na lista.
 - **Avançadas (treino do modelo A):** Suíça 1922 e 1937 e Alemanha 1920 são os maiores até 1986. Irlanda e Espanha 2005-2007 e Irlanda 2014-2016 só entram depois.
 """
 
@@ -480,7 +484,7 @@ Para cada corte t, muda-se tudo o que é posterior a t e recalculam-se variável
 {_md(vaz)}
 
 - A máscara em t usa datas de crise até t+2 (limítrofe na janela), como o próprio y. Nenhum outro dado posterior a t entra.
-- A classe de renda é fixa por país e não foi alterada no teste. Nas 613 observações anteriores à primeira classificação do país (610 antes de 1987 e três da Sérvia: 1999, 2004 e 2005) ela é informação posterior, como registra `amostra.md`.
+- A classe de renda é fixa por país e não foi alterada no teste. Nas 612 observações anteriores à primeira classificação do país (609 antes de 1987 e três da Sérvia: 1999, 2004 e 2005) ela é informação posterior, como registra `amostra.md`.
 - O teste cobre o código, não a fonte: não detecta séries revisadas nem valores que já embutem dados futuros.
 - Nas avançadas, a mesma verificação está em `reports/fase2_variaveis.md`, da v1.
 
@@ -519,7 +523,7 @@ As mais distantes da média de cada painel. "Não investigada" quer dizer que os
 {_md(_extremos(av86, "A", 12))}
 
 {LEITURA}
-## Pendências que afetam esses pontos
+## Casos decididos em D37 a D41
 
 {_pendencias(em)}
 
@@ -542,7 +546,7 @@ As mais distantes da média de cada painel. "Não investigada" quer dizer que os
 
 
 def _pendencias(em: pd.DataFrame) -> str:
-    """Valores e posicao das observacoes citadas em Q17 a Q19."""
+    """Valores e posicao das observacoes citadas em D37 a D41."""
     x = em["d2_credito"]
     posto = (x - x.mean()).abs().rank(ascending=False, method="first").astype(int)
 
@@ -551,11 +555,12 @@ def _pendencias(em: pd.DataFrame) -> str:
         return "; ".join(f"{iso} {t}: {x[i]:+.3f} ({posto[i]}ª)" for i, t in q["year"].items()) or "fora da amostra"
 
     return "\n".join([
-        "Valor de `d2_credito` e, entre parênteses, a posição por distância da média na amostra inteira. Todas continuam na amostra.", "",
-        f"- **Q17, El Salvador** (PIB e crédito em dólar): {lista('SLV', [1986, 1987])}. A de 1986 está na primeira janela de treino.",
-        f"- **Q18, Kuwait** (depois da quebra de 2020): {lista('KWT', [2022, 2023])}.",
-        f"- **Q19, outras quebras:** {lista('KGZ', [2007, 2008])}; {lista('JOR', [2008, 2009])}; "
-        f"{lista('TJK', [2006, 2007])}."])
+        "Valor de `d2_credito` e, entre parênteses, a posição por distância da média na amostra inteira. As mantidas continuam no caso base.", "",
+        f"- **D37, El Salvador** em t = 1986 e 1987 (PIB e crédito em dólar): {lista('SLV', [1986, 1987])}.",
+        f"- **D38, Kuwait** (depois da quebra de 2020; mantido): {lista('KWT', [2022, 2023])}.",
+        f"- **D39, só na robustez sem quebras:** {lista('KGZ', [2007, 2008])}; {lista('JOR', [2008, 2009])}; "
+        f"{lista('TJK', [2006, 2007])}.",
+        f"- **D41, só na robustez sem esses anos:** {lista('NIC', [1979, 1980, 1983, 1984])}."])
 
 
 if __name__ == "__main__":

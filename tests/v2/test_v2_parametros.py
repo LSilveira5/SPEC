@@ -1,6 +1,6 @@
 """Repasse de parametros e configuracao do painel real. Sem a base real.
 
-Valores esperados de SPEC_v2 secao 4 e de DECISIONS.md (D26 a D34).
+Valores esperados de SPEC_v2 secao 4 e de DECISIONS.md (D26 a D41).
 """
 
 import types
@@ -98,8 +98,8 @@ def test_avancadas_repassam_h_e_post(fv2, h, post, aaa, positivos, ultimo):
 # ---------------------------------------------------------------- configuracao do painel real
 
 D34 = {"KOR": (2001,), "MYS": (1990, 1992), "NZL": (1988,), "HUN": (1987,), "ZAF": (2002,),
-       "TTO": (2001,), "POL": (2002, 2004), "TJK": (2004,)}                       # anos da quebra
-ISOS = ["AAA", "IRN", "ZWE", "ECU", "KWT", "SYR", "USA", *D34]
+       "TTO": (2001,), "POL": (2002, 2004), "TJK": (2004, 2006), "KGZ": (2007,), "JOR": (2008,)}  # D34 e D39
+ISOS = ["AAA", "IRN", "ZWE", "ECU", "KWT", "SYR", "USA", "SLV", "NIC", *D34]
 # Sem crises e com inflacao baixa em 1960-2025: t de 1969 (janela coberta) a 2023.
 TUDO = faixa(1969, 2023)
 
@@ -110,7 +110,8 @@ def esperado_base():
     e["IRN"] = set()                              # D31
     e["ZWE"] -= set(faixa(1960, 2005))            # D32
     e["ECU"] -= set(faixa(1988, 1995))            # D32
-    e["KWT"] -= {2020, 2021}                      # D33
+    e["KWT"] -= {2020, 2021}                      # D33; 2022 e 2023 ficam (D38)
+    e["SLV"] -= {1986, 1987}                      # D37
     return e
 
 
@@ -125,7 +126,7 @@ def confere_amostra(p, esperado):
 
 
 def test_painel_real_caso_base(fv2):
-    """D31 a D33 e paises da JST saem; as quebras da D34 ficam; a Siria fica."""
+    """D31 a D33, D37 e paises da JST saem; quebras (D34, D39), Siria e Nicaragua (D41) ficam."""
     confere_amostra(fv2.painel_emergentes(dados_ficticios(fv2)), esperado_base())
 
 
@@ -140,6 +141,7 @@ def test_painel_real_sem_quebras_d34(fv2):
 @pytest.mark.parametrize("opcao, iso, anos_", [
     ({"manter_zimbabue": True}, "ZWE", TUDO),             # D32
     ({"sem_siria": True}, "SYR", []),                     # D30
+    ({"sem_nicaragua": True}, "NIC", sorted(set(TUDO) - {1979, 1980, 1983, 1984})),  # D41
 ])
 def test_painel_real_robustezes(fv2, opcao, iso, anos_):
     e = esperado_base()
@@ -216,3 +218,24 @@ def test_dados_reais_aplicam_a_correcao_da_siria_e_os_paises_da_jst(fv2, monkeyp
         d2 = p.loc[p.iso == iso, "d2_credito"]
         assert len(d2) == len(TUDO)
         np.testing.assert_allclose(d2, 0.10, rtol=0, atol=1e-9, err_msg=iso)
+
+
+# ---------------------------------------------------------------- cenarios de load.py
+
+@pytest.mark.parametrize("cenario, mudanca", [
+    ("base", {}),
+    ("r_sem_quebras", {iso: {t for a in q for t in (a, a + 1)} for iso, q in D34.items()}),      # D34 e D39
+    ("r_sem_nicaragua", {"NIC": {1979, 1980, 1983, 1984}}),                                      # D41
+])
+def test_load_exclui_os_mesmos_anos(fv2, cenario, mudanca):
+    L = fv2.carregar_load_v2()
+    cfg = {**L.CASO_BASE, **{c[0]: c[3] for c in L.CENARIOS}[cenario]}
+    obtido = {}
+    for iso, a, b, *_ in L.exclusoes(cfg):
+        obtido.setdefault(iso, set()).update(range(a, b + 1))
+    esperado = {iso: set(TUDO) - s for iso, s in esperado_base().items() if iso != "USA"}
+    for iso, s in mudanca.items():
+        esperado[iso] |= s
+    for iso, s in esperado.items():
+        assert obtido.pop(iso, set()) & set(TUDO) == s, iso
+    assert not obtido

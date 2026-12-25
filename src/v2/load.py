@@ -3,7 +3,7 @@
 Uso (na raiz do projeto):  .venv/Scripts/python src/v2/load.py
 
 Nao treina modelos, nao calcula correlacao e nao compara variaveis com crises. Nada e
-interpolado, preenchido ou corrigido. As contagens seguem SPEC_v2.md, secoes 3, 4 e 9.1;
+interpolado ou preenchido; a unica correcao e a unidade da Siria (D30). As contagens seguem SPEC_v2.md, secoes 3, 4 e 9.1;
 onde a spec deixa o ponto em aberto, o caso base e a opcao CASO_BASE e as demais sao
 mostradas em reports/v2/amostra_alternativas.csv.
 """
@@ -65,25 +65,29 @@ PAG_T1 = 9                    # pagina do PDF da Tabela 1
 FATOR_SIRIA = 100
 NOTA_SIRIA = r"redenominated its currency at a rate of 100 old Syrian pounds to one new Syrian pound"
 
-# D31-D33: observacoes excluidas por problema documentado na fonte: (iso, t inicial, t final, decisao, motivo)
+# D31-D33 e D37: observacoes excluidas por problema documentado na fonte: (iso, t inicial, t final, decisao, motivo)
 EXCLUSOES_FONTE = [
     ("IRN", ANO_PAINEL[0], ANO_PAINEL[1], "D31",
      "ano fiscal termina em março: o ano t inclui meses de t+1 (regra inviolável 1)"),
     ("ZWE", ANO_PAINEL[0], 2005, "D32", "PIB convertido por câmbio: o deflator não mede a inflação local"),
     ("ECU", 1988, 1995, "D32", "PIB convertido por câmbio: o deflator não mede a inflação local"),
     ("KWT", 2020, 2021, "D33", "crédito cai 95% em 2020 na própria fonte; a janela de dois anos cruza a quebra"),
+    ("SLV", 1986, 1987, "D37", "PIB e crédito em dólar: a desvalorização de 1986 distorce a variação"),
 ]
-# D34: quebras de serie conhecidas (ano da quebra); saem so como robustez, em t = ano e ano+1
+# D34 e D39: quebras de serie conhecidas (ano da quebra; TJK 2006 = recuperacao); saem so como robustez, em t = ano e ano+1
 QUEBRAS = {"KOR": (2001,), "MYS": (1990, 1992), "NZL": (1988,), "HUN": (1987,), "ZAF": (2002,),
-           "TTO": (2001,), "POL": (2002, 2004), "TJK": (2004,)}
+           "TTO": (2001,), "POL": (2002, 2004), "TJK": (2004, 2006), "KGZ": (2007,), "JOR": (2008,)}
+# D41: saltos do credito em 1979 e 1983 sem causa conhecida; saem so como robustez
+NICARAGUA = (1979, 1980, 1983, 1984)
 
 CASO_BASE = dict(pop="t", renda="primeira", defl_ausente="sai", lim_gatilho=True,
                  lim_crise=False, inflacao=40.0, datas="A1", armenia_lim=False, sem_alta=False,
-                 excl_fonte=True, manter_zwe=False, sem_siria=False, sem_quebras=False)
+                 excl_fonte=True, manter_zwe=False, sem_siria=False, sem_quebras=False,
+                 sem_nicaragua=False)
 
 # (nome, grupo, descricao, mudancas em relacao ao caso base)
 CENARIOS = [
-    ("base", "base", "caso base: D26 a D36", {}),
+    ("base", "base", "caso base: D26 a D41", {}),
     ("a_pop_primeiro", "alternativa a D26", "populacao no primeiro ano disponivel (1960)", {"pop": "primeiro"}),
     ("a_pop_ultimo", "alternativa a D26", "populacao no ultimo ano disponivel (2025)", {"pop": "ultimo"}),
     ("b_renda_fy89", "alternativa a D27", "so a primeira classificacao publicada (FY89, dados de 1987)", {"renda": "fy89"}),
@@ -96,8 +100,9 @@ CENARIOS = [
     ("x_sem_alta_renda", "informativo (nao esta na spec)", "exclui tambem alta renda na primeira classificacao", {"sem_alta": True}),
     ("r_sem_siria", "robustez D30", "exclui a Siria", {"sem_siria": True}),
     ("r_mantem_zimbabue", "robustez D32", "mantem o Zimbabue com t ate 2005", {"manter_zwe": True}),
-    ("r_sem_quebras", "robustez D34", "retira as quebras de serie conhecidas (t = ano e ano+1)", {"sem_quebras": True}),
-    ("x_sem_exclusoes_fonte", "sensibilidade D31-D33", "sem nenhuma das exclusoes por problema na fonte",
+    ("r_sem_quebras", "robustez D34 e D39", "retira as quebras de serie conhecidas (t = ano e ano+1)", {"sem_quebras": True}),
+    ("r_sem_nicaragua", "robustez D41", "retira a Nicaragua em t = 1979, 1980, 1983 e 1984", {"sem_nicaragua": True}),
+    ("x_sem_exclusoes_fonte", "sensibilidade D31-D33 e D37", "sem nenhuma das exclusoes por problema na fonte",
      {"excl_fonte": False}),
 ]
 
@@ -112,7 +117,7 @@ ETAPAS = [
     ("E7", "deflator presente em t, t-1, t-2"),
     ("E8", "deflator ate o limite em t, t-1, t-2"),
     ("E9", "credito/PIB em t e em t-2"),
-    ("E10", "sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)"),
+    ("E10", "sem problema documentado na fonte (D31-D33 e D37; nos cenarios de robustez, tambem D30, D34 ou D41)"),
 ]
 
 # nome na Tabela A1 -> ISO3 (codigo do Banco Mundial)
@@ -392,8 +397,10 @@ def exclusoes(cfg: dict) -> list:
     if cfg["sem_siria"]:
         itens.append(("SYR", ANO_PAINEL[0], ANO_PAINEL[1], "D30", "robustez: Siria excluida"))
     if cfg["sem_quebras"]:
-        itens += [(iso, a, a + 1, "D34", f"robustez: quebra de serie em {a}")
+        itens += [(iso, a, a + 1, "D34/D39", f"robustez: quebra de serie em {a}")
                   for iso, anos in QUEBRAS.items() for a in anos]
+    if cfg["sem_nicaragua"]:
+        itens += [("NIC", t, t, "D41", "robustez: salto do credito sem causa conhecida") for t in NICARAGUA]
     return itens
 
 

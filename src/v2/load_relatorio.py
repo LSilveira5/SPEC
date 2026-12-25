@@ -310,10 +310,10 @@ ETAPAS_PT = {
     "E4": "janela t+1..t+2 dentro de 1970-2025 e t <= 2023", "E5": "sem ano de início e quatro seguintes",
     "E6": "janela sem crise limítrofe", "E7": "deflator presente em t, t-1, t-2",
     "E8": "deflator até o limite em t, t-1, t-2", "E9": "crédito/PIB em t e em t-2",
-    "E10": "sem problema documentado na fonte (D31-D33)"}
+    "E10": "sem problema documentado na fonte (D31-D33 e D37)"}
 
 CENARIOS_PT = {
-    "base": "caso base: D26 a D36", "a_pop_primeiro": "população no primeiro ano disponível (1960)",
+    "base": "caso base: D26 a D41", "a_pop_primeiro": "população no primeiro ano disponível (1960)",
     "a_pop_ultimo": "população no último ano disponível (2025)",
     "b_renda_fy89": "só a primeira classificação publicada (FY89, dados de 1987)",
     "c_defl_fica": "deflator ausente em algum dos 3 anos: observação fica",
@@ -324,8 +324,9 @@ CENARIOS_PT = {
     "x_sem_alta_renda": "exclui também alta renda na primeira classificação",
     "r_sem_siria": "Síria excluída (robustez D30)",
     "r_mantem_zimbabue": "Zimbábue com t até 2005 mantido (robustez D32)",
-    "r_sem_quebras": "sem as quebras de série conhecidas, t = ano e ano+1 (robustez D34)",
-    "x_sem_exclusoes_fonte": "sem nenhuma das exclusões por problema na fonte (D31-D33)"}
+    "r_sem_quebras": "sem as quebras de série conhecidas, t = ano e ano+1 (robustez D34 e D39)",
+    "r_sem_nicaragua": "Nicarágua sem t = 1979, 1980, 1983 e 1984 (robustez D41)",
+    "x_sem_exclusoes_fonte": "sem nenhuma das exclusões por problema na fonte (D31-D33 e D37)"}
 
 
 def num(v, casas: int = 3) -> str:
@@ -426,17 +427,18 @@ def md_amostra(L, d, extra) -> str:
         f"todos os filtros. Exigir as duas daria {int((aval.n_obs_pre_crise == 2).sum())} crises.", "",
         f"### Combinações das alternativas a D26-D28 ({len(comb)} = 3 x 2 x 2 x 2)", "", tabela(tc), "",
         "Letras: (a) população (D26), (b) renda (D27), (c) deflator ausente e (d) gatilho da limítrofe (D28). Todas "
-        "as combinações, com obs., y=1 e países, em `amostra_combinacoes.csv`; as exclusões D30-D33 valem em todas.", "",
+        "as combinações, com obs., y=1 e países, em `amostra_combinacoes.csv`; a correção D30 e as exclusões D31-D33 e D37 valem em todas.", "",
         "## Filtros, na ordem (caso base)", "", tabela(f), "",
         "Em E0 a E3 o alvo só existe onde a janela é observável; 'crises' conta as sistêmicas com alguma observação "
         "pré-crise ainda presente. Todos os cenários em `amostra_filtros.csv`; por país em `amostra_por_pais.csv`.", "",
         "## Decisões e robustezes", "",
-        "O caso base segue as decisões D26 a D36 de `DECISIONS.md`, aprovadas pelo Luciano antes de qualquer modelo "
+        "O caso base segue as decisões D26 a D41 de `DECISIONS.md`, aprovadas pelo Luciano antes de qualquer modelo "
         "da v2: população em t (D26); primeira classificação de renda de cada país (D27); deflator ausente exclui e a "
         "limítrofe dispara a exclusão do ano de início e dos quatro seguintes (D28); portão pela seção 4 (D29); Síria "
         "dividida por 100 (D30); Irã, Zimbábue até 2005, Equador 1988-1995 e Kuwait 2020-2021 excluídos (D31-D33); "
-        "quebras de série mantidas (D34); Angola, Gana e República do Congo pela Tabela A1 (D35); texto da spec sobre "
-        "o BIS corrigido (D36).", "",
+        "quebras de série mantidas (D34 e D39); Angola, Gana e República do Congo pela Tabela A1 (D35); texto da spec sobre "
+        "o BIS corrigido (D36); El Salvador excluído em t = 1986 e 1987 (D37); Kuwait 2022-2023 mantido (D38); "
+        "seção 4 da spec atualizada (D40); Nicarágua mantida, com robustez (D41).", "",
         "D28 vai além da letra da spec, que só manda sair a observação com deflator acima de 40% e a observação cuja "
         "janela contém crise limítrofe. A leitura literal das duas partes juntas dá "
         f"**{quad(literal)}** (obs./y=1/crises/países com crise).", "",
@@ -491,7 +493,7 @@ def md_amostra(L, d, extra) -> str:
         f"valor da fonte e {num(p.d2_credito[final_mask].std())} com a correção. Robustez sem a Síria "
         f"(`r_sem_siria`): {quad(sem_syr)}. O fator vale para o arquivo com o hash fixado; o script para se o hash "
         "ou a nota do país mudarem.", "",
-        "## Exclusões por problema documentado na fonte (D31-D33)", "",
+        "## Exclusões por problema documentado na fonte (D31-D33 e D37)", "",
         "Última etapa dos filtros (E10). Perdas contadas sobre a amostra que chega a ela:", "", tabela(ex), "",
         f"Total: {int(base.iloc[-1].obs_removidas)} observações e {int(base.iloc[-1].crises_perdidas)} crise(s). "
         "Robustezes: `r_mantem_zimbabue` e `x_sem_exclusoes_fonte`. Segundo `investigacao_fmi.md` (contado na "
@@ -569,13 +571,14 @@ def md_amostra(L, d, extra) -> str:
         tabela(pd.DataFrame({"país": am_t.pais, "ano": am_t.ano, "salto (p.p.)": am_t.salto_pp.round(1),
                              "t atingidos": am_t.obs_amostra_atingidas,
                              "leitura": am_t.leitura_investigacao_fmi})), "",
-        f"**Quebras de série abaixo ou acima de {SALTO_PP:.0f} p.p. (D34):** {quebras} quebras em {len(L.QUEBRAS)} "
+        f"**Quebras de série abaixo ou acima de {SALTO_PP:.0f} p.p. (D34 e D39):** {quebras} anos em {len(L.QUEBRAS)} "
         "países ficam no caso base e saem só em `r_sem_quebras`: "
         + "; ".join(f"{nomes[i]} {', '.join(map(str, v_))}" for i, v_ in L.QUEBRAS.items())
         + ". Abaixo do limiar, o FMI mostra: na Malásia 1990 e na África do Sul 2002, queda dentro da própria série, "
         "que o BIS não mostra; na Hungria 1987, crédito que passa do banco central para os bancos comerciais; em "
         "Trinidad e Tobago 2001, troca de série; na Polônia 2002 e 2004 e no Tajiquistão 2004, série nova que cai e "
-        "volta sem a antiga acompanhar. A busca de quebras não foi exaustiva.", "",
+        "volta sem a antiga acompanhar (2006 é a recuperação do Tajiquistão). Quirguistão 2007 e Jordânia 2008 são quebras "
+        "possíveis. A busca de quebras não foi exaustiva.", "",
         "Casos que pedem atenção:", "",
         f"- **Kuwait 1991:** 1990 está ausente, então a lista de saltos (ano contra ano anterior) não o vê: "
         f"{v('KWT', 1989)} em 1989, {v('KWT', 1991)} em 1991. A variação entra em d2 de t=1991.",

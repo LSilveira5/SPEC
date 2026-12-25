@@ -35,7 +35,7 @@ PHL,Philippines,1983,2,1981 1982,
 PHL,Philippines,1997,2,1995 1996,
 PRY,Paraguay,1995,2,1993 1994,
 SEN,Senegal,1988,2,1986 1987,
-SLV,El Salvador,1989,2,1987 1988,
+SLV,El Salvador,1989,1,1988,t=1987: PIB e crédito em dólar: a desvalorização de 1986 distorce a variação (D37) [E10]
 SVN,Slovenia,2008,2,2006 2007,
 THA,Thailand,1983,2,1981 1982,
 THA,Thailand,1997,2,1995 1996,

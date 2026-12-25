@@ -691,10 +691,10 @@ SLE,Sierra Leone,credito,0,1960,2025,66,0,,L,1987,0
 SLE,Sierra Leone,deflator,0,1961,2025,65,0,,L,1987,0
 SLE,Sierra Leone,populacao,0,1960,2025,66,0,,L,1987,0
 SLE,Sierra Leone,d2_credito,0,1962,2025,64,0,,L,1987,0
-SLV,El Salvador,credito,0,1965,2025,61,0,,LM,1987,50
-SLV,El Salvador,deflator,0,1966,2025,60,0,,LM,1987,50
-SLV,El Salvador,populacao,0,1960,2025,66,0,,LM,1987,50
-SLV,El Salvador,d2_credito,0,1967,2025,59,0,,LM,1987,50
+SLV,El Salvador,credito,0,1965,2025,61,0,,LM,1987,48
+SLV,El Salvador,deflator,0,1966,2025,60,0,,LM,1987,48
+SLV,El Salvador,populacao,0,1960,2025,66,0,,LM,1987,48
+SLV,El Salvador,d2_credito,0,1967,2025,59,0,,LM,1987,48
 SMR,San Marino,credito,0,,,0,0,,H,1991,0
 SMR,San Marino,deflator,0,1998,2023,26,0,,H,1991,0
 SMR,San Marino,populacao,0,1960,2025,66,0,,H,1991,0

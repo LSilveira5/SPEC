@@ -69,7 +69,7 @@ O portão da seção 4 passa em todos. As 19 observações das quebras são toda
 ## 5. Correções depois da auditoria (2026-12-24)
 
 - **Chipre:** a primeira versão dizia que o FMI não tinha a série depois de 2007. Estava errado: o script só procurava a unidade de moeda local, e Chipre está em euros.
-- **El Salvador, até 2000:** mesmo problema de moeda do Equador, achado pelo auditor. PIB e crédito estão em dólar, embora a moeda fosse o colón. Em 1986 o câmbio de fim de ano foi de 2,5 para 5,0: o crédito sobe 24% em colones e cai 38% no Banco Mundial. Atinge `t` = 1986 (y=0) e 1987 (y=1). Continua na amostra, pendente de decisão (Q17).
+- **El Salvador, até 2000:** mesmo problema de moeda do Equador, achado pelo auditor. PIB e crédito estão em dólar, embora a moeda fosse o colón. Em 1986 o câmbio de fim de ano foi de 2,5 para 5,0: o crédito sobe 24% em colones e cai 38% no Banco Mundial. Atinge `t` = 1986 (y=0) e 1987 (y=1). Decisão: `t` = 1986 e 1987 saem (D37).
 - **Inflação ao consumidor acima de 40% com deflator abaixo:** além do Equador, há 13 observações em Bolívia, República Dominicana, Mongólia, Sérvia, Sudão do Sul, Síria, Venezuela e Iêmen (1994, y=1). Seguem na amostra, porque a regra da spec usa o deflator. A primeira versão as omitia.
-- **Outras quebras:** Quirguistão 2007 e Jordânia 2008, todas com y=0 (Q19).
+- **Outras quebras:** Quirguistão 2007 e Jordânia 2008, todas com y=0. Entram só na robustez sem quebras (D39).
 - A comparação da seção 2 usou primeiro o crédito total, e não o bancário. O auditor a refez com o indicador da spec, e as leituras se mantêm, exceto a de Chipre.
