@@ -61,22 +61,44 @@ PORTAO = (30, 15)             # crises avaliaveis, paises com crise avaliavel
 PAG_A1 = range(27, 32)        # paginas do PDF (1 = capa) da Tabela A1
 PAG_T1 = 9                    # pagina do PDF da Tabela 1
 
+# D30: o PIB do WDI da Siria esta na libra nova (100 antigas = 1 nova) e o credito, na antiga.
+FATOR_SIRIA = 100
+NOTA_SIRIA = r"redenominated its currency at a rate of 100 old Syrian pounds to one new Syrian pound"
+
+# D31-D33: observacoes excluidas por problema documentado na fonte: (iso, t inicial, t final, decisao, motivo)
+EXCLUSOES_FONTE = [
+    ("IRN", ANO_PAINEL[0], ANO_PAINEL[1], "D31",
+     "ano fiscal termina em março: o ano t inclui meses de t+1 (regra inviolável 1)"),
+    ("ZWE", ANO_PAINEL[0], 2005, "D32", "PIB convertido por câmbio: o deflator não mede a inflação local"),
+    ("ECU", 1988, 1995, "D32", "PIB convertido por câmbio: o deflator não mede a inflação local"),
+    ("KWT", 2020, 2021, "D33", "crédito cai 95% em 2020 na própria fonte; a janela de dois anos cruza a quebra"),
+]
+# D34: quebras de serie conhecidas (ano da quebra); saem so como robustez, em t = ano e ano+1
+QUEBRAS = {"KOR": (2001,), "MYS": (1990, 1992), "NZL": (1988,), "HUN": (1987,), "ZAF": (2002,),
+           "TTO": (2001,), "POL": (2002, 2004), "TJK": (2004,)}
+
 CASO_BASE = dict(pop="t", renda="primeira", defl_ausente="sai", lim_gatilho=True,
-                 lim_crise=False, inflacao=40.0, datas="A1", armenia_lim=False, sem_alta=False)
+                 lim_crise=False, inflacao=40.0, datas="A1", armenia_lim=False, sem_alta=False,
+                 excl_fonte=True, manter_zwe=False, sem_siria=False, sem_quebras=False)
 
 # (nome, grupo, descricao, mudancas em relacao ao caso base)
 CENARIOS = [
-    ("base", "base", "caso base: opcoes (*)", {}),
-    ("a_pop_primeiro", "em aberto a", "populacao no primeiro ano disponivel (1960)", {"pop": "primeiro"}),
-    ("a_pop_ultimo", "em aberto a", "populacao no ultimo ano disponivel (2025)", {"pop": "ultimo"}),
-    ("b_renda_fy89", "em aberto b", "so a primeira classificacao publicada (FY89, dados de 1987)", {"renda": "fy89"}),
-    ("c_defl_fica", "em aberto c", "deflator ausente em algum dos 3 anos: observacao fica", {"defl_ausente": "fica"}),
-    ("d_lim_sem_gatilho", "em aberto d", "limitrofe nao dispara exclusao do inicio e 4 anos", {"lim_gatilho": False}),
+    ("base", "base", "caso base: D26 a D36", {}),
+    ("a_pop_primeiro", "alternativa a D26", "populacao no primeiro ano disponivel (1960)", {"pop": "primeiro"}),
+    ("a_pop_ultimo", "alternativa a D26", "populacao no ultimo ano disponivel (2025)", {"pop": "ultimo"}),
+    ("b_renda_fy89", "alternativa a D27", "so a primeira classificacao publicada (FY89, dados de 1987)", {"renda": "fy89"}),
+    ("c_defl_fica", "alternativa a D28", "deflator ausente em algum dos 3 anos: observacao fica", {"defl_ausente": "fica"}),
+    ("d_lim_sem_gatilho", "alternativa a D28", "limitrofe nao dispara exclusao do inicio e 4 anos", {"lim_gatilho": False}),
     ("r_lim_como_crise", "robustez da spec", "limitrofe contada como crise", {"lim_crise": True}),
     ("r_inflacao_25", "robustez da spec", "limite de inflacao de 25%", {"inflacao": 25.0}),
     ("x_datas_tabela1", "informativo (divergencia no artigo)", "anos da Tabela 1/A2: Angola 2015, Gana 2015, Rep. do Congo 2018", {"datas": "T1"}),
     ("x_armenia_limitrofe", "informativo (duvida de leitura)", "Armenia 1994 ('4/') tratada como limitrofe", {"armenia_lim": True}),
     ("x_sem_alta_renda", "informativo (nao esta na spec)", "exclui tambem alta renda na primeira classificacao", {"sem_alta": True}),
+    ("r_sem_siria", "robustez D30", "exclui a Siria", {"sem_siria": True}),
+    ("r_mantem_zimbabue", "robustez D32", "mantem o Zimbabue com t ate 2005", {"manter_zwe": True}),
+    ("r_sem_quebras", "robustez D34", "retira as quebras de serie conhecidas (t = ano e ano+1)", {"sem_quebras": True}),
+    ("x_sem_exclusoes_fonte", "sensibilidade D31-D33", "sem nenhuma das exclusoes por problema na fonte",
+     {"excl_fonte": False}),
 ]
 
 ETAPAS = [
@@ -90,6 +112,7 @@ ETAPAS = [
     ("E7", "deflator presente em t, t-1, t-2"),
     ("E8", "deflator ate o limite em t, t-1, t-2"),
     ("E9", "credito/PIB em t e em t-2"),
+    ("E10", "sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)"),
 ]
 
 # nome na Tabela A1 -> ISO3 (codigo do Banco Mundial)
@@ -204,6 +227,13 @@ def carregar_wdi() -> dict:
     painel = painel.rename(columns={CREDITO: "credito_pct", DEFLATOR: "deflator", POP: "pop"}).reset_index()
     painel = painel.rename(columns={"Country Code": "iso"}).sort_values(["iso", "year"]).reset_index(drop=True)
     painel.columns.name = None
+
+    # D30: conversao de unidade, valida so para o arquivo com o hash fixado e enquanto a nota existir
+    exigir(sha256(RAW / "WDI_CSV.zip") == FONTES["WDI_CSV.zip"][1], "hash do WDI mudou: rever o fator da Siria (D30)")
+    exigir(re.search(NOTA_SIRIA, str(paises.at["SYR", "Special Notes"])) is not None,
+           "a nota da Siria no WDI nao menciona mais a redenominacao: rever o fator (D30)")
+    painel["credito_pct_fonte"] = painel.credito_pct
+    painel.loc[painel.iso == "SYR", "credito_pct"] /= FATOR_SIRIA
     painel["credito"] = painel.credito_pct / 100          # fracao do PIB
 
     series = ler_zip("WDI_CSV.zip", "WDISeries.csv").set_index("Series Code").loc[CODIGOS]
@@ -354,8 +384,21 @@ def preparar(wdi: dict, renda: dict) -> pd.DataFrame:
     return p
 
 
+def exclusoes(cfg: dict) -> list:
+    """Itens (iso, t inicial, t final, decisao, motivo) retirados na etapa E10 no cenario."""
+    itens = []
+    if cfg["excl_fonte"]:
+        itens += [e for e in EXCLUSOES_FONTE if not (cfg["manter_zwe"] and e[0] == "ZWE")]
+    if cfg["sem_siria"]:
+        itens.append(("SYR", ANO_PAINEL[0], ANO_PAINEL[1], "D30", "robustez: Siria excluida"))
+    if cfg["sem_quebras"]:
+        itens += [(iso, a, a + 1, "D34", f"robustez: quebra de serie em {a}")
+                  for iso, anos in QUEBRAS.items() for a in anos]
+    return itens
+
+
 def filtros(p: pd.DataFrame, jst: list, crises: pd.DataFrame, cfg: dict) -> tuple[list, pd.Series]:
-    """Mascaras cumulativas E0..E9 (na ordem de ETAPAS) e o alvo y."""
+    """Mascaras cumulativas E0..E10 (na ordem de ETAPAS) e o alvo y."""
     sist, lim = datas_do_cenario(crises, cfg)
     antes = {(i, a - k) for i, anos in sist.items() for a in anos for k in (1, 2)}
     janela = p.year.between(DATAS[0] - 1, DATAS[1] - 2)
@@ -386,6 +429,10 @@ def filtros(p: pd.DataFrame, jst: list, crises: pd.DataFrame, cfg: dict) -> tupl
         ~(defl > cfg["inflacao"]).any(axis=1),
         p.d2_credito.notna(),
     ]
+    fora = pd.Series(False, index=p.index)
+    for iso, ini, fim, _, _ in exclusoes(cfg):
+        fora |= (p.iso == iso) & p.year.between(ini, fim)
+    passos.append(~fora)
     mascaras, m = [], pd.Series(True, index=p.index)
     for passo in passos:
         m = m & passo
@@ -503,8 +550,12 @@ def razao(etapa: str, lin, iso: str, t: int, cfg: dict, sist: dict, lim: dict) -
         return "deflator acima do limite: " + ", ".join(
             f"{t - k}={lin[c]:.1f}%" for k, c in enumerate(["deflator", "deflator_1", "deflator_2"])
             if lin[c] > cfg["inflacao"])
-    return "credito ausente em " + ",".join(
-        str(a) for a, c in [(t, "credito"), (t - 2, "credito_2")] if pd.isna(lin[c]))
+    if etapa == "E9":
+        return "credito ausente em " + ",".join(
+            str(a) for a, c in [(t, "credito"), (t - 2, "credito_2")] if pd.isna(lin[c]))
+    exigir(etapa == "E10", f"etapa sem motivo definido: {etapa}")
+    return "; ".join(f"{motivo} ({dec})" for i, ini, fim, dec, motivo in exclusoes(cfg)
+                     if i == iso and ini <= t <= fim)
 
 
 def crises_perdidas(p, jst, crises, nomes: pd.Series) -> tuple[pd.DataFrame, pd.DataFrame]:

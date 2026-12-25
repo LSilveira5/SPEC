@@ -14,7 +14,7 @@ Continuação de `SPEC.md` (v1), que fica congelada na tag `v1.0`. O que não es
 
 O Brasil é a motivação, mas não serve de validação. Conferido em 2026-12-24:
 
-- A série de crédito bancário do BIS começa em 1993, e Laeven e Valencia datam uma crise em 1994. Não há dois anos de histórico antes dela.
+- A série de crédito bancário do BIS começa no 4º trimestre de 1993 em moeda local e no 1º de 1996 em % do PIB, e Laeven e Valencia datam uma crise em 1994. Não há dois anos de histórico antes dela.
 - A série do Banco Mundial começa em 1960, mas mostra crédito bancário de 133% do PIB em 1993. É quase certamente distorção de hiperinflação: estoque a preços de dezembro sobre PIB a preços médios do ano.
 
 Pela regra da seção 4, os anos de inflação alta saem. A expectativa é que **nenhuma crise brasileira seja avaliável**. A probabilidade para o Brasil será extrapolação de outros países e deve ser apresentada assim.

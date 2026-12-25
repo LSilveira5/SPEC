@@ -9,6 +9,7 @@ ABW,Aruba,E6,janela sem crise limitrofe,0,0,0
 ABW,Aruba,E7,"deflator presente em t, t-1, t-2",0,0,0
 ABW,Aruba,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 ABW,Aruba,E9,credito/PIB em t e em t-2,0,0,0
+ABW,Aruba,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 AFG,Afghanistan,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 AFG,Afghanistan,E1,fora dos 18 paises da JST,66,0,0
 AFG,Afghanistan,E2,populacao de ao menos 1 milhao,66,0,0
@@ -19,6 +20,7 @@ AFG,Afghanistan,E6,janela sem crise limitrofe,0,0,0
 AFG,Afghanistan,E7,"deflator presente em t, t-1, t-2",0,0,0
 AFG,Afghanistan,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 AFG,Afghanistan,E9,credito/PIB em t e em t-2,0,0,0
+AFG,Afghanistan,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 AGO,Angola,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 AGO,Angola,E1,fora dos 18 paises da JST,66,2,1
 AGO,Angola,E2,populacao de ao menos 1 milhao,66,2,1
@@ -29,6 +31,7 @@ AGO,Angola,E6,janela sem crise limitrofe,50,2,1
 AGO,Angola,E7,"deflator presente em t, t-1, t-2",36,2,1
 AGO,Angola,E8,"deflator ate o limite em t, t-1, t-2",19,2,1
 AGO,Angola,E9,credito/PIB em t e em t-2,11,2,1
+AGO,Angola,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",11,2,1
 ALB,Albania,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 ALB,Albania,E1,fora dos 18 paises da JST,66,2,1
 ALB,Albania,E2,populacao de ao menos 1 milhao,66,2,1
@@ -39,6 +42,7 @@ ALB,Albania,E6,janela sem crise limitrofe,50,2,1
 ALB,Albania,E7,"deflator presente em t, t-1, t-2",36,2,1
 ALB,Albania,E8,"deflator ate o limite em t, t-1, t-2",34,0,0
 ALB,Albania,E9,credito/PIB em t e em t-2,25,0,0
+ALB,Albania,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",25,0,0
 AND,Andorra,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 AND,Andorra,E1,fora dos 18 paises da JST,66,0,0
 AND,Andorra,E2,populacao de ao menos 1 milhao,0,0,0
@@ -49,6 +53,7 @@ AND,Andorra,E6,janela sem crise limitrofe,0,0,0
 AND,Andorra,E7,"deflator presente em t, t-1, t-2",0,0,0
 AND,Andorra,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 AND,Andorra,E9,credito/PIB em t e em t-2,0,0,0
+AND,Andorra,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 ARE,United Arab Emirates,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 ARE,United Arab Emirates,E1,fora dos 18 paises da JST,66,0,0
 ARE,United Arab Emirates,E2,populacao de ao menos 1 milhao,46,0,0
@@ -59,6 +64,7 @@ ARE,United Arab Emirates,E6,janela sem crise limitrofe,44,0,0
 ARE,United Arab Emirates,E7,"deflator presente em t, t-1, t-2",44,0,0
 ARE,United Arab Emirates,E8,"deflator ate o limite em t, t-1, t-2",44,0,0
 ARE,United Arab Emirates,E9,credito/PIB em t e em t-2,44,0,0
+ARE,United Arab Emirates,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",44,0,0
 ARG,Argentina,E0,"painel: economias do WDI, t 1960-2025",66,6,3
 ARG,Argentina,E1,fora dos 18 paises da JST,66,6,3
 ARG,Argentina,E2,populacao de ao menos 1 milhao,66,6,3
@@ -69,6 +75,7 @@ ARG,Argentina,E6,janela sem crise limitrofe,34,5,3
 ARG,Argentina,E7,"deflator presente em t, t-1, t-2",34,5,3
 ARG,Argentina,E8,"deflator ate o limite em t, t-1, t-2",12,1,1
 ARG,Argentina,E9,credito/PIB em t e em t-2,12,1,1
+ARG,Argentina,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",12,1,1
 ARM,Armenia,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 ARM,Armenia,E1,fora dos 18 paises da JST,66,2,1
 ARM,Armenia,E2,populacao de ao menos 1 milhao,66,2,1
@@ -79,6 +86,7 @@ ARM,Armenia,E6,janela sem crise limitrofe,50,2,1
 ARM,Armenia,E7,"deflator presente em t, t-1, t-2",26,1,1
 ARM,Armenia,E8,"deflator ate o limite em t, t-1, t-2",25,0,0
 ARM,Armenia,E9,credito/PIB em t e em t-2,25,0,0
+ARM,Armenia,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",25,0,0
 ASM,American Samoa,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 ASM,American Samoa,E1,fora dos 18 paises da JST,66,0,0
 ASM,American Samoa,E2,populacao de ao menos 1 milhao,0,0,0
@@ -89,6 +97,7 @@ ASM,American Samoa,E6,janela sem crise limitrofe,0,0,0
 ASM,American Samoa,E7,"deflator presente em t, t-1, t-2",0,0,0
 ASM,American Samoa,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 ASM,American Samoa,E9,credito/PIB em t e em t-2,0,0,0
+ASM,American Samoa,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 ATG,Antigua and Barbuda,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 ATG,Antigua and Barbuda,E1,fora dos 18 paises da JST,66,0,0
 ATG,Antigua and Barbuda,E2,populacao de ao menos 1 milhao,0,0,0
@@ -99,6 +108,7 @@ ATG,Antigua and Barbuda,E6,janela sem crise limitrofe,0,0,0
 ATG,Antigua and Barbuda,E7,"deflator presente em t, t-1, t-2",0,0,0
 ATG,Antigua and Barbuda,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 ATG,Antigua and Barbuda,E9,credito/PIB em t e em t-2,0,0,0
+ATG,Antigua and Barbuda,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 AUS,Australia,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 AUS,Australia,E1,fora dos 18 paises da JST,0,0,0
 AUS,Australia,E2,populacao de ao menos 1 milhao,0,0,0
@@ -109,6 +119,7 @@ AUS,Australia,E6,janela sem crise limitrofe,0,0,0
 AUS,Australia,E7,"deflator presente em t, t-1, t-2",0,0,0
 AUS,Australia,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 AUS,Australia,E9,credito/PIB em t e em t-2,0,0,0
+AUS,Australia,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 AUT,Austria,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 AUT,Austria,E1,fora dos 18 paises da JST,66,2,1
 AUT,Austria,E2,populacao de ao menos 1 milhao,66,2,1
@@ -119,6 +130,7 @@ AUT,Austria,E6,janela sem crise limitrofe,50,2,1
 AUT,Austria,E7,"deflator presente em t, t-1, t-2",50,2,1
 AUT,Austria,E8,"deflator ate o limite em t, t-1, t-2",50,2,1
 AUT,Austria,E9,credito/PIB em t e em t-2,16,2,1
+AUT,Austria,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",16,2,1
 AZE,Azerbaijan,E0,"painel: economias do WDI, t 1960-2025",66,4,2
 AZE,Azerbaijan,E1,fora dos 18 paises da JST,66,4,2
 AZE,Azerbaijan,E2,populacao de ao menos 1 milhao,66,4,2
@@ -129,6 +141,7 @@ AZE,Azerbaijan,E6,janela sem crise limitrofe,45,4,2
 AZE,Azerbaijan,E7,"deflator presente em t, t-1, t-2",21,4,2
 AZE,Azerbaijan,E8,"deflator ate o limite em t, t-1, t-2",19,2,1
 AZE,Azerbaijan,E9,credito/PIB em t e em t-2,19,2,1
+AZE,Azerbaijan,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",19,2,1
 BDI,Burundi,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 BDI,Burundi,E1,fora dos 18 paises da JST,66,2,1
 BDI,Burundi,E2,populacao de ao menos 1 milhao,66,2,1
@@ -139,6 +152,7 @@ BDI,Burundi,E6,janela sem crise limitrofe,0,0,0
 BDI,Burundi,E7,"deflator presente em t, t-1, t-2",0,0,0
 BDI,Burundi,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 BDI,Burundi,E9,credito/PIB em t e em t-2,0,0,0
+BDI,Burundi,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 BEL,Belgium,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 BEL,Belgium,E1,fora dos 18 paises da JST,0,0,0
 BEL,Belgium,E2,populacao de ao menos 1 milhao,0,0,0
@@ -149,6 +163,7 @@ BEL,Belgium,E6,janela sem crise limitrofe,0,0,0
 BEL,Belgium,E7,"deflator presente em t, t-1, t-2",0,0,0
 BEL,Belgium,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 BEL,Belgium,E9,credito/PIB em t e em t-2,0,0,0
+BEL,Belgium,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 BEN,Benin,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 BEN,Benin,E1,fora dos 18 paises da JST,66,2,1
 BEN,Benin,E2,populacao de ao menos 1 milhao,66,2,1
@@ -159,6 +174,7 @@ BEN,Benin,E6,janela sem crise limitrofe,0,0,0
 BEN,Benin,E7,"deflator presente em t, t-1, t-2",0,0,0
 BEN,Benin,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 BEN,Benin,E9,credito/PIB em t e em t-2,0,0,0
+BEN,Benin,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 BFA,Burkina Faso,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 BFA,Burkina Faso,E1,fora dos 18 paises da JST,66,2,1
 BFA,Burkina Faso,E2,populacao de ao menos 1 milhao,66,2,1
@@ -169,6 +185,7 @@ BFA,Burkina Faso,E6,janela sem crise limitrofe,0,0,0
 BFA,Burkina Faso,E7,"deflator presente em t, t-1, t-2",0,0,0
 BFA,Burkina Faso,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 BFA,Burkina Faso,E9,credito/PIB em t e em t-2,0,0,0
+BFA,Burkina Faso,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 BGD,Bangladesh,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 BGD,Bangladesh,E1,fora dos 18 paises da JST,66,2,1
 BGD,Bangladesh,E2,populacao de ao menos 1 milhao,66,2,1
@@ -179,6 +196,7 @@ BGD,Bangladesh,E6,janela sem crise limitrofe,0,0,0
 BGD,Bangladesh,E7,"deflator presente em t, t-1, t-2",0,0,0
 BGD,Bangladesh,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 BGD,Bangladesh,E9,credito/PIB em t e em t-2,0,0,0
+BGD,Bangladesh,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 BGR,Bulgaria,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 BGR,Bulgaria,E1,fora dos 18 paises da JST,66,2,1
 BGR,Bulgaria,E2,populacao de ao menos 1 milhao,66,2,1
@@ -189,6 +207,7 @@ BGR,Bulgaria,E6,janela sem crise limitrofe,50,2,1
 BGR,Bulgaria,E7,"deflator presente em t, t-1, t-2",36,2,1
 BGR,Bulgaria,E8,"deflator ate o limite em t, t-1, t-2",31,0,0
 BGR,Bulgaria,E9,credito/PIB em t e em t-2,23,0,0
+BGR,Bulgaria,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",23,0,0
 BHR,Bahrain,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 BHR,Bahrain,E1,fora dos 18 paises da JST,66,0,0
 BHR,Bahrain,E2,populacao de ao menos 1 milhao,19,0,0
@@ -199,6 +218,7 @@ BHR,Bahrain,E6,janela sem crise limitrofe,17,0,0
 BHR,Bahrain,E7,"deflator presente em t, t-1, t-2",17,0,0
 BHR,Bahrain,E8,"deflator ate o limite em t, t-1, t-2",17,0,0
 BHR,Bahrain,E9,credito/PIB em t e em t-2,9,0,0
+BHR,Bahrain,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",9,0,0
 BHS,"Bahamas, The",E0,"painel: economias do WDI, t 1960-2025",66,0,0
 BHS,"Bahamas, The",E1,fora dos 18 paises da JST,66,0,0
 BHS,"Bahamas, The",E2,populacao de ao menos 1 milhao,0,0,0
@@ -209,6 +229,7 @@ BHS,"Bahamas, The",E6,janela sem crise limitrofe,0,0,0
 BHS,"Bahamas, The",E7,"deflator presente em t, t-1, t-2",0,0,0
 BHS,"Bahamas, The",E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 BHS,"Bahamas, The",E9,credito/PIB em t e em t-2,0,0,0
+BHS,"Bahamas, The",E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 BIH,Bosnia and Herzegovina,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 BIH,Bosnia and Herzegovina,E1,fora dos 18 paises da JST,66,2,1
 BIH,Bosnia and Herzegovina,E2,populacao de ao menos 1 milhao,66,2,1
@@ -219,6 +240,7 @@ BIH,Bosnia and Herzegovina,E6,janela sem crise limitrofe,50,2,1
 BIH,Bosnia and Herzegovina,E7,"deflator presente em t, t-1, t-2",27,0,0
 BIH,Bosnia and Herzegovina,E8,"deflator ate o limite em t, t-1, t-2",27,0,0
 BIH,Bosnia and Herzegovina,E9,credito/PIB em t e em t-2,25,0,0
+BIH,Bosnia and Herzegovina,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",25,0,0
 BLR,Belarus,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 BLR,Belarus,E1,fora dos 18 paises da JST,66,2,1
 BLR,Belarus,E2,populacao de ao menos 1 milhao,66,2,1
@@ -229,6 +251,7 @@ BLR,Belarus,E6,janela sem crise limitrofe,50,2,1
 BLR,Belarus,E7,"deflator presente em t, t-1, t-2",26,2,1
 BLR,Belarus,E8,"deflator ate o limite em t, t-1, t-2",15,0,0
 BLR,Belarus,E9,credito/PIB em t e em t-2,13,0,0
+BLR,Belarus,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",13,0,0
 BLZ,Belize,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 BLZ,Belize,E1,fora dos 18 paises da JST,66,0,0
 BLZ,Belize,E2,populacao de ao menos 1 milhao,0,0,0
@@ -239,6 +262,7 @@ BLZ,Belize,E6,janela sem crise limitrofe,0,0,0
 BLZ,Belize,E7,"deflator presente em t, t-1, t-2",0,0,0
 BLZ,Belize,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 BLZ,Belize,E9,credito/PIB em t e em t-2,0,0,0
+BLZ,Belize,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 BMU,Bermuda,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 BMU,Bermuda,E1,fora dos 18 paises da JST,66,0,0
 BMU,Bermuda,E2,populacao de ao menos 1 milhao,0,0,0
@@ -249,6 +273,7 @@ BMU,Bermuda,E6,janela sem crise limitrofe,0,0,0
 BMU,Bermuda,E7,"deflator presente em t, t-1, t-2",0,0,0
 BMU,Bermuda,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 BMU,Bermuda,E9,credito/PIB em t e em t-2,0,0,0
+BMU,Bermuda,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 BOL,"Bolivia, Plurinational State of",E0,"painel: economias do WDI, t 1960-2025",66,4,2
 BOL,"Bolivia, Plurinational State of",E1,fora dos 18 paises da JST,66,4,2
 BOL,"Bolivia, Plurinational State of",E2,populacao de ao menos 1 milhao,66,4,2
@@ -259,6 +284,7 @@ BOL,"Bolivia, Plurinational State of",E6,janela sem crise limitrofe,45,4,2
 BOL,"Bolivia, Plurinational State of",E7,"deflator presente em t, t-1, t-2",45,4,2
 BOL,"Bolivia, Plurinational State of",E8,"deflator ate o limite em t, t-1, t-2",37,2,1
 BOL,"Bolivia, Plurinational State of",E9,credito/PIB em t e em t-2,37,2,1
+BOL,"Bolivia, Plurinational State of",E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",37,2,1
 BRA,Brazil,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 BRA,Brazil,E1,fora dos 18 paises da JST,66,2,1
 BRA,Brazil,E2,populacao de ao menos 1 milhao,66,2,1
@@ -269,6 +295,7 @@ BRA,Brazil,E6,janela sem crise limitrofe,44,0,0
 BRA,Brazil,E7,"deflator presente em t, t-1, t-2",44,0,0
 BRA,Brazil,E8,"deflator ate o limite em t, t-1, t-2",32,0,0
 BRA,Brazil,E9,credito/PIB em t e em t-2,32,0,0
+BRA,Brazil,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",32,0,0
 BRB,Barbados,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 BRB,Barbados,E1,fora dos 18 paises da JST,66,0,0
 BRB,Barbados,E2,populacao de ao menos 1 milhao,0,0,0
@@ -279,6 +306,7 @@ BRB,Barbados,E6,janela sem crise limitrofe,0,0,0
 BRB,Barbados,E7,"deflator presente em t, t-1, t-2",0,0,0
 BRB,Barbados,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 BRB,Barbados,E9,credito/PIB em t e em t-2,0,0,0
+BRB,Barbados,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 BRN,Brunei Darussalam,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 BRN,Brunei Darussalam,E1,fora dos 18 paises da JST,66,0,0
 BRN,Brunei Darussalam,E2,populacao de ao menos 1 milhao,0,0,0
@@ -289,6 +317,7 @@ BRN,Brunei Darussalam,E6,janela sem crise limitrofe,0,0,0
 BRN,Brunei Darussalam,E7,"deflator presente em t, t-1, t-2",0,0,0
 BRN,Brunei Darussalam,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 BRN,Brunei Darussalam,E9,credito/PIB em t e em t-2,0,0,0
+BRN,Brunei Darussalam,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 BTN,Bhutan,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 BTN,Bhutan,E1,fora dos 18 paises da JST,66,0,0
 BTN,Bhutan,E2,populacao de ao menos 1 milhao,0,0,0
@@ -299,6 +328,7 @@ BTN,Bhutan,E6,janela sem crise limitrofe,0,0,0
 BTN,Bhutan,E7,"deflator presente em t, t-1, t-2",0,0,0
 BTN,Bhutan,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 BTN,Bhutan,E9,credito/PIB em t e em t-2,0,0,0
+BTN,Bhutan,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 BWA,Botswana,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 BWA,Botswana,E1,fora dos 18 paises da JST,66,0,0
 BWA,Botswana,E2,populacao de ao menos 1 milhao,44,0,0
@@ -309,6 +339,7 @@ BWA,Botswana,E6,janela sem crise limitrofe,42,0,0
 BWA,Botswana,E7,"deflator presente em t, t-1, t-2",42,0,0
 BWA,Botswana,E8,"deflator ate o limite em t, t-1, t-2",42,0,0
 BWA,Botswana,E9,credito/PIB em t e em t-2,42,0,0
+BWA,Botswana,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",42,0,0
 CAF,Central African Republic,E0,"painel: economias do WDI, t 1960-2025",66,4,2
 CAF,Central African Republic,E1,fora dos 18 paises da JST,66,4,2
 CAF,Central African Republic,E2,populacao de ao menos 1 milhao,66,4,2
@@ -319,6 +350,7 @@ CAF,Central African Republic,E6,janela sem crise limitrofe,0,0,0
 CAF,Central African Republic,E7,"deflator presente em t, t-1, t-2",0,0,0
 CAF,Central African Republic,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 CAF,Central African Republic,E9,credito/PIB em t e em t-2,0,0,0
+CAF,Central African Republic,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 CAN,Canada,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 CAN,Canada,E1,fora dos 18 paises da JST,0,0,0
 CAN,Canada,E2,populacao de ao menos 1 milhao,0,0,0
@@ -329,6 +361,7 @@ CAN,Canada,E6,janela sem crise limitrofe,0,0,0
 CAN,Canada,E7,"deflator presente em t, t-1, t-2",0,0,0
 CAN,Canada,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 CAN,Canada,E9,credito/PIB em t e em t-2,0,0,0
+CAN,Canada,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 CHE,Switzerland,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 CHE,Switzerland,E1,fora dos 18 paises da JST,0,0,0
 CHE,Switzerland,E2,populacao de ao menos 1 milhao,0,0,0
@@ -339,6 +372,7 @@ CHE,Switzerland,E6,janela sem crise limitrofe,0,0,0
 CHE,Switzerland,E7,"deflator presente em t, t-1, t-2",0,0,0
 CHE,Switzerland,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 CHE,Switzerland,E9,credito/PIB em t e em t-2,0,0,0
+CHE,Switzerland,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 CHI,Channel Islands,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 CHI,Channel Islands,E1,fora dos 18 paises da JST,66,0,0
 CHI,Channel Islands,E2,populacao de ao menos 1 milhao,0,0,0
@@ -349,6 +383,7 @@ CHI,Channel Islands,E6,janela sem crise limitrofe,0,0,0
 CHI,Channel Islands,E7,"deflator presente em t, t-1, t-2",0,0,0
 CHI,Channel Islands,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 CHI,Channel Islands,E9,credito/PIB em t e em t-2,0,0,0
+CHI,Channel Islands,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 CHL,Chile,E0,"painel: economias do WDI, t 1960-2025",66,4,2
 CHL,Chile,E1,fora dos 18 paises da JST,66,4,2
 CHL,Chile,E2,populacao de ao menos 1 milhao,66,4,2
@@ -359,6 +394,7 @@ CHL,Chile,E6,janela sem crise limitrofe,45,2,1
 CHL,Chile,E7,"deflator presente em t, t-1, t-2",45,2,1
 CHL,Chile,E8,"deflator ate o limite em t, t-1, t-2",37,0,0
 CHL,Chile,E9,credito/PIB em t e em t-2,37,0,0
+CHL,Chile,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",37,0,0
 CHN,China,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 CHN,China,E1,fora dos 18 paises da JST,66,2,1
 CHN,China,E2,populacao de ao menos 1 milhao,66,2,1
@@ -369,6 +405,7 @@ CHN,China,E6,janela sem crise limitrofe,0,0,0
 CHN,China,E7,"deflator presente em t, t-1, t-2",0,0,0
 CHN,China,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 CHN,China,E9,credito/PIB em t e em t-2,0,0,0
+CHN,China,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 CIV,Côte d'Ivoire,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 CIV,Côte d'Ivoire,E1,fora dos 18 paises da JST,66,2,1
 CIV,Côte d'Ivoire,E2,populacao de ao menos 1 milhao,66,2,1
@@ -379,6 +416,7 @@ CIV,Côte d'Ivoire,E6,janela sem crise limitrofe,50,2,1
 CIV,Côte d'Ivoire,E7,"deflator presente em t, t-1, t-2",50,2,1
 CIV,Côte d'Ivoire,E8,"deflator ate o limite em t, t-1, t-2",45,2,1
 CIV,Côte d'Ivoire,E9,credito/PIB em t e em t-2,45,2,1
+CIV,Côte d'Ivoire,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",45,2,1
 CMR,Cameroon,E0,"painel: economias do WDI, t 1960-2025",66,4,2
 CMR,Cameroon,E1,fora dos 18 paises da JST,66,4,2
 CMR,Cameroon,E2,populacao de ao menos 1 milhao,66,4,2
@@ -389,6 +427,7 @@ CMR,Cameroon,E6,janela sem crise limitrofe,45,4,2
 CMR,Cameroon,E7,"deflator presente em t, t-1, t-2",45,4,2
 CMR,Cameroon,E8,"deflator ate o limite em t, t-1, t-2",43,2,1
 CMR,Cameroon,E9,credito/PIB em t e em t-2,39,2,1
+CMR,Cameroon,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",39,2,1
 COD,"Congo, Democratic Republic of",E0,"painel: economias do WDI, t 1960-2025",66,6,3
 COD,"Congo, Democratic Republic of",E1,fora dos 18 paises da JST,66,6,3
 COD,"Congo, Democratic Republic of",E2,populacao de ao menos 1 milhao,66,6,3
@@ -399,6 +438,7 @@ COD,"Congo, Democratic Republic of",E6,janela sem crise limitrofe,0,0,0
 COD,"Congo, Democratic Republic of",E7,"deflator presente em t, t-1, t-2",0,0,0
 COD,"Congo, Democratic Republic of",E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 COD,"Congo, Democratic Republic of",E9,credito/PIB em t e em t-2,0,0,0
+COD,"Congo, Democratic Republic of",E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 COG,"Congo, Republic of",E0,"painel: economias do WDI, t 1960-2025",66,4,2
 COG,"Congo, Republic of",E1,fora dos 18 paises da JST,66,4,2
 COG,"Congo, Republic of",E2,populacao de ao menos 1 milhao,66,4,2
@@ -409,6 +449,7 @@ COG,"Congo, Republic of",E6,janela sem crise limitrofe,45,4,2
 COG,"Congo, Republic of",E7,"deflator presente em t, t-1, t-2",45,4,2
 COG,"Congo, Republic of",E8,"deflator ate o limite em t, t-1, t-2",42,4,2
 COG,"Congo, Republic of",E9,credito/PIB em t e em t-2,42,4,2
+COG,"Congo, Republic of",E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",42,4,2
 COL,Colombia,E0,"painel: economias do WDI, t 1960-2025",66,4,2
 COL,Colombia,E1,fora dos 18 paises da JST,66,4,2
 COL,Colombia,E2,populacao de ao menos 1 milhao,66,4,2
@@ -419,6 +460,7 @@ COL,Colombia,E6,janela sem crise limitrofe,45,4,2
 COL,Colombia,E7,"deflator presente em t, t-1, t-2",45,4,2
 COL,Colombia,E8,"deflator ate o limite em t, t-1, t-2",42,4,2
 COL,Colombia,E9,credito/PIB em t e em t-2,40,4,2
+COL,Colombia,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",40,4,2
 COM,Comoros,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 COM,Comoros,E1,fora dos 18 paises da JST,66,0,0
 COM,Comoros,E2,populacao de ao menos 1 milhao,0,0,0
@@ -429,6 +471,7 @@ COM,Comoros,E6,janela sem crise limitrofe,0,0,0
 COM,Comoros,E7,"deflator presente em t, t-1, t-2",0,0,0
 COM,Comoros,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 COM,Comoros,E9,credito/PIB em t e em t-2,0,0,0
+COM,Comoros,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 CPV,Cabo Verde,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 CPV,Cabo Verde,E1,fora dos 18 paises da JST,66,2,1
 CPV,Cabo Verde,E2,populacao de ao menos 1 milhao,0,0,0
@@ -439,6 +482,7 @@ CPV,Cabo Verde,E6,janela sem crise limitrofe,0,0,0
 CPV,Cabo Verde,E7,"deflator presente em t, t-1, t-2",0,0,0
 CPV,Cabo Verde,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 CPV,Cabo Verde,E9,credito/PIB em t e em t-2,0,0,0
+CPV,Cabo Verde,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 CRI,Costa Rica,E0,"painel: economias do WDI, t 1960-2025",66,4,2
 CRI,Costa Rica,E1,fora dos 18 paises da JST,66,4,2
 CRI,Costa Rica,E2,populacao de ao menos 1 milhao,66,4,2
@@ -449,6 +493,7 @@ CRI,Costa Rica,E6,janela sem crise limitrofe,45,4,2
 CRI,Costa Rica,E7,"deflator presente em t, t-1, t-2",45,4,2
 CRI,Costa Rica,E8,"deflator ate o limite em t, t-1, t-2",39,2,1
 CRI,Costa Rica,E9,credito/PIB em t e em t-2,39,2,1
+CRI,Costa Rica,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",39,2,1
 CUB,Cuba,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 CUB,Cuba,E1,fora dos 18 paises da JST,66,0,0
 CUB,Cuba,E2,populacao de ao menos 1 milhao,66,0,0
@@ -459,6 +504,7 @@ CUB,Cuba,E6,janela sem crise limitrofe,55,0,0
 CUB,Cuba,E7,"deflator presente em t, t-1, t-2",51,0,0
 CUB,Cuba,E8,"deflator ate o limite em t, t-1, t-2",48,0,0
 CUB,Cuba,E9,credito/PIB em t e em t-2,0,0,0
+CUB,Cuba,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 CUW,Curaçao,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 CUW,Curaçao,E1,fora dos 18 paises da JST,66,0,0
 CUW,Curaçao,E2,populacao de ao menos 1 milhao,0,0,0
@@ -469,6 +515,7 @@ CUW,Curaçao,E6,janela sem crise limitrofe,0,0,0
 CUW,Curaçao,E7,"deflator presente em t, t-1, t-2",0,0,0
 CUW,Curaçao,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 CUW,Curaçao,E9,credito/PIB em t e em t-2,0,0,0
+CUW,Curaçao,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 CYM,Cayman Islands,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 CYM,Cayman Islands,E1,fora dos 18 paises da JST,66,0,0
 CYM,Cayman Islands,E2,populacao de ao menos 1 milhao,0,0,0
@@ -479,6 +526,7 @@ CYM,Cayman Islands,E6,janela sem crise limitrofe,0,0,0
 CYM,Cayman Islands,E7,"deflator presente em t, t-1, t-2",0,0,0
 CYM,Cayman Islands,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 CYM,Cayman Islands,E9,credito/PIB em t e em t-2,0,0,0
+CYM,Cayman Islands,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 CYP,Cyprus,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 CYP,Cyprus,E1,fora dos 18 paises da JST,66,2,1
 CYP,Cyprus,E2,populacao de ao menos 1 milhao,22,2,1
@@ -489,6 +537,7 @@ CYP,Cyprus,E6,janela sem crise limitrofe,15,2,1
 CYP,Cyprus,E7,"deflator presente em t, t-1, t-2",15,2,1
 CYP,Cyprus,E8,"deflator ate o limite em t, t-1, t-2",15,2,1
 CYP,Cyprus,E9,credito/PIB em t e em t-2,15,2,1
+CYP,Cyprus,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",15,2,1
 CZE,Czechia,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 CZE,Czechia,E1,fora dos 18 paises da JST,66,0,0
 CZE,Czechia,E2,populacao de ao menos 1 milhao,66,0,0
@@ -499,6 +548,7 @@ CZE,Czechia,E6,janela sem crise limitrofe,48,0,0
 CZE,Czechia,E7,"deflator presente em t, t-1, t-2",24,0,0
 CZE,Czechia,E8,"deflator ate o limite em t, t-1, t-2",24,0,0
 CZE,Czechia,E9,credito/PIB em t e em t-2,23,0,0
+CZE,Czechia,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",23,0,0
 DEU,Germany,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 DEU,Germany,E1,fora dos 18 paises da JST,0,0,0
 DEU,Germany,E2,populacao de ao menos 1 milhao,0,0,0
@@ -509,6 +559,7 @@ DEU,Germany,E6,janela sem crise limitrofe,0,0,0
 DEU,Germany,E7,"deflator presente em t, t-1, t-2",0,0,0
 DEU,Germany,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 DEU,Germany,E9,credito/PIB em t e em t-2,0,0,0
+DEU,Germany,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 DJI,Djibouti,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 DJI,Djibouti,E1,fora dos 18 paises da JST,66,2,1
 DJI,Djibouti,E2,populacao de ao menos 1 milhao,12,0,0
@@ -519,6 +570,7 @@ DJI,Djibouti,E6,janela sem crise limitrofe,10,0,0
 DJI,Djibouti,E7,"deflator presente em t, t-1, t-2",8,0,0
 DJI,Djibouti,E8,"deflator ate o limite em t, t-1, t-2",8,0,0
 DJI,Djibouti,E9,credito/PIB em t e em t-2,8,0,0
+DJI,Djibouti,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",8,0,0
 DMA,Dominica,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 DMA,Dominica,E1,fora dos 18 paises da JST,66,0,0
 DMA,Dominica,E2,populacao de ao menos 1 milhao,0,0,0
@@ -529,6 +581,7 @@ DMA,Dominica,E6,janela sem crise limitrofe,0,0,0
 DMA,Dominica,E7,"deflator presente em t, t-1, t-2",0,0,0
 DMA,Dominica,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 DMA,Dominica,E9,credito/PIB em t e em t-2,0,0,0
+DMA,Dominica,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 DNK,Denmark,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 DNK,Denmark,E1,fora dos 18 paises da JST,0,0,0
 DNK,Denmark,E2,populacao de ao menos 1 milhao,0,0,0
@@ -539,6 +592,7 @@ DNK,Denmark,E6,janela sem crise limitrofe,0,0,0
 DNK,Denmark,E7,"deflator presente em t, t-1, t-2",0,0,0
 DNK,Denmark,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 DNK,Denmark,E9,credito/PIB em t e em t-2,0,0,0
+DNK,Denmark,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 DOM,Dominican Republic,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 DOM,Dominican Republic,E1,fora dos 18 paises da JST,66,2,1
 DOM,Dominican Republic,E2,populacao de ao menos 1 milhao,66,2,1
@@ -549,6 +603,7 @@ DOM,Dominican Republic,E6,janela sem crise limitrofe,50,2,1
 DOM,Dominican Republic,E7,"deflator presente em t, t-1, t-2",50,2,1
 DOM,Dominican Republic,E8,"deflator ate o limite em t, t-1, t-2",44,2,1
 DOM,Dominican Republic,E9,credito/PIB em t e em t-2,44,2,1
+DOM,Dominican Republic,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",44,2,1
 DZA,Algeria,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 DZA,Algeria,E1,fora dos 18 paises da JST,66,2,1
 DZA,Algeria,E2,populacao de ao menos 1 milhao,66,2,1
@@ -559,6 +614,7 @@ DZA,Algeria,E6,janela sem crise limitrofe,50,2,1
 DZA,Algeria,E7,"deflator presente em t, t-1, t-2",50,2,1
 DZA,Algeria,E8,"deflator ate o limite em t, t-1, t-2",47,2,1
 DZA,Algeria,E9,credito/PIB em t e em t-2,47,2,1
+DZA,Algeria,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",47,2,1
 ECU,Ecuador,E0,"painel: economias do WDI, t 1960-2025",66,4,2
 ECU,Ecuador,E1,fora dos 18 paises da JST,66,4,2
 ECU,Ecuador,E2,populacao de ao menos 1 milhao,66,4,2
@@ -569,6 +625,7 @@ ECU,Ecuador,E6,janela sem crise limitrofe,45,4,2
 ECU,Ecuador,E7,"deflator presente em t, t-1, t-2",45,4,2
 ECU,Ecuador,E8,"deflator ate o limite em t, t-1, t-2",42,4,2
 ECU,Ecuador,E9,credito/PIB em t e em t-2,42,4,2
+ECU,Ecuador,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",34,4,2
 EGY,"Egypt, Arab Republic of",E0,"painel: economias do WDI, t 1960-2025",66,2,1
 EGY,"Egypt, Arab Republic of",E1,fora dos 18 paises da JST,66,2,1
 EGY,"Egypt, Arab Republic of",E2,populacao de ao menos 1 milhao,66,2,1
@@ -579,6 +636,7 @@ EGY,"Egypt, Arab Republic of",E6,janela sem crise limitrofe,50,2,1
 EGY,"Egypt, Arab Republic of",E7,"deflator presente em t, t-1, t-2",50,2,1
 EGY,"Egypt, Arab Republic of",E8,"deflator ate o limite em t, t-1, t-2",50,2,1
 EGY,"Egypt, Arab Republic of",E9,credito/PIB em t e em t-2,50,2,1
+EGY,"Egypt, Arab Republic of",E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",50,2,1
 ERI,Eritrea,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 ERI,Eritrea,E1,fora dos 18 paises da JST,66,2,1
 ERI,Eritrea,E2,populacao de ao menos 1 milhao,64,2,1
@@ -589,6 +647,7 @@ ERI,Eritrea,E6,janela sem crise limitrofe,0,0,0
 ERI,Eritrea,E7,"deflator presente em t, t-1, t-2",0,0,0
 ERI,Eritrea,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 ERI,Eritrea,E9,credito/PIB em t e em t-2,0,0,0
+ERI,Eritrea,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 ESP,Spain,E0,"painel: economias do WDI, t 1960-2025",66,4,2
 ESP,Spain,E1,fora dos 18 paises da JST,0,0,0
 ESP,Spain,E2,populacao de ao menos 1 milhao,0,0,0
@@ -599,6 +658,7 @@ ESP,Spain,E6,janela sem crise limitrofe,0,0,0
 ESP,Spain,E7,"deflator presente em t, t-1, t-2",0,0,0
 ESP,Spain,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 ESP,Spain,E9,credito/PIB em t e em t-2,0,0,0
+ESP,Spain,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 EST,Estonia,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 EST,Estonia,E1,fora dos 18 paises da JST,66,2,1
 EST,Estonia,E2,populacao de ao menos 1 milhao,66,2,1
@@ -609,6 +669,7 @@ EST,Estonia,E6,janela sem crise limitrofe,50,2,1
 EST,Estonia,E7,"deflator presente em t, t-1, t-2",27,0,0
 EST,Estonia,E8,"deflator ate o limite em t, t-1, t-2",27,0,0
 EST,Estonia,E9,credito/PIB em t e em t-2,18,0,0
+EST,Estonia,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",18,0,0
 ETH,Ethiopia,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 ETH,Ethiopia,E1,fora dos 18 paises da JST,66,0,0
 ETH,Ethiopia,E2,populacao de ao menos 1 milhao,66,0,0
@@ -619,6 +680,7 @@ ETH,Ethiopia,E6,janela sem crise limitrofe,0,0,0
 ETH,Ethiopia,E7,"deflator presente em t, t-1, t-2",0,0,0
 ETH,Ethiopia,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 ETH,Ethiopia,E9,credito/PIB em t e em t-2,0,0,0
+ETH,Ethiopia,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 FIN,Finland,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 FIN,Finland,E1,fora dos 18 paises da JST,0,0,0
 FIN,Finland,E2,populacao de ao menos 1 milhao,0,0,0
@@ -629,6 +691,7 @@ FIN,Finland,E6,janela sem crise limitrofe,0,0,0
 FIN,Finland,E7,"deflator presente em t, t-1, t-2",0,0,0
 FIN,Finland,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 FIN,Finland,E9,credito/PIB em t e em t-2,0,0,0
+FIN,Finland,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 FJI,Fiji,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 FJI,Fiji,E1,fora dos 18 paises da JST,66,0,0
 FJI,Fiji,E2,populacao de ao menos 1 milhao,0,0,0
@@ -639,6 +702,7 @@ FJI,Fiji,E6,janela sem crise limitrofe,0,0,0
 FJI,Fiji,E7,"deflator presente em t, t-1, t-2",0,0,0
 FJI,Fiji,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 FJI,Fiji,E9,credito/PIB em t e em t-2,0,0,0
+FJI,Fiji,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 FRA,France,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 FRA,France,E1,fora dos 18 paises da JST,0,0,0
 FRA,France,E2,populacao de ao menos 1 milhao,0,0,0
@@ -649,6 +713,7 @@ FRA,France,E6,janela sem crise limitrofe,0,0,0
 FRA,France,E7,"deflator presente em t, t-1, t-2",0,0,0
 FRA,France,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 FRA,France,E9,credito/PIB em t e em t-2,0,0,0
+FRA,France,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 FRO,Faroe Islands,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 FRO,Faroe Islands,E1,fora dos 18 paises da JST,66,0,0
 FRO,Faroe Islands,E2,populacao de ao menos 1 milhao,0,0,0
@@ -659,6 +724,7 @@ FRO,Faroe Islands,E6,janela sem crise limitrofe,0,0,0
 FRO,Faroe Islands,E7,"deflator presente em t, t-1, t-2",0,0,0
 FRO,Faroe Islands,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 FRO,Faroe Islands,E9,credito/PIB em t e em t-2,0,0,0
+FRO,Faroe Islands,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 FSM,"Micronesia, Federated States of",E0,"painel: economias do WDI, t 1960-2025",66,0,0
 FSM,"Micronesia, Federated States of",E1,fora dos 18 paises da JST,66,0,0
 FSM,"Micronesia, Federated States of",E2,populacao de ao menos 1 milhao,0,0,0
@@ -669,6 +735,7 @@ FSM,"Micronesia, Federated States of",E6,janela sem crise limitrofe,0,0,0
 FSM,"Micronesia, Federated States of",E7,"deflator presente em t, t-1, t-2",0,0,0
 FSM,"Micronesia, Federated States of",E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 FSM,"Micronesia, Federated States of",E9,credito/PIB em t e em t-2,0,0,0
+FSM,"Micronesia, Federated States of",E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 GAB,Gabon,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 GAB,Gabon,E1,fora dos 18 paises da JST,66,0,0
 GAB,Gabon,E2,populacao de ao menos 1 milhao,35,0,0
@@ -679,6 +746,7 @@ GAB,Gabon,E6,janela sem crise limitrofe,33,0,0
 GAB,Gabon,E7,"deflator presente em t, t-1, t-2",33,0,0
 GAB,Gabon,E8,"deflator ate o limite em t, t-1, t-2",30,0,0
 GAB,Gabon,E9,credito/PIB em t e em t-2,26,0,0
+GAB,Gabon,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",26,0,0
 GBR,United Kingdom,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 GBR,United Kingdom,E1,fora dos 18 paises da JST,0,0,0
 GBR,United Kingdom,E2,populacao de ao menos 1 milhao,0,0,0
@@ -689,6 +757,7 @@ GBR,United Kingdom,E6,janela sem crise limitrofe,0,0,0
 GBR,United Kingdom,E7,"deflator presente em t, t-1, t-2",0,0,0
 GBR,United Kingdom,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 GBR,United Kingdom,E9,credito/PIB em t e em t-2,0,0,0
+GBR,United Kingdom,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 GEO,Georgia,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 GEO,Georgia,E1,fora dos 18 paises da JST,66,2,1
 GEO,Georgia,E2,populacao de ao menos 1 milhao,66,2,1
@@ -699,6 +768,7 @@ GEO,Georgia,E6,janela sem crise limitrofe,50,2,1
 GEO,Georgia,E7,"deflator presente em t, t-1, t-2",50,2,1
 GEO,Georgia,E8,"deflator ate o limite em t, t-1, t-2",47,2,1
 GEO,Georgia,E9,credito/PIB em t e em t-2,25,0,0
+GEO,Georgia,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",25,0,0
 GHA,Ghana,E0,"painel: economias do WDI, t 1960-2025",66,4,2
 GHA,Ghana,E1,fora dos 18 paises da JST,66,4,2
 GHA,Ghana,E2,populacao de ao menos 1 milhao,66,4,2
@@ -709,6 +779,7 @@ GHA,Ghana,E6,janela sem crise limitrofe,0,0,0
 GHA,Ghana,E7,"deflator presente em t, t-1, t-2",0,0,0
 GHA,Ghana,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 GHA,Ghana,E9,credito/PIB em t e em t-2,0,0,0
+GHA,Ghana,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 GIB,Gibraltar,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 GIB,Gibraltar,E1,fora dos 18 paises da JST,66,0,0
 GIB,Gibraltar,E2,populacao de ao menos 1 milhao,0,0,0
@@ -719,6 +790,7 @@ GIB,Gibraltar,E6,janela sem crise limitrofe,0,0,0
 GIB,Gibraltar,E7,"deflator presente em t, t-1, t-2",0,0,0
 GIB,Gibraltar,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 GIB,Gibraltar,E9,credito/PIB em t e em t-2,0,0,0
+GIB,Gibraltar,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 GIN,Guinea,E0,"painel: economias do WDI, t 1960-2025",66,4,2
 GIN,Guinea,E1,fora dos 18 paises da JST,66,4,2
 GIN,Guinea,E2,populacao de ao menos 1 milhao,66,4,2
@@ -729,6 +801,7 @@ GIN,Guinea,E6,janela sem crise limitrofe,0,0,0
 GIN,Guinea,E7,"deflator presente em t, t-1, t-2",0,0,0
 GIN,Guinea,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 GIN,Guinea,E9,credito/PIB em t e em t-2,0,0,0
+GIN,Guinea,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 GMB,"Gambia, The",E0,"painel: economias do WDI, t 1960-2025",66,0,0
 GMB,"Gambia, The",E1,fora dos 18 paises da JST,66,0,0
 GMB,"Gambia, The",E2,populacao de ao menos 1 milhao,37,0,0
@@ -739,6 +812,7 @@ GMB,"Gambia, The",E6,janela sem crise limitrofe,0,0,0
 GMB,"Gambia, The",E7,"deflator presente em t, t-1, t-2",0,0,0
 GMB,"Gambia, The",E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 GMB,"Gambia, The",E9,credito/PIB em t e em t-2,0,0,0
+GMB,"Gambia, The",E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 GNB,Guinea-Bissau,E0,"painel: economias do WDI, t 1960-2025",66,4,2
 GNB,Guinea-Bissau,E1,fora dos 18 paises da JST,66,4,2
 GNB,Guinea-Bissau,E2,populacao de ao menos 1 milhao,34,4,2
@@ -749,6 +823,7 @@ GNB,Guinea-Bissau,E6,janela sem crise limitrofe,0,0,0
 GNB,Guinea-Bissau,E7,"deflator presente em t, t-1, t-2",0,0,0
 GNB,Guinea-Bissau,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 GNB,Guinea-Bissau,E9,credito/PIB em t e em t-2,0,0,0
+GNB,Guinea-Bissau,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 GNQ,Equatorial Guinea,E0,"painel: economias do WDI, t 1960-2025",66,4,2
 GNQ,Equatorial Guinea,E1,fora dos 18 paises da JST,66,4,2
 GNQ,Equatorial Guinea,E2,populacao de ao menos 1 milhao,19,2,1
@@ -759,6 +834,7 @@ GNQ,Equatorial Guinea,E6,janela sem crise limitrofe,0,0,0
 GNQ,Equatorial Guinea,E7,"deflator presente em t, t-1, t-2",0,0,0
 GNQ,Equatorial Guinea,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 GNQ,Equatorial Guinea,E9,credito/PIB em t e em t-2,0,0,0
+GNQ,Equatorial Guinea,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 GRC,Greece,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 GRC,Greece,E1,fora dos 18 paises da JST,66,2,1
 GRC,Greece,E2,populacao de ao menos 1 milhao,66,2,1
@@ -769,6 +845,7 @@ GRC,Greece,E6,janela sem crise limitrofe,50,2,1
 GRC,Greece,E7,"deflator presente em t, t-1, t-2",50,2,1
 GRC,Greece,E8,"deflator ate o limite em t, t-1, t-2",50,2,1
 GRC,Greece,E9,credito/PIB em t e em t-2,16,2,1
+GRC,Greece,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",16,2,1
 GRD,Grenada,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 GRD,Grenada,E1,fora dos 18 paises da JST,66,0,0
 GRD,Grenada,E2,populacao de ao menos 1 milhao,0,0,0
@@ -779,6 +856,7 @@ GRD,Grenada,E6,janela sem crise limitrofe,0,0,0
 GRD,Grenada,E7,"deflator presente em t, t-1, t-2",0,0,0
 GRD,Grenada,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 GRD,Grenada,E9,credito/PIB em t e em t-2,0,0,0
+GRD,Grenada,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 GRL,Greenland,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 GRL,Greenland,E1,fora dos 18 paises da JST,66,0,0
 GRL,Greenland,E2,populacao de ao menos 1 milhao,0,0,0
@@ -789,6 +867,7 @@ GRL,Greenland,E6,janela sem crise limitrofe,0,0,0
 GRL,Greenland,E7,"deflator presente em t, t-1, t-2",0,0,0
 GRL,Greenland,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 GRL,Greenland,E9,credito/PIB em t e em t-2,0,0,0
+GRL,Greenland,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 GTM,Guatemala,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 GTM,Guatemala,E1,fora dos 18 paises da JST,66,0,0
 GTM,Guatemala,E2,populacao de ao menos 1 milhao,66,0,0
@@ -799,6 +878,7 @@ GTM,Guatemala,E6,janela sem crise limitrofe,55,0,0
 GTM,Guatemala,E7,"deflator presente em t, t-1, t-2",55,0,0
 GTM,Guatemala,E8,"deflator ate o limite em t, t-1, t-2",49,0,0
 GTM,Guatemala,E9,credito/PIB em t e em t-2,49,0,0
+GTM,Guatemala,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",49,0,0
 GUM,Guam,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 GUM,Guam,E1,fora dos 18 paises da JST,66,0,0
 GUM,Guam,E2,populacao de ao menos 1 milhao,0,0,0
@@ -809,6 +889,7 @@ GUM,Guam,E6,janela sem crise limitrofe,0,0,0
 GUM,Guam,E7,"deflator presente em t, t-1, t-2",0,0,0
 GUM,Guam,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 GUM,Guam,E9,credito/PIB em t e em t-2,0,0,0
+GUM,Guam,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 GUY,Guyana,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 GUY,Guyana,E1,fora dos 18 paises da JST,66,2,1
 GUY,Guyana,E2,populacao de ao menos 1 milhao,0,0,0
@@ -819,6 +900,7 @@ GUY,Guyana,E6,janela sem crise limitrofe,0,0,0
 GUY,Guyana,E7,"deflator presente em t, t-1, t-2",0,0,0
 GUY,Guyana,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 GUY,Guyana,E9,credito/PIB em t e em t-2,0,0,0
+GUY,Guyana,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 HKG,"Hong Kong SAR, China",E0,"painel: economias do WDI, t 1960-2025",66,0,0
 HKG,"Hong Kong SAR, China",E1,fora dos 18 paises da JST,66,0,0
 HKG,"Hong Kong SAR, China",E2,populacao de ao menos 1 milhao,66,0,0
@@ -829,6 +911,7 @@ HKG,"Hong Kong SAR, China",E6,janela sem crise limitrofe,55,0,0
 HKG,"Hong Kong SAR, China",E7,"deflator presente em t, t-1, t-2",55,0,0
 HKG,"Hong Kong SAR, China",E8,"deflator ate o limite em t, t-1, t-2",55,0,0
 HKG,"Hong Kong SAR, China",E9,credito/PIB em t e em t-2,32,0,0
+HKG,"Hong Kong SAR, China",E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",32,0,0
 HND,Honduras,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 HND,Honduras,E1,fora dos 18 paises da JST,66,0,0
 HND,Honduras,E2,populacao de ao menos 1 milhao,66,0,0
@@ -839,6 +922,7 @@ HND,Honduras,E6,janela sem crise limitrofe,55,0,0
 HND,Honduras,E7,"deflator presente em t, t-1, t-2",55,0,0
 HND,Honduras,E8,"deflator ate o limite em t, t-1, t-2",55,0,0
 HND,Honduras,E9,credito/PIB em t e em t-2,55,0,0
+HND,Honduras,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",55,0,0
 HRV,Croatia,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 HRV,Croatia,E1,fora dos 18 paises da JST,66,2,1
 HRV,Croatia,E2,populacao de ao menos 1 milhao,66,2,1
@@ -849,6 +933,7 @@ HRV,Croatia,E6,janela sem crise limitrofe,50,2,1
 HRV,Croatia,E7,"deflator presente em t, t-1, t-2",26,2,1
 HRV,Croatia,E8,"deflator ate o limite em t, t-1, t-2",22,1,1
 HRV,Croatia,E9,credito/PIB em t e em t-2,10,0,0
+HRV,Croatia,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",10,0,0
 HTI,Haiti,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 HTI,Haiti,E1,fora dos 18 paises da JST,66,2,1
 HTI,Haiti,E2,populacao de ao menos 1 milhao,66,2,1
@@ -859,6 +944,7 @@ HTI,Haiti,E6,janela sem crise limitrofe,0,0,0
 HTI,Haiti,E7,"deflator presente em t, t-1, t-2",0,0,0
 HTI,Haiti,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 HTI,Haiti,E9,credito/PIB em t e em t-2,0,0,0
+HTI,Haiti,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 HUN,Hungary,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 HUN,Hungary,E1,fora dos 18 paises da JST,66,2,1
 HUN,Hungary,E2,populacao de ao menos 1 milhao,66,2,1
@@ -869,6 +955,7 @@ HUN,Hungary,E6,janela sem crise limitrofe,43,2,1
 HUN,Hungary,E7,"deflator presente em t, t-1, t-2",43,2,1
 HUN,Hungary,E8,"deflator ate o limite em t, t-1, t-2",43,2,1
 HUN,Hungary,E9,credito/PIB em t e em t-2,28,2,1
+HUN,Hungary,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",28,2,1
 IDN,Indonesia,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 IDN,Indonesia,E1,fora dos 18 paises da JST,66,2,1
 IDN,Indonesia,E2,populacao de ao menos 1 milhao,66,2,1
@@ -879,6 +966,7 @@ IDN,Indonesia,E6,janela sem crise limitrofe,0,0,0
 IDN,Indonesia,E7,"deflator presente em t, t-1, t-2",0,0,0
 IDN,Indonesia,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 IDN,Indonesia,E9,credito/PIB em t e em t-2,0,0,0
+IDN,Indonesia,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 IMN,Isle of Man,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 IMN,Isle of Man,E1,fora dos 18 paises da JST,66,0,0
 IMN,Isle of Man,E2,populacao de ao menos 1 milhao,0,0,0
@@ -889,6 +977,7 @@ IMN,Isle of Man,E6,janela sem crise limitrofe,0,0,0
 IMN,Isle of Man,E7,"deflator presente em t, t-1, t-2",0,0,0
 IMN,Isle of Man,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 IMN,Isle of Man,E9,credito/PIB em t e em t-2,0,0,0
+IMN,Isle of Man,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 IND,India,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 IND,India,E1,fora dos 18 paises da JST,66,2,1
 IND,India,E2,populacao de ao menos 1 milhao,66,2,1
@@ -899,6 +988,7 @@ IND,India,E6,janela sem crise limitrofe,0,0,0
 IND,India,E7,"deflator presente em t, t-1, t-2",0,0,0
 IND,India,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 IND,India,E9,credito/PIB em t e em t-2,0,0,0
+IND,India,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 IRL,Ireland,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 IRL,Ireland,E1,fora dos 18 paises da JST,0,0,0
 IRL,Ireland,E2,populacao de ao menos 1 milhao,0,0,0
@@ -909,6 +999,7 @@ IRL,Ireland,E6,janela sem crise limitrofe,0,0,0
 IRL,Ireland,E7,"deflator presente em t, t-1, t-2",0,0,0
 IRL,Ireland,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 IRL,Ireland,E9,credito/PIB em t e em t-2,0,0,0
+IRL,Ireland,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 IRN,"Iran, Islamic Republic of",E0,"painel: economias do WDI, t 1960-2025",66,0,0
 IRN,"Iran, Islamic Republic of",E1,fora dos 18 paises da JST,66,0,0
 IRN,"Iran, Islamic Republic of",E2,populacao de ao menos 1 milhao,66,0,0
@@ -919,6 +1010,7 @@ IRN,"Iran, Islamic Republic of",E6,janela sem crise limitrofe,55,0,0
 IRN,"Iran, Islamic Republic of",E7,"deflator presente em t, t-1, t-2",55,0,0
 IRN,"Iran, Islamic Republic of",E8,"deflator ate o limite em t, t-1, t-2",45,0,0
 IRN,"Iran, Islamic Republic of",E9,credito/PIB em t e em t-2,40,0,0
+IRN,"Iran, Islamic Republic of",E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 IRQ,Iraq,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 IRQ,Iraq,E1,fora dos 18 paises da JST,66,0,0
 IRQ,Iraq,E2,populacao de ao menos 1 milhao,66,0,0
@@ -929,6 +1021,7 @@ IRQ,Iraq,E6,janela sem crise limitrofe,55,0,0
 IRQ,Iraq,E7,"deflator presente em t, t-1, t-2",55,0,0
 IRQ,Iraq,E8,"deflator ate o limite em t, t-1, t-2",38,0,0
 IRQ,Iraq,E9,credito/PIB em t e em t-2,20,0,0
+IRQ,Iraq,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",20,0,0
 ISL,Iceland,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 ISL,Iceland,E1,fora dos 18 paises da JST,66,2,1
 ISL,Iceland,E2,populacao de ao menos 1 milhao,0,0,0
@@ -939,6 +1032,7 @@ ISL,Iceland,E6,janela sem crise limitrofe,0,0,0
 ISL,Iceland,E7,"deflator presente em t, t-1, t-2",0,0,0
 ISL,Iceland,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 ISL,Iceland,E9,credito/PIB em t e em t-2,0,0,0
+ISL,Iceland,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 ISR,Israel,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 ISR,Israel,E1,fora dos 18 paises da JST,66,2,1
 ISR,Israel,E2,populacao de ao menos 1 milhao,66,2,1
@@ -949,6 +1043,7 @@ ISR,Israel,E6,janela sem crise limitrofe,50,2,1
 ISR,Israel,E7,"deflator presente em t, t-1, t-2",50,2,1
 ISR,Israel,E8,"deflator ate o limite em t, t-1, t-2",43,0,0
 ISR,Israel,E9,credito/PIB em t e em t-2,43,0,0
+ISR,Israel,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",43,0,0
 ITA,Italy,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 ITA,Italy,E1,fora dos 18 paises da JST,0,0,0
 ITA,Italy,E2,populacao de ao menos 1 milhao,0,0,0
@@ -959,6 +1054,7 @@ ITA,Italy,E6,janela sem crise limitrofe,0,0,0
 ITA,Italy,E7,"deflator presente em t, t-1, t-2",0,0,0
 ITA,Italy,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 ITA,Italy,E9,credito/PIB em t e em t-2,0,0,0
+ITA,Italy,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 JAM,Jamaica,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 JAM,Jamaica,E1,fora dos 18 paises da JST,66,2,1
 JAM,Jamaica,E2,populacao de ao menos 1 milhao,66,2,1
@@ -969,6 +1065,7 @@ JAM,Jamaica,E6,janela sem crise limitrofe,50,2,1
 JAM,Jamaica,E7,"deflator presente em t, t-1, t-2",50,2,1
 JAM,Jamaica,E8,"deflator ate o limite em t, t-1, t-2",45,0,0
 JAM,Jamaica,E9,credito/PIB em t e em t-2,45,0,0
+JAM,Jamaica,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",45,0,0
 JOR,Jordan,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 JOR,Jordan,E1,fora dos 18 paises da JST,66,2,1
 JOR,Jordan,E2,populacao de ao menos 1 milhao,62,2,1
@@ -979,6 +1076,7 @@ JOR,Jordan,E6,janela sem crise limitrofe,50,2,1
 JOR,Jordan,E7,"deflator presente em t, t-1, t-2",40,2,1
 JOR,Jordan,E8,"deflator ate o limite em t, t-1, t-2",40,2,1
 JOR,Jordan,E9,credito/PIB em t e em t-2,40,2,1
+JOR,Jordan,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",40,2,1
 JPN,Japan,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 JPN,Japan,E1,fora dos 18 paises da JST,0,0,0
 JPN,Japan,E2,populacao de ao menos 1 milhao,0,0,0
@@ -989,6 +1087,7 @@ JPN,Japan,E6,janela sem crise limitrofe,0,0,0
 JPN,Japan,E7,"deflator presente em t, t-1, t-2",0,0,0
 JPN,Japan,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 JPN,Japan,E9,credito/PIB em t e em t-2,0,0,0
+JPN,Japan,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 KAZ,Kazakhstan,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 KAZ,Kazakhstan,E1,fora dos 18 paises da JST,66,2,1
 KAZ,Kazakhstan,E2,populacao de ao menos 1 milhao,66,2,1
@@ -999,6 +1098,7 @@ KAZ,Kazakhstan,E6,janela sem crise limitrofe,43,1,1
 KAZ,Kazakhstan,E7,"deflator presente em t, t-1, t-2",19,1,1
 KAZ,Kazakhstan,E8,"deflator ate o limite em t, t-1, t-2",14,1,1
 KAZ,Kazakhstan,E9,credito/PIB em t e em t-2,14,1,1
+KAZ,Kazakhstan,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",14,1,1
 KEN,Kenya,E0,"painel: economias do WDI, t 1960-2025",66,4,2
 KEN,Kenya,E1,fora dos 18 paises da JST,66,4,2
 KEN,Kenya,E2,populacao de ao menos 1 milhao,66,4,2
@@ -1009,6 +1109,7 @@ KEN,Kenya,E6,janela sem crise limitrofe,0,0,0
 KEN,Kenya,E7,"deflator presente em t, t-1, t-2",0,0,0
 KEN,Kenya,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 KEN,Kenya,E9,credito/PIB em t e em t-2,0,0,0
+KEN,Kenya,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 KGZ,Kyrgyz Republic,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 KGZ,Kyrgyz Republic,E1,fora dos 18 paises da JST,66,2,1
 KGZ,Kyrgyz Republic,E2,populacao de ao menos 1 milhao,66,2,1
@@ -1019,6 +1120,7 @@ KGZ,Kyrgyz Republic,E6,janela sem crise limitrofe,50,2,1
 KGZ,Kyrgyz Republic,E7,"deflator presente em t, t-1, t-2",29,2,1
 KGZ,Kyrgyz Republic,E8,"deflator ate o limite em t, t-1, t-2",25,0,0
 KGZ,Kyrgyz Republic,E9,credito/PIB em t e em t-2,24,0,0
+KGZ,Kyrgyz Republic,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",24,0,0
 KHM,Cambodia,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 KHM,Cambodia,E1,fora dos 18 paises da JST,66,0,0
 KHM,Cambodia,E2,populacao de ao menos 1 milhao,66,0,0
@@ -1029,6 +1131,7 @@ KHM,Cambodia,E6,janela sem crise limitrofe,0,0,0
 KHM,Cambodia,E7,"deflator presente em t, t-1, t-2",0,0,0
 KHM,Cambodia,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 KHM,Cambodia,E9,credito/PIB em t e em t-2,0,0,0
+KHM,Cambodia,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 KIR,Kiribati,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 KIR,Kiribati,E1,fora dos 18 paises da JST,66,0,0
 KIR,Kiribati,E2,populacao de ao menos 1 milhao,0,0,0
@@ -1039,6 +1142,7 @@ KIR,Kiribati,E6,janela sem crise limitrofe,0,0,0
 KIR,Kiribati,E7,"deflator presente em t, t-1, t-2",0,0,0
 KIR,Kiribati,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 KIR,Kiribati,E9,credito/PIB em t e em t-2,0,0,0
+KIR,Kiribati,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 KNA,St. Kitts and Nevis,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 KNA,St. Kitts and Nevis,E1,fora dos 18 paises da JST,66,0,0
 KNA,St. Kitts and Nevis,E2,populacao de ao menos 1 milhao,0,0,0
@@ -1049,6 +1153,7 @@ KNA,St. Kitts and Nevis,E6,janela sem crise limitrofe,0,0,0
 KNA,St. Kitts and Nevis,E7,"deflator presente em t, t-1, t-2",0,0,0
 KNA,St. Kitts and Nevis,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 KNA,St. Kitts and Nevis,E9,credito/PIB em t e em t-2,0,0,0
+KNA,St. Kitts and Nevis,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 KOR,Korea,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 KOR,Korea,E1,fora dos 18 paises da JST,66,2,1
 KOR,Korea,E2,populacao de ao menos 1 milhao,66,2,1
@@ -1059,6 +1164,7 @@ KOR,Korea,E6,janela sem crise limitrofe,50,2,1
 KOR,Korea,E7,"deflator presente em t, t-1, t-2",50,2,1
 KOR,Korea,E8,"deflator ate o limite em t, t-1, t-2",50,2,1
 KOR,Korea,E9,credito/PIB em t e em t-2,50,2,1
+KOR,Korea,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",50,2,1
 KWT,Kuwait,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 KWT,Kuwait,E1,fora dos 18 paises da JST,66,2,1
 KWT,Kuwait,E2,populacao de ao menos 1 milhao,52,2,1
@@ -1069,6 +1175,7 @@ KWT,Kuwait,E6,janela sem crise limitrofe,45,2,1
 KWT,Kuwait,E7,"deflator presente em t, t-1, t-2",45,2,1
 KWT,Kuwait,E8,"deflator ate o limite em t, t-1, t-2",39,0,0
 KWT,Kuwait,E9,credito/PIB em t e em t-2,37,0,0
+KWT,Kuwait,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",35,0,0
 LAO,Lao PDR,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 LAO,Lao PDR,E1,fora dos 18 paises da JST,66,0,0
 LAO,Lao PDR,E2,populacao de ao menos 1 milhao,66,0,0
@@ -1079,6 +1186,7 @@ LAO,Lao PDR,E6,janela sem crise limitrofe,0,0,0
 LAO,Lao PDR,E7,"deflator presente em t, t-1, t-2",0,0,0
 LAO,Lao PDR,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 LAO,Lao PDR,E9,credito/PIB em t e em t-2,0,0,0
+LAO,Lao PDR,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 LBN,Lebanon,E0,"painel: economias do WDI, t 1960-2025",66,4,2
 LBN,Lebanon,E1,fora dos 18 paises da JST,66,4,2
 LBN,Lebanon,E2,populacao de ao menos 1 milhao,66,4,2
@@ -1089,6 +1197,7 @@ LBN,Lebanon,E6,janela sem crise limitrofe,45,4,2
 LBN,Lebanon,E7,"deflator presente em t, t-1, t-2",24,2,1
 LBN,Lebanon,E8,"deflator ate o limite em t, t-1, t-2",24,2,1
 LBN,Lebanon,E9,credito/PIB em t e em t-2,23,1,1
+LBN,Lebanon,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",23,1,1
 LBR,Liberia,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 LBR,Liberia,E1,fora dos 18 paises da JST,66,2,1
 LBR,Liberia,E2,populacao de ao menos 1 milhao,66,2,1
@@ -1099,6 +1208,7 @@ LBR,Liberia,E6,janela sem crise limitrofe,0,0,0
 LBR,Liberia,E7,"deflator presente em t, t-1, t-2",0,0,0
 LBR,Liberia,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 LBR,Liberia,E9,credito/PIB em t e em t-2,0,0,0
+LBR,Liberia,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 LBY,Libya,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 LBY,Libya,E1,fora dos 18 paises da JST,66,0,0
 LBY,Libya,E2,populacao de ao menos 1 milhao,66,0,0
@@ -1109,6 +1219,7 @@ LBY,Libya,E6,janela sem crise limitrofe,55,0,0
 LBY,Libya,E7,"deflator presente em t, t-1, t-2",55,0,0
 LBY,Libya,E8,"deflator ate o limite em t, t-1, t-2",49,0,0
 LBY,Libya,E9,credito/PIB em t e em t-2,49,0,0
+LBY,Libya,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",49,0,0
 LCA,St. Lucia,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 LCA,St. Lucia,E1,fora dos 18 paises da JST,66,0,0
 LCA,St. Lucia,E2,populacao de ao menos 1 milhao,0,0,0
@@ -1119,6 +1230,7 @@ LCA,St. Lucia,E6,janela sem crise limitrofe,0,0,0
 LCA,St. Lucia,E7,"deflator presente em t, t-1, t-2",0,0,0
 LCA,St. Lucia,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 LCA,St. Lucia,E9,credito/PIB em t e em t-2,0,0,0
+LCA,St. Lucia,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 LIE,Liechtenstein,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 LIE,Liechtenstein,E1,fora dos 18 paises da JST,66,0,0
 LIE,Liechtenstein,E2,populacao de ao menos 1 milhao,0,0,0
@@ -1129,6 +1241,7 @@ LIE,Liechtenstein,E6,janela sem crise limitrofe,0,0,0
 LIE,Liechtenstein,E7,"deflator presente em t, t-1, t-2",0,0,0
 LIE,Liechtenstein,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 LIE,Liechtenstein,E9,credito/PIB em t e em t-2,0,0,0
+LIE,Liechtenstein,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 LKA,Sri Lanka,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 LKA,Sri Lanka,E1,fora dos 18 paises da JST,66,2,1
 LKA,Sri Lanka,E2,populacao de ao menos 1 milhao,66,2,1
@@ -1139,6 +1252,7 @@ LKA,Sri Lanka,E6,janela sem crise limitrofe,0,0,0
 LKA,Sri Lanka,E7,"deflator presente em t, t-1, t-2",0,0,0
 LKA,Sri Lanka,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 LKA,Sri Lanka,E9,credito/PIB em t e em t-2,0,0,0
+LKA,Sri Lanka,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 LSO,Lesotho,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 LSO,Lesotho,E1,fora dos 18 paises da JST,66,0,0
 LSO,Lesotho,E2,populacao de ao menos 1 milhao,56,0,0
@@ -1149,6 +1263,7 @@ LSO,Lesotho,E6,janela sem crise limitrofe,0,0,0
 LSO,Lesotho,E7,"deflator presente em t, t-1, t-2",0,0,0
 LSO,Lesotho,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 LSO,Lesotho,E9,credito/PIB em t e em t-2,0,0,0
+LSO,Lesotho,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 LTU,Lithuania,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 LTU,Lithuania,E1,fora dos 18 paises da JST,66,2,1
 LTU,Lithuania,E2,populacao de ao menos 1 milhao,66,2,1
@@ -1159,6 +1274,7 @@ LTU,Lithuania,E6,janela sem crise limitrofe,50,2,1
 LTU,Lithuania,E7,"deflator presente em t, t-1, t-2",26,2,1
 LTU,Lithuania,E8,"deflator ate o limite em t, t-1, t-2",24,0,0
 LTU,Lithuania,E9,credito/PIB em t e em t-2,12,0,0
+LTU,Lithuania,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",12,0,0
 LUX,Luxembourg,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 LUX,Luxembourg,E1,fora dos 18 paises da JST,66,2,1
 LUX,Luxembourg,E2,populacao de ao menos 1 milhao,0,0,0
@@ -1169,6 +1285,7 @@ LUX,Luxembourg,E6,janela sem crise limitrofe,0,0,0
 LUX,Luxembourg,E7,"deflator presente em t, t-1, t-2",0,0,0
 LUX,Luxembourg,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 LUX,Luxembourg,E9,credito/PIB em t e em t-2,0,0,0
+LUX,Luxembourg,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 LVA,Latvia,E0,"painel: economias do WDI, t 1960-2025",66,4,2
 LVA,Latvia,E1,fora dos 18 paises da JST,66,4,2
 LVA,Latvia,E2,populacao de ao menos 1 milhao,66,4,2
@@ -1179,6 +1296,7 @@ LVA,Latvia,E6,janela sem crise limitrofe,45,4,2
 LVA,Latvia,E7,"deflator presente em t, t-1, t-2",21,4,2
 LVA,Latvia,E8,"deflator ate o limite em t, t-1, t-2",19,2,1
 LVA,Latvia,E9,credito/PIB em t e em t-2,11,0,0
+LVA,Latvia,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",11,0,0
 MAC,"Macao SAR, China",E0,"painel: economias do WDI, t 1960-2025",66,0,0
 MAC,"Macao SAR, China",E1,fora dos 18 paises da JST,66,0,0
 MAC,"Macao SAR, China",E2,populacao de ao menos 1 milhao,0,0,0
@@ -1189,6 +1307,7 @@ MAC,"Macao SAR, China",E6,janela sem crise limitrofe,0,0,0
 MAC,"Macao SAR, China",E7,"deflator presente em t, t-1, t-2",0,0,0
 MAC,"Macao SAR, China",E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 MAC,"Macao SAR, China",E9,credito/PIB em t e em t-2,0,0,0
+MAC,"Macao SAR, China",E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 MAF,St. Martin (French part),E0,"painel: economias do WDI, t 1960-2025",66,0,0
 MAF,St. Martin (French part),E1,fora dos 18 paises da JST,66,0,0
 MAF,St. Martin (French part),E2,populacao de ao menos 1 milhao,0,0,0
@@ -1199,6 +1318,7 @@ MAF,St. Martin (French part),E6,janela sem crise limitrofe,0,0,0
 MAF,St. Martin (French part),E7,"deflator presente em t, t-1, t-2",0,0,0
 MAF,St. Martin (French part),E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 MAF,St. Martin (French part),E9,credito/PIB em t e em t-2,0,0,0
+MAF,St. Martin (French part),E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 MAR,Morocco,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 MAR,Morocco,E1,fora dos 18 paises da JST,66,2,1
 MAR,Morocco,E2,populacao de ao menos 1 milhao,66,2,1
@@ -1209,6 +1329,7 @@ MAR,Morocco,E6,janela sem crise limitrofe,50,2,1
 MAR,Morocco,E7,"deflator presente em t, t-1, t-2",50,2,1
 MAR,Morocco,E8,"deflator ate o limite em t, t-1, t-2",50,2,1
 MAR,Morocco,E9,credito/PIB em t e em t-2,44,2,1
+MAR,Morocco,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",44,2,1
 MCO,Monaco,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 MCO,Monaco,E1,fora dos 18 paises da JST,66,0,0
 MCO,Monaco,E2,populacao de ao menos 1 milhao,0,0,0
@@ -1219,6 +1340,7 @@ MCO,Monaco,E6,janela sem crise limitrofe,0,0,0
 MCO,Monaco,E7,"deflator presente em t, t-1, t-2",0,0,0
 MCO,Monaco,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 MCO,Monaco,E9,credito/PIB em t e em t-2,0,0,0
+MCO,Monaco,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 MDA,Moldova,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 MDA,Moldova,E1,fora dos 18 paises da JST,66,2,1
 MDA,Moldova,E2,populacao de ao menos 1 milhao,66,2,1
@@ -1229,6 +1351,7 @@ MDA,Moldova,E6,janela sem crise limitrofe,50,2,1
 MDA,Moldova,E7,"deflator presente em t, t-1, t-2",26,2,1
 MDA,Moldova,E8,"deflator ate o limite em t, t-1, t-2",22,2,1
 MDA,Moldova,E9,credito/PIB em t e em t-2,22,2,1
+MDA,Moldova,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",22,2,1
 MDG,Madagascar,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 MDG,Madagascar,E1,fora dos 18 paises da JST,66,2,1
 MDG,Madagascar,E2,populacao de ao menos 1 milhao,66,2,1
@@ -1239,6 +1362,7 @@ MDG,Madagascar,E6,janela sem crise limitrofe,0,0,0
 MDG,Madagascar,E7,"deflator presente em t, t-1, t-2",0,0,0
 MDG,Madagascar,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 MDG,Madagascar,E9,credito/PIB em t e em t-2,0,0,0
+MDG,Madagascar,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 MDV,Maldives,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 MDV,Maldives,E1,fora dos 18 paises da JST,66,0,0
 MDV,Maldives,E2,populacao de ao menos 1 milhao,0,0,0
@@ -1249,6 +1373,7 @@ MDV,Maldives,E6,janela sem crise limitrofe,0,0,0
 MDV,Maldives,E7,"deflator presente em t, t-1, t-2",0,0,0
 MDV,Maldives,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 MDV,Maldives,E9,credito/PIB em t e em t-2,0,0,0
+MDV,Maldives,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 MEX,Mexico,E0,"painel: economias do WDI, t 1960-2025",66,4,2
 MEX,Mexico,E1,fora dos 18 paises da JST,66,4,2
 MEX,Mexico,E2,populacao de ao menos 1 milhao,66,4,2
@@ -1259,6 +1384,7 @@ MEX,Mexico,E6,janela sem crise limitrofe,45,4,2
 MEX,Mexico,E7,"deflator presente em t, t-1, t-2",45,4,2
 MEX,Mexico,E8,"deflator ate o limite em t, t-1, t-2",38,2,2
 MEX,Mexico,E9,credito/PIB em t e em t-2,38,2,2
+MEX,Mexico,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",38,2,2
 MHL,Marshall Islands,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 MHL,Marshall Islands,E1,fora dos 18 paises da JST,66,0,0
 MHL,Marshall Islands,E2,populacao de ao menos 1 milhao,0,0,0
@@ -1269,6 +1395,7 @@ MHL,Marshall Islands,E6,janela sem crise limitrofe,0,0,0
 MHL,Marshall Islands,E7,"deflator presente em t, t-1, t-2",0,0,0
 MHL,Marshall Islands,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 MHL,Marshall Islands,E9,credito/PIB em t e em t-2,0,0,0
+MHL,Marshall Islands,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 MKD,North Macedonia,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 MKD,North Macedonia,E1,fora dos 18 paises da JST,66,2,1
 MKD,North Macedonia,E2,populacao de ao menos 1 milhao,66,2,1
@@ -1279,6 +1406,7 @@ MKD,North Macedonia,E6,janela sem crise limitrofe,50,2,1
 MKD,North Macedonia,E7,"deflator presente em t, t-1, t-2",26,0,0
 MKD,North Macedonia,E8,"deflator ate o limite em t, t-1, t-2",26,0,0
 MKD,North Macedonia,E9,credito/PIB em t e em t-2,26,0,0
+MKD,North Macedonia,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",26,0,0
 MLI,Mali,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 MLI,Mali,E1,fora dos 18 paises da JST,66,2,1
 MLI,Mali,E2,populacao de ao menos 1 milhao,66,2,1
@@ -1289,6 +1417,7 @@ MLI,Mali,E6,janela sem crise limitrofe,0,0,0
 MLI,Mali,E7,"deflator presente em t, t-1, t-2",0,0,0
 MLI,Mali,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 MLI,Mali,E9,credito/PIB em t e em t-2,0,0,0
+MLI,Mali,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 MLT,Malta,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 MLT,Malta,E1,fora dos 18 paises da JST,66,0,0
 MLT,Malta,E2,populacao de ao menos 1 milhao,0,0,0
@@ -1299,6 +1428,7 @@ MLT,Malta,E6,janela sem crise limitrofe,0,0,0
 MLT,Malta,E7,"deflator presente em t, t-1, t-2",0,0,0
 MLT,Malta,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 MLT,Malta,E9,credito/PIB em t e em t-2,0,0,0
+MLT,Malta,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 MMR,Myanmar,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 MMR,Myanmar,E1,fora dos 18 paises da JST,66,0,0
 MMR,Myanmar,E2,populacao de ao menos 1 milhao,66,0,0
@@ -1309,6 +1439,7 @@ MMR,Myanmar,E6,janela sem crise limitrofe,0,0,0
 MMR,Myanmar,E7,"deflator presente em t, t-1, t-2",0,0,0
 MMR,Myanmar,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 MMR,Myanmar,E9,credito/PIB em t e em t-2,0,0,0
+MMR,Myanmar,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 MNE,Montenegro,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 MNE,Montenegro,E1,fora dos 18 paises da JST,66,0,0
 MNE,Montenegro,E2,populacao de ao menos 1 milhao,0,0,0
@@ -1319,6 +1450,7 @@ MNE,Montenegro,E6,janela sem crise limitrofe,0,0,0
 MNE,Montenegro,E7,"deflator presente em t, t-1, t-2",0,0,0
 MNE,Montenegro,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 MNE,Montenegro,E9,credito/PIB em t e em t-2,0,0,0
+MNE,Montenegro,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 MNG,Mongolia,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 MNG,Mongolia,E1,fora dos 18 paises da JST,66,2,1
 MNG,Mongolia,E2,populacao de ao menos 1 milhao,65,2,1
@@ -1329,6 +1461,7 @@ MNG,Mongolia,E6,janela sem crise limitrofe,50,2,1
 MNG,Mongolia,E7,"deflator presente em t, t-1, t-2",35,2,1
 MNG,Mongolia,E8,"deflator ate o limite em t, t-1, t-2",28,2,1
 MNG,Mongolia,E9,credito/PIB em t e em t-2,21,2,1
+MNG,Mongolia,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",21,2,1
 MNP,Northern Mariana Islands,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 MNP,Northern Mariana Islands,E1,fora dos 18 paises da JST,66,0,0
 MNP,Northern Mariana Islands,E2,populacao de ao menos 1 milhao,0,0,0
@@ -1339,6 +1472,7 @@ MNP,Northern Mariana Islands,E6,janela sem crise limitrofe,0,0,0
 MNP,Northern Mariana Islands,E7,"deflator presente em t, t-1, t-2",0,0,0
 MNP,Northern Mariana Islands,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 MNP,Northern Mariana Islands,E9,credito/PIB em t e em t-2,0,0,0
+MNP,Northern Mariana Islands,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 MOZ,Mozambique,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 MOZ,Mozambique,E1,fora dos 18 paises da JST,66,2,1
 MOZ,Mozambique,E2,populacao de ao menos 1 milhao,66,2,1
@@ -1349,6 +1483,7 @@ MOZ,Mozambique,E6,janela sem crise limitrofe,0,0,0
 MOZ,Mozambique,E7,"deflator presente em t, t-1, t-2",0,0,0
 MOZ,Mozambique,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 MOZ,Mozambique,E9,credito/PIB em t e em t-2,0,0,0
+MOZ,Mozambique,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 MRT,Mauritania,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 MRT,Mauritania,E1,fora dos 18 paises da JST,66,2,1
 MRT,Mauritania,E2,populacao de ao menos 1 milhao,59,2,1
@@ -1359,6 +1494,7 @@ MRT,Mauritania,E6,janela sem crise limitrofe,0,0,0
 MRT,Mauritania,E7,"deflator presente em t, t-1, t-2",0,0,0
 MRT,Mauritania,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 MRT,Mauritania,E9,credito/PIB em t e em t-2,0,0,0
+MRT,Mauritania,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 MUS,Mauritius,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 MUS,Mauritius,E1,fora dos 18 paises da JST,66,0,0
 MUS,Mauritius,E2,populacao de ao menos 1 milhao,43,0,0
@@ -1369,6 +1505,7 @@ MUS,Mauritius,E6,janela sem crise limitrofe,41,0,0
 MUS,Mauritius,E7,"deflator presente em t, t-1, t-2",41,0,0
 MUS,Mauritius,E8,"deflator ate o limite em t, t-1, t-2",41,0,0
 MUS,Mauritius,E9,credito/PIB em t e em t-2,41,0,0
+MUS,Mauritius,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",41,0,0
 MWI,Malawi,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 MWI,Malawi,E1,fora dos 18 paises da JST,66,0,0
 MWI,Malawi,E2,populacao de ao menos 1 milhao,66,0,0
@@ -1379,6 +1516,7 @@ MWI,Malawi,E6,janela sem crise limitrofe,0,0,0
 MWI,Malawi,E7,"deflator presente em t, t-1, t-2",0,0,0
 MWI,Malawi,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 MWI,Malawi,E9,credito/PIB em t e em t-2,0,0,0
+MWI,Malawi,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 MYS,Malaysia,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 MYS,Malaysia,E1,fora dos 18 paises da JST,66,2,1
 MYS,Malaysia,E2,populacao de ao menos 1 milhao,66,2,1
@@ -1389,6 +1527,7 @@ MYS,Malaysia,E6,janela sem crise limitrofe,50,2,1
 MYS,Malaysia,E7,"deflator presente em t, t-1, t-2",50,2,1
 MYS,Malaysia,E8,"deflator ate o limite em t, t-1, t-2",50,2,1
 MYS,Malaysia,E9,credito/PIB em t e em t-2,50,2,1
+MYS,Malaysia,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",50,2,1
 NAM,Namibia,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 NAM,Namibia,E1,fora dos 18 paises da JST,66,0,0
 NAM,Namibia,E2,populacao de ao menos 1 milhao,44,0,0
@@ -1399,6 +1538,7 @@ NAM,Namibia,E6,janela sem crise limitrofe,42,0,0
 NAM,Namibia,E7,"deflator presente em t, t-1, t-2",41,0,0
 NAM,Namibia,E8,"deflator ate o limite em t, t-1, t-2",41,0,0
 NAM,Namibia,E9,credito/PIB em t e em t-2,32,0,0
+NAM,Namibia,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",32,0,0
 NCL,New Caledonia,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 NCL,New Caledonia,E1,fora dos 18 paises da JST,66,0,0
 NCL,New Caledonia,E2,populacao de ao menos 1 milhao,0,0,0
@@ -1409,6 +1549,7 @@ NCL,New Caledonia,E6,janela sem crise limitrofe,0,0,0
 NCL,New Caledonia,E7,"deflator presente em t, t-1, t-2",0,0,0
 NCL,New Caledonia,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 NCL,New Caledonia,E9,credito/PIB em t e em t-2,0,0,0
+NCL,New Caledonia,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 NER,Niger,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 NER,Niger,E1,fora dos 18 paises da JST,66,2,1
 NER,Niger,E2,populacao de ao menos 1 milhao,66,2,1
@@ -1419,6 +1560,7 @@ NER,Niger,E6,janela sem crise limitrofe,0,0,0
 NER,Niger,E7,"deflator presente em t, t-1, t-2",0,0,0
 NER,Niger,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 NER,Niger,E9,credito/PIB em t e em t-2,0,0,0
+NER,Niger,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 NGA,Nigeria,E0,"painel: economias do WDI, t 1960-2025",66,4,2
 NGA,Nigeria,E1,fora dos 18 paises da JST,66,4,2
 NGA,Nigeria,E2,populacao de ao menos 1 milhao,66,4,2
@@ -1429,6 +1571,7 @@ NGA,Nigeria,E6,janela sem crise limitrofe,0,0,0
 NGA,Nigeria,E7,"deflator presente em t, t-1, t-2",0,0,0
 NGA,Nigeria,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 NGA,Nigeria,E9,credito/PIB em t e em t-2,0,0,0
+NGA,Nigeria,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 NIC,Nicaragua,E0,"painel: economias do WDI, t 1960-2025",66,4,2
 NIC,Nicaragua,E1,fora dos 18 paises da JST,66,4,2
 NIC,Nicaragua,E2,populacao de ao menos 1 milhao,66,4,2
@@ -1439,6 +1582,7 @@ NIC,Nicaragua,E6,janela sem crise limitrofe,38,4,2
 NIC,Nicaragua,E7,"deflator presente em t, t-1, t-2",38,4,2
 NIC,Nicaragua,E8,"deflator ate o limite em t, t-1, t-2",31,2,1
 NIC,Nicaragua,E9,credito/PIB em t e em t-2,31,2,1
+NIC,Nicaragua,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",31,2,1
 NLD,Netherlands,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 NLD,Netherlands,E1,fora dos 18 paises da JST,0,0,0
 NLD,Netherlands,E2,populacao de ao menos 1 milhao,0,0,0
@@ -1449,6 +1593,7 @@ NLD,Netherlands,E6,janela sem crise limitrofe,0,0,0
 NLD,Netherlands,E7,"deflator presente em t, t-1, t-2",0,0,0
 NLD,Netherlands,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 NLD,Netherlands,E9,credito/PIB em t e em t-2,0,0,0
+NLD,Netherlands,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 NOR,Norway,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 NOR,Norway,E1,fora dos 18 paises da JST,0,0,0
 NOR,Norway,E2,populacao de ao menos 1 milhao,0,0,0
@@ -1459,6 +1604,7 @@ NOR,Norway,E6,janela sem crise limitrofe,0,0,0
 NOR,Norway,E7,"deflator presente em t, t-1, t-2",0,0,0
 NOR,Norway,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 NOR,Norway,E9,credito/PIB em t e em t-2,0,0,0
+NOR,Norway,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 NPL,Nepal,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 NPL,Nepal,E1,fora dos 18 paises da JST,66,2,1
 NPL,Nepal,E2,populacao de ao menos 1 milhao,66,2,1
@@ -1469,6 +1615,7 @@ NPL,Nepal,E6,janela sem crise limitrofe,0,0,0
 NPL,Nepal,E7,"deflator presente em t, t-1, t-2",0,0,0
 NPL,Nepal,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 NPL,Nepal,E9,credito/PIB em t e em t-2,0,0,0
+NPL,Nepal,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 NRU,Naoero,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 NRU,Naoero,E1,fora dos 18 paises da JST,66,0,0
 NRU,Naoero,E2,populacao de ao menos 1 milhao,0,0,0
@@ -1479,6 +1626,7 @@ NRU,Naoero,E6,janela sem crise limitrofe,0,0,0
 NRU,Naoero,E7,"deflator presente em t, t-1, t-2",0,0,0
 NRU,Naoero,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 NRU,Naoero,E9,credito/PIB em t e em t-2,0,0,0
+NRU,Naoero,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 NZL,New Zealand,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 NZL,New Zealand,E1,fora dos 18 paises da JST,66,0,0
 NZL,New Zealand,E2,populacao de ao menos 1 milhao,66,0,0
@@ -1489,6 +1637,7 @@ NZL,New Zealand,E6,janela sem crise limitrofe,55,0,0
 NZL,New Zealand,E7,"deflator presente em t, t-1, t-2",55,0,0
 NZL,New Zealand,E8,"deflator ate o limite em t, t-1, t-2",55,0,0
 NZL,New Zealand,E9,credito/PIB em t e em t-2,51,0,0
+NZL,New Zealand,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",51,0,0
 OMN,Oman,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 OMN,Oman,E1,fora dos 18 paises da JST,66,0,0
 OMN,Oman,E2,populacao de ao menos 1 milhao,46,0,0
@@ -1499,6 +1648,7 @@ OMN,Oman,E6,janela sem crise limitrofe,44,0,0
 OMN,Oman,E7,"deflator presente em t, t-1, t-2",44,0,0
 OMN,Oman,E8,"deflator ate o limite em t, t-1, t-2",38,0,0
 OMN,Oman,E9,credito/PIB em t e em t-2,38,0,0
+OMN,Oman,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",38,0,0
 PAK,Pakistan,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 PAK,Pakistan,E1,fora dos 18 paises da JST,66,0,0
 PAK,Pakistan,E2,populacao de ao menos 1 milhao,66,0,0
@@ -1509,6 +1659,7 @@ PAK,Pakistan,E6,janela sem crise limitrofe,0,0,0
 PAK,Pakistan,E7,"deflator presente em t, t-1, t-2",0,0,0
 PAK,Pakistan,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 PAK,Pakistan,E9,credito/PIB em t e em t-2,0,0,0
+PAK,Pakistan,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 PAN,Panama,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 PAN,Panama,E1,fora dos 18 paises da JST,66,2,1
 PAN,Panama,E2,populacao de ao menos 1 milhao,66,2,1
@@ -1519,6 +1670,7 @@ PAN,Panama,E6,janela sem crise limitrofe,50,2,1
 PAN,Panama,E7,"deflator presente em t, t-1, t-2",50,2,1
 PAN,Panama,E8,"deflator ate o limite em t, t-1, t-2",50,2,1
 PAN,Panama,E9,credito/PIB em t e em t-2,50,2,1
+PAN,Panama,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",50,2,1
 PER,Peru,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 PER,Peru,E1,fora dos 18 paises da JST,66,2,1
 PER,Peru,E2,populacao de ao menos 1 milhao,66,2,1
@@ -1529,6 +1681,7 @@ PER,Peru,E6,janela sem crise limitrofe,50,2,1
 PER,Peru,E7,"deflator presente em t, t-1, t-2",50,2,1
 PER,Peru,E8,"deflator ate o limite em t, t-1, t-2",37,0,0
 PER,Peru,E9,credito/PIB em t e em t-2,37,0,0
+PER,Peru,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",37,0,0
 PHL,Philippines,E0,"painel: economias do WDI, t 1960-2025",66,4,2
 PHL,Philippines,E1,fora dos 18 paises da JST,66,4,2
 PHL,Philippines,E2,populacao de ao menos 1 milhao,66,4,2
@@ -1539,6 +1692,7 @@ PHL,Philippines,E6,janela sem crise limitrofe,45,4,2
 PHL,Philippines,E7,"deflator presente em t, t-1, t-2",45,4,2
 PHL,Philippines,E8,"deflator ate o limite em t, t-1, t-2",45,4,2
 PHL,Philippines,E9,credito/PIB em t e em t-2,45,4,2
+PHL,Philippines,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",45,4,2
 PLW,Palau,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 PLW,Palau,E1,fora dos 18 paises da JST,66,0,0
 PLW,Palau,E2,populacao de ao menos 1 milhao,0,0,0
@@ -1549,6 +1703,7 @@ PLW,Palau,E6,janela sem crise limitrofe,0,0,0
 PLW,Palau,E7,"deflator presente em t, t-1, t-2",0,0,0
 PLW,Palau,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 PLW,Palau,E9,credito/PIB em t e em t-2,0,0,0
+PLW,Palau,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 PNG,Papua New Guinea,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 PNG,Papua New Guinea,E1,fora dos 18 paises da JST,66,0,0
 PNG,Papua New Guinea,E2,populacao de ao menos 1 milhao,66,0,0
@@ -1559,6 +1714,7 @@ PNG,Papua New Guinea,E6,janela sem crise limitrofe,55,0,0
 PNG,Papua New Guinea,E7,"deflator presente em t, t-1, t-2",55,0,0
 PNG,Papua New Guinea,E8,"deflator ate o limite em t, t-1, t-2",52,0,0
 PNG,Papua New Guinea,E9,credito/PIB em t e em t-2,46,0,0
+PNG,Papua New Guinea,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",46,0,0
 POL,Poland,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 POL,Poland,E1,fora dos 18 paises da JST,66,2,1
 POL,Poland,E2,populacao de ao menos 1 milhao,66,2,1
@@ -1569,6 +1725,7 @@ POL,Poland,E6,janela sem crise limitrofe,50,2,1
 POL,Poland,E7,"deflator presente em t, t-1, t-2",27,0,0
 POL,Poland,E8,"deflator ate o limite em t, t-1, t-2",27,0,0
 POL,Poland,E9,credito/PIB em t e em t-2,27,0,0
+POL,Poland,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",27,0,0
 PRI,Puerto Rico (US),E0,"painel: economias do WDI, t 1960-2025",66,0,0
 PRI,Puerto Rico (US),E1,fora dos 18 paises da JST,66,0,0
 PRI,Puerto Rico (US),E2,populacao de ao menos 1 milhao,66,0,0
@@ -1579,6 +1736,7 @@ PRI,Puerto Rico (US),E6,janela sem crise limitrofe,55,0,0
 PRI,Puerto Rico (US),E7,"deflator presente em t, t-1, t-2",55,0,0
 PRI,Puerto Rico (US),E8,"deflator ate o limite em t, t-1, t-2",55,0,0
 PRI,Puerto Rico (US),E9,credito/PIB em t e em t-2,0,0,0
+PRI,Puerto Rico (US),E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 PRK,"Korea, Democratic People’s Republic of",E0,"painel: economias do WDI, t 1960-2025",66,0,0
 PRK,"Korea, Democratic People’s Republic of",E1,fora dos 18 paises da JST,66,0,0
 PRK,"Korea, Democratic People’s Republic of",E2,populacao de ao menos 1 milhao,66,0,0
@@ -1589,6 +1747,7 @@ PRK,"Korea, Democratic People’s Republic of",E6,janela sem crise limitrofe,55,
 PRK,"Korea, Democratic People’s Republic of",E7,"deflator presente em t, t-1, t-2",0,0,0
 PRK,"Korea, Democratic People’s Republic of",E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 PRK,"Korea, Democratic People’s Republic of",E9,credito/PIB em t e em t-2,0,0,0
+PRK,"Korea, Democratic People’s Republic of",E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 PRT,Portugal,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 PRT,Portugal,E1,fora dos 18 paises da JST,0,0,0
 PRT,Portugal,E2,populacao de ao menos 1 milhao,0,0,0
@@ -1599,6 +1758,7 @@ PRT,Portugal,E6,janela sem crise limitrofe,0,0,0
 PRT,Portugal,E7,"deflator presente em t, t-1, t-2",0,0,0
 PRT,Portugal,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 PRT,Portugal,E9,credito/PIB em t e em t-2,0,0,0
+PRT,Portugal,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 PRY,Paraguay,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 PRY,Paraguay,E1,fora dos 18 paises da JST,66,2,1
 PRY,Paraguay,E2,populacao de ao menos 1 milhao,66,2,1
@@ -1609,6 +1769,7 @@ PRY,Paraguay,E6,janela sem crise limitrofe,50,2,1
 PRY,Paraguay,E7,"deflator presente em t, t-1, t-2",50,2,1
 PRY,Paraguay,E8,"deflator ate o limite em t, t-1, t-2",50,2,1
 PRY,Paraguay,E9,credito/PIB em t e em t-2,50,2,1
+PRY,Paraguay,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",50,2,1
 PSE,West Bank and Gaza,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 PSE,West Bank and Gaza,E1,fora dos 18 paises da JST,66,0,0
 PSE,West Bank and Gaza,E2,populacao de ao menos 1 milhao,36,0,0
@@ -1619,6 +1780,7 @@ PSE,West Bank and Gaza,E6,janela sem crise limitrofe,34,0,0
 PSE,West Bank and Gaza,E7,"deflator presente em t, t-1, t-2",27,0,0
 PSE,West Bank and Gaza,E8,"deflator ate o limite em t, t-1, t-2",27,0,0
 PSE,West Bank and Gaza,E9,credito/PIB em t e em t-2,26,0,0
+PSE,West Bank and Gaza,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",26,0,0
 PYF,French Polynesia,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 PYF,French Polynesia,E1,fora dos 18 paises da JST,66,0,0
 PYF,French Polynesia,E2,populacao de ao menos 1 milhao,0,0,0
@@ -1629,6 +1791,7 @@ PYF,French Polynesia,E6,janela sem crise limitrofe,0,0,0
 PYF,French Polynesia,E7,"deflator presente em t, t-1, t-2",0,0,0
 PYF,French Polynesia,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 PYF,French Polynesia,E9,credito/PIB em t e em t-2,0,0,0
+PYF,French Polynesia,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 QAT,Qatar,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 QAT,Qatar,E1,fora dos 18 paises da JST,66,0,0
 QAT,Qatar,E2,populacao de ao menos 1 milhao,20,0,0
@@ -1639,6 +1802,7 @@ QAT,Qatar,E6,janela sem crise limitrofe,18,0,0
 QAT,Qatar,E7,"deflator presente em t, t-1, t-2",18,0,0
 QAT,Qatar,E8,"deflator ate o limite em t, t-1, t-2",18,0,0
 QAT,Qatar,E9,credito/PIB em t e em t-2,18,0,0
+QAT,Qatar,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",18,0,0
 ROU,Romania,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 ROU,Romania,E1,fora dos 18 paises da JST,66,2,1
 ROU,Romania,E2,populacao de ao menos 1 milhao,66,2,1
@@ -1649,6 +1813,7 @@ ROU,Romania,E6,janela sem crise limitrofe,50,2,1
 ROU,Romania,E7,"deflator presente em t, t-1, t-2",26,2,1
 ROU,Romania,E8,"deflator ate o limite em t, t-1, t-2",21,0,0
 ROU,Romania,E9,credito/PIB em t e em t-2,21,0,0
+ROU,Romania,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",21,0,0
 RUS,Russian Federation,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 RUS,Russian Federation,E1,fora dos 18 paises da JST,66,2,1
 RUS,Russian Federation,E2,populacao de ao menos 1 milhao,66,2,1
@@ -1659,6 +1824,7 @@ RUS,Russian Federation,E6,janela sem crise limitrofe,43,2,1
 RUS,Russian Federation,E7,"deflator presente em t, t-1, t-2",20,2,1
 RUS,Russian Federation,E8,"deflator ate o limite em t, t-1, t-2",14,0,0
 RUS,Russian Federation,E9,credito/PIB em t e em t-2,12,0,0
+RUS,Russian Federation,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",12,0,0
 RWA,Rwanda,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 RWA,Rwanda,E1,fora dos 18 paises da JST,66,0,0
 RWA,Rwanda,E2,populacao de ao menos 1 milhao,66,0,0
@@ -1669,6 +1835,7 @@ RWA,Rwanda,E6,janela sem crise limitrofe,0,0,0
 RWA,Rwanda,E7,"deflator presente em t, t-1, t-2",0,0,0
 RWA,Rwanda,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 RWA,Rwanda,E9,credito/PIB em t e em t-2,0,0,0
+RWA,Rwanda,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 SAU,Saudi Arabia,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 SAU,Saudi Arabia,E1,fora dos 18 paises da JST,66,0,0
 SAU,Saudi Arabia,E2,populacao de ao menos 1 milhao,66,0,0
@@ -1679,6 +1846,7 @@ SAU,Saudi Arabia,E6,janela sem crise limitrofe,55,0,0
 SAU,Saudi Arabia,E7,"deflator presente em t, t-1, t-2",55,0,0
 SAU,Saudi Arabia,E8,"deflator ate o limite em t, t-1, t-2",52,0,0
 SAU,Saudi Arabia,E9,credito/PIB em t e em t-2,46,0,0
+SAU,Saudi Arabia,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",46,0,0
 SDN,Sudan,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 SDN,Sudan,E1,fora dos 18 paises da JST,66,0,0
 SDN,Sudan,E2,populacao de ao menos 1 milhao,66,0,0
@@ -1689,6 +1857,7 @@ SDN,Sudan,E6,janela sem crise limitrofe,0,0,0
 SDN,Sudan,E7,"deflator presente em t, t-1, t-2",0,0,0
 SDN,Sudan,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 SDN,Sudan,E9,credito/PIB em t e em t-2,0,0,0
+SDN,Sudan,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 SEN,Senegal,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 SEN,Senegal,E1,fora dos 18 paises da JST,66,2,1
 SEN,Senegal,E2,populacao de ao menos 1 milhao,66,2,1
@@ -1699,6 +1868,7 @@ SEN,Senegal,E6,janela sem crise limitrofe,50,2,1
 SEN,Senegal,E7,"deflator presente em t, t-1, t-2",50,2,1
 SEN,Senegal,E8,"deflator ate o limite em t, t-1, t-2",50,2,1
 SEN,Senegal,E9,credito/PIB em t e em t-2,50,2,1
+SEN,Senegal,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",50,2,1
 SGP,Singapore,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 SGP,Singapore,E1,fora dos 18 paises da JST,66,0,0
 SGP,Singapore,E2,populacao de ao menos 1 milhao,66,0,0
@@ -1709,6 +1879,7 @@ SGP,Singapore,E6,janela sem crise limitrofe,55,0,0
 SGP,Singapore,E7,"deflator presente em t, t-1, t-2",55,0,0
 SGP,Singapore,E8,"deflator ate o limite em t, t-1, t-2",55,0,0
 SGP,Singapore,E9,credito/PIB em t e em t-2,52,0,0
+SGP,Singapore,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",52,0,0
 SLB,Solomon Islands,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 SLB,Solomon Islands,E1,fora dos 18 paises da JST,66,0,0
 SLB,Solomon Islands,E2,populacao de ao menos 1 milhao,0,0,0
@@ -1719,6 +1890,7 @@ SLB,Solomon Islands,E6,janela sem crise limitrofe,0,0,0
 SLB,Solomon Islands,E7,"deflator presente em t, t-1, t-2",0,0,0
 SLB,Solomon Islands,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 SLB,Solomon Islands,E9,credito/PIB em t e em t-2,0,0,0
+SLB,Solomon Islands,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 SLE,Sierra Leone,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 SLE,Sierra Leone,E1,fora dos 18 paises da JST,66,2,1
 SLE,Sierra Leone,E2,populacao de ao menos 1 milhao,66,2,1
@@ -1729,6 +1901,7 @@ SLE,Sierra Leone,E6,janela sem crise limitrofe,0,0,0
 SLE,Sierra Leone,E7,"deflator presente em t, t-1, t-2",0,0,0
 SLE,Sierra Leone,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 SLE,Sierra Leone,E9,credito/PIB em t e em t-2,0,0,0
+SLE,Sierra Leone,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 SLV,El Salvador,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 SLV,El Salvador,E1,fora dos 18 paises da JST,66,2,1
 SLV,El Salvador,E2,populacao de ao menos 1 milhao,66,2,1
@@ -1739,6 +1912,7 @@ SLV,El Salvador,E6,janela sem crise limitrofe,50,2,1
 SLV,El Salvador,E7,"deflator presente em t, t-1, t-2",50,2,1
 SLV,El Salvador,E8,"deflator ate o limite em t, t-1, t-2",50,2,1
 SLV,El Salvador,E9,credito/PIB em t e em t-2,50,2,1
+SLV,El Salvador,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",50,2,1
 SMR,San Marino,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 SMR,San Marino,E1,fora dos 18 paises da JST,66,0,0
 SMR,San Marino,E2,populacao de ao menos 1 milhao,0,0,0
@@ -1749,6 +1923,7 @@ SMR,San Marino,E6,janela sem crise limitrofe,0,0,0
 SMR,San Marino,E7,"deflator presente em t, t-1, t-2",0,0,0
 SMR,San Marino,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 SMR,San Marino,E9,credito/PIB em t e em t-2,0,0,0
+SMR,San Marino,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 SOM,"Somalia, Fed. Rep.",E0,"painel: economias do WDI, t 1960-2025",66,0,0
 SOM,"Somalia, Fed. Rep.",E1,fora dos 18 paises da JST,66,0,0
 SOM,"Somalia, Fed. Rep.",E2,populacao de ao menos 1 milhao,66,0,0
@@ -1759,6 +1934,7 @@ SOM,"Somalia, Fed. Rep.",E6,janela sem crise limitrofe,0,0,0
 SOM,"Somalia, Fed. Rep.",E7,"deflator presente em t, t-1, t-2",0,0,0
 SOM,"Somalia, Fed. Rep.",E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 SOM,"Somalia, Fed. Rep.",E9,credito/PIB em t e em t-2,0,0,0
+SOM,"Somalia, Fed. Rep.",E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 SRB,Serbia,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 SRB,Serbia,E1,fora dos 18 paises da JST,66,0,0
 SRB,Serbia,E2,populacao de ao menos 1 milhao,66,0,0
@@ -1769,6 +1945,7 @@ SRB,Serbia,E6,janela sem crise limitrofe,55,0,0
 SRB,Serbia,E7,"deflator presente em t, t-1, t-2",26,0,0
 SRB,Serbia,E8,"deflator ate o limite em t, t-1, t-2",21,0,0
 SRB,Serbia,E9,credito/PIB em t e em t-2,21,0,0
+SRB,Serbia,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",21,0,0
 SSD,South Sudan,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 SSD,South Sudan,E1,fora dos 18 paises da JST,66,0,0
 SSD,South Sudan,E2,populacao de ao menos 1 milhao,66,0,0
@@ -1779,6 +1956,7 @@ SSD,South Sudan,E6,janela sem crise limitrofe,55,0,0
 SSD,South Sudan,E7,"deflator presente em t, t-1, t-2",5,0,0
 SSD,South Sudan,E8,"deflator ate o limite em t, t-1, t-2",2,0,0
 SSD,South Sudan,E9,credito/PIB em t e em t-2,1,0,0
+SSD,South Sudan,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",1,0,0
 STP,São Tomé and Principe,E0,"painel: economias do WDI, t 1960-2025",66,4,2
 STP,São Tomé and Principe,E1,fora dos 18 paises da JST,66,4,2
 STP,São Tomé and Principe,E2,populacao de ao menos 1 milhao,0,0,0
@@ -1789,6 +1967,7 @@ STP,São Tomé and Principe,E6,janela sem crise limitrofe,0,0,0
 STP,São Tomé and Principe,E7,"deflator presente em t, t-1, t-2",0,0,0
 STP,São Tomé and Principe,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 STP,São Tomé and Principe,E9,credito/PIB em t e em t-2,0,0,0
+STP,São Tomé and Principe,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 SUR,Suriname,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 SUR,Suriname,E1,fora dos 18 paises da JST,66,0,0
 SUR,Suriname,E2,populacao de ao menos 1 milhao,0,0,0
@@ -1799,6 +1978,7 @@ SUR,Suriname,E6,janela sem crise limitrofe,0,0,0
 SUR,Suriname,E7,"deflator presente em t, t-1, t-2",0,0,0
 SUR,Suriname,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 SUR,Suriname,E9,credito/PIB em t e em t-2,0,0,0
+SUR,Suriname,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 SVK,Slovak Republic,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 SVK,Slovak Republic,E1,fora dos 18 paises da JST,66,2,1
 SVK,Slovak Republic,E2,populacao de ao menos 1 milhao,66,2,1
@@ -1809,6 +1989,7 @@ SVK,Slovak Republic,E6,janela sem crise limitrofe,50,2,1
 SVK,Slovak Republic,E7,"deflator presente em t, t-1, t-2",26,2,1
 SVK,Slovak Republic,E8,"deflator ate o limite em t, t-1, t-2",26,2,1
 SVK,Slovak Republic,E9,credito/PIB em t e em t-2,16,0,0
+SVK,Slovak Republic,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",16,0,0
 SVN,Slovenia,E0,"painel: economias do WDI, t 1960-2025",66,4,2
 SVN,Slovenia,E1,fora dos 18 paises da JST,66,4,2
 SVN,Slovenia,E2,populacao de ao menos 1 milhao,66,4,2
@@ -1819,6 +2000,7 @@ SVN,Slovenia,E6,janela sem crise limitrofe,45,4,2
 SVN,Slovenia,E7,"deflator presente em t, t-1, t-2",22,2,1
 SVN,Slovenia,E8,"deflator ate o limite em t, t-1, t-2",22,2,1
 SVN,Slovenia,E9,credito/PIB em t e em t-2,13,2,1
+SVN,Slovenia,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",13,2,1
 SWE,Sweden,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 SWE,Sweden,E1,fora dos 18 paises da JST,0,0,0
 SWE,Sweden,E2,populacao de ao menos 1 milhao,0,0,0
@@ -1829,6 +2011,7 @@ SWE,Sweden,E6,janela sem crise limitrofe,0,0,0
 SWE,Sweden,E7,"deflator presente em t, t-1, t-2",0,0,0
 SWE,Sweden,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 SWE,Sweden,E9,credito/PIB em t e em t-2,0,0,0
+SWE,Sweden,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 SWZ,Eswatini,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 SWZ,Eswatini,E1,fora dos 18 paises da JST,66,2,1
 SWZ,Eswatini,E2,populacao de ao menos 1 milhao,29,0,0
@@ -1839,6 +2022,7 @@ SWZ,Eswatini,E6,janela sem crise limitrofe,24,0,0
 SWZ,Eswatini,E7,"deflator presente em t, t-1, t-2",24,0,0
 SWZ,Eswatini,E8,"deflator ate o limite em t, t-1, t-2",24,0,0
 SWZ,Eswatini,E9,credito/PIB em t e em t-2,24,0,0
+SWZ,Eswatini,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",24,0,0
 SXM,Sint Maarten (Dutch part),E0,"painel: economias do WDI, t 1960-2025",66,0,0
 SXM,Sint Maarten (Dutch part),E1,fora dos 18 paises da JST,66,0,0
 SXM,Sint Maarten (Dutch part),E2,populacao de ao menos 1 milhao,0,0,0
@@ -1849,6 +2033,7 @@ SXM,Sint Maarten (Dutch part),E6,janela sem crise limitrofe,0,0,0
 SXM,Sint Maarten (Dutch part),E7,"deflator presente em t, t-1, t-2",0,0,0
 SXM,Sint Maarten (Dutch part),E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 SXM,Sint Maarten (Dutch part),E9,credito/PIB em t e em t-2,0,0,0
+SXM,Sint Maarten (Dutch part),E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 SYC,Seychelles,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 SYC,Seychelles,E1,fora dos 18 paises da JST,66,0,0
 SYC,Seychelles,E2,populacao de ao menos 1 milhao,0,0,0
@@ -1859,6 +2044,7 @@ SYC,Seychelles,E6,janela sem crise limitrofe,0,0,0
 SYC,Seychelles,E7,"deflator presente em t, t-1, t-2",0,0,0
 SYC,Seychelles,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 SYC,Seychelles,E9,credito/PIB em t e em t-2,0,0,0
+SYC,Seychelles,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 SYR,Syrian Arab Republic,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 SYR,Syrian Arab Republic,E1,fora dos 18 paises da JST,66,0,0
 SYR,Syrian Arab Republic,E2,populacao de ao menos 1 milhao,66,0,0
@@ -1869,6 +2055,7 @@ SYR,Syrian Arab Republic,E6,janela sem crise limitrofe,55,0,0
 SYR,Syrian Arab Republic,E7,"deflator presente em t, t-1, t-2",54,0,0
 SYR,Syrian Arab Republic,E8,"deflator ate o limite em t, t-1, t-2",51,0,0
 SYR,Syrian Arab Republic,E9,credito/PIB em t e em t-2,43,0,0
+SYR,Syrian Arab Republic,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",43,0,0
 TCA,Turks and Caicos Islands,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 TCA,Turks and Caicos Islands,E1,fora dos 18 paises da JST,66,0,0
 TCA,Turks and Caicos Islands,E2,populacao de ao menos 1 milhao,0,0,0
@@ -1879,6 +2066,7 @@ TCA,Turks and Caicos Islands,E6,janela sem crise limitrofe,0,0,0
 TCA,Turks and Caicos Islands,E7,"deflator presente em t, t-1, t-2",0,0,0
 TCA,Turks and Caicos Islands,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 TCA,Turks and Caicos Islands,E9,credito/PIB em t e em t-2,0,0,0
+TCA,Turks and Caicos Islands,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 TCD,Chad,E0,"painel: economias do WDI, t 1960-2025",66,6,3
 TCD,Chad,E1,fora dos 18 paises da JST,66,6,3
 TCD,Chad,E2,populacao de ao menos 1 milhao,66,6,3
@@ -1889,6 +2077,7 @@ TCD,Chad,E6,janela sem crise limitrofe,0,0,0
 TCD,Chad,E7,"deflator presente em t, t-1, t-2",0,0,0
 TCD,Chad,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 TCD,Chad,E9,credito/PIB em t e em t-2,0,0,0
+TCD,Chad,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 TGO,Togo,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 TGO,Togo,E1,fora dos 18 paises da JST,66,2,1
 TGO,Togo,E2,populacao de ao menos 1 milhao,66,2,1
@@ -1899,6 +2088,7 @@ TGO,Togo,E6,janela sem crise limitrofe,0,0,0
 TGO,Togo,E7,"deflator presente em t, t-1, t-2",0,0,0
 TGO,Togo,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 TGO,Togo,E9,credito/PIB em t e em t-2,0,0,0
+TGO,Togo,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 THA,Thailand,E0,"painel: economias do WDI, t 1960-2025",66,4,2
 THA,Thailand,E1,fora dos 18 paises da JST,66,4,2
 THA,Thailand,E2,populacao de ao menos 1 milhao,66,4,2
@@ -1909,6 +2099,7 @@ THA,Thailand,E6,janela sem crise limitrofe,45,4,2
 THA,Thailand,E7,"deflator presente em t, t-1, t-2",45,4,2
 THA,Thailand,E8,"deflator ate o limite em t, t-1, t-2",45,4,2
 THA,Thailand,E9,credito/PIB em t e em t-2,45,4,2
+THA,Thailand,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",45,4,2
 TJK,Tajikistan,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 TJK,Tajikistan,E1,fora dos 18 paises da JST,66,2,1
 TJK,Tajikistan,E2,populacao de ao menos 1 milhao,66,2,1
@@ -1919,6 +2110,7 @@ TJK,Tajikistan,E6,janela sem crise limitrofe,50,2,1
 TJK,Tajikistan,E7,"deflator presente em t, t-1, t-2",31,2,1
 TJK,Tajikistan,E8,"deflator ate o limite em t, t-1, t-2",21,2,1
 TJK,Tajikistan,E9,credito/PIB em t e em t-2,18,2,1
+TJK,Tajikistan,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",18,2,1
 TKM,Turkmenistan,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 TKM,Turkmenistan,E1,fora dos 18 paises da JST,66,0,0
 TKM,Turkmenistan,E2,populacao de ao menos 1 milhao,66,0,0
@@ -1929,6 +2121,7 @@ TKM,Turkmenistan,E6,janela sem crise limitrofe,55,0,0
 TKM,Turkmenistan,E7,"deflator presente em t, t-1, t-2",34,0,0
 TKM,Turkmenistan,E8,"deflator ate o limite em t, t-1, t-2",22,0,0
 TKM,Turkmenistan,E9,credito/PIB em t e em t-2,0,0,0
+TKM,Turkmenistan,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 TLS,Timor-Leste,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 TLS,Timor-Leste,E1,fora dos 18 paises da JST,66,0,0
 TLS,Timor-Leste,E2,populacao de ao menos 1 milhao,19,0,0
@@ -1939,6 +2132,7 @@ TLS,Timor-Leste,E6,janela sem crise limitrofe,0,0,0
 TLS,Timor-Leste,E7,"deflator presente em t, t-1, t-2",0,0,0
 TLS,Timor-Leste,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 TLS,Timor-Leste,E9,credito/PIB em t e em t-2,0,0,0
+TLS,Timor-Leste,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 TON,Tonga,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 TON,Tonga,E1,fora dos 18 paises da JST,66,0,0
 TON,Tonga,E2,populacao de ao menos 1 milhao,0,0,0
@@ -1949,6 +2143,7 @@ TON,Tonga,E6,janela sem crise limitrofe,0,0,0
 TON,Tonga,E7,"deflator presente em t, t-1, t-2",0,0,0
 TON,Tonga,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 TON,Tonga,E9,credito/PIB em t e em t-2,0,0,0
+TON,Tonga,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 TTO,Trinidad and Tobago,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 TTO,Trinidad and Tobago,E1,fora dos 18 paises da JST,66,0,0
 TTO,Trinidad and Tobago,E2,populacao de ao menos 1 milhao,55,0,0
@@ -1959,6 +2154,7 @@ TTO,Trinidad and Tobago,E6,janela sem crise limitrofe,53,0,0
 TTO,Trinidad and Tobago,E7,"deflator presente em t, t-1, t-2",53,0,0
 TTO,Trinidad and Tobago,E8,"deflator ate o limite em t, t-1, t-2",50,0,0
 TTO,Trinidad and Tobago,E9,credito/PIB em t e em t-2,50,0,0
+TTO,Trinidad and Tobago,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",50,0,0
 TUN,Tunisia,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 TUN,Tunisia,E1,fora dos 18 paises da JST,66,2,1
 TUN,Tunisia,E2,populacao de ao menos 1 milhao,66,2,1
@@ -1969,6 +2165,7 @@ TUN,Tunisia,E6,janela sem crise limitrofe,50,2,1
 TUN,Tunisia,E7,"deflator presente em t, t-1, t-2",50,2,1
 TUN,Tunisia,E8,"deflator ate o limite em t, t-1, t-2",50,2,1
 TUN,Tunisia,E9,credito/PIB em t e em t-2,50,2,1
+TUN,Tunisia,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",50,2,1
 TUR,Türkiye,E0,"painel: economias do WDI, t 1960-2025",66,4,2
 TUR,Türkiye,E1,fora dos 18 paises da JST,66,4,2
 TUR,Türkiye,E2,populacao de ao menos 1 milhao,66,4,2
@@ -1979,6 +2176,7 @@ TUR,Türkiye,E6,janela sem crise limitrofe,45,4,2
 TUR,Türkiye,E7,"deflator presente em t, t-1, t-2",45,4,2
 TUR,Türkiye,E8,"deflator ate o limite em t, t-1, t-2",26,0,0
 TUR,Türkiye,E9,credito/PIB em t e em t-2,26,0,0
+TUR,Türkiye,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",26,0,0
 TUV,Tuvalu,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 TUV,Tuvalu,E1,fora dos 18 paises da JST,66,0,0
 TUV,Tuvalu,E2,populacao de ao menos 1 milhao,0,0,0
@@ -1989,6 +2187,7 @@ TUV,Tuvalu,E6,janela sem crise limitrofe,0,0,0
 TUV,Tuvalu,E7,"deflator presente em t, t-1, t-2",0,0,0
 TUV,Tuvalu,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 TUV,Tuvalu,E9,credito/PIB em t e em t-2,0,0,0
+TUV,Tuvalu,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 TZA,Tanzania,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 TZA,Tanzania,E1,fora dos 18 paises da JST,66,2,1
 TZA,Tanzania,E2,populacao de ao menos 1 milhao,66,2,1
@@ -1999,6 +2198,7 @@ TZA,Tanzania,E6,janela sem crise limitrofe,0,0,0
 TZA,Tanzania,E7,"deflator presente em t, t-1, t-2",0,0,0
 TZA,Tanzania,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 TZA,Tanzania,E9,credito/PIB em t e em t-2,0,0,0
+TZA,Tanzania,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 UGA,Uganda,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 UGA,Uganda,E1,fora dos 18 paises da JST,66,2,1
 UGA,Uganda,E2,populacao de ao menos 1 milhao,66,2,1
@@ -2009,6 +2209,7 @@ UGA,Uganda,E6,janela sem crise limitrofe,0,0,0
 UGA,Uganda,E7,"deflator presente em t, t-1, t-2",0,0,0
 UGA,Uganda,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 UGA,Uganda,E9,credito/PIB em t e em t-2,0,0,0
+UGA,Uganda,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 UKR,Ukraine,E0,"painel: economias do WDI, t 1960-2025",66,6,3
 UKR,Ukraine,E1,fora dos 18 paises da JST,66,6,3
 UKR,Ukraine,E2,populacao de ao menos 1 milhao,66,6,3
@@ -2019,6 +2220,7 @@ UKR,Ukraine,E6,janela sem crise limitrofe,40,5,3
 UKR,Ukraine,E7,"deflator presente em t, t-1, t-2",19,5,3
 UKR,Ukraine,E8,"deflator ate o limite em t, t-1, t-2",12,3,2
 UKR,Ukraine,E9,credito/PIB em t e em t-2,11,3,2
+UKR,Ukraine,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",11,3,2
 URY,Uruguay,E0,"painel: economias do WDI, t 1960-2025",66,4,2
 URY,Uruguay,E1,fora dos 18 paises da JST,66,4,2
 URY,Uruguay,E2,populacao de ao menos 1 milhao,66,4,2
@@ -2029,6 +2231,7 @@ URY,Uruguay,E6,janela sem crise limitrofe,45,4,2
 URY,Uruguay,E7,"deflator presente em t, t-1, t-2",45,4,2
 URY,Uruguay,E8,"deflator ate o limite em t, t-1, t-2",22,2,1
 URY,Uruguay,E9,credito/PIB em t e em t-2,22,2,1
+URY,Uruguay,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",22,2,1
 USA,United States,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 USA,United States,E1,fora dos 18 paises da JST,0,0,0
 USA,United States,E2,populacao de ao menos 1 milhao,0,0,0
@@ -2039,6 +2242,7 @@ USA,United States,E6,janela sem crise limitrofe,0,0,0
 USA,United States,E7,"deflator presente em t, t-1, t-2",0,0,0
 USA,United States,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 USA,United States,E9,credito/PIB em t e em t-2,0,0,0
+USA,United States,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 UZB,Uzbekistan,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 UZB,Uzbekistan,E1,fora dos 18 paises da JST,66,0,0
 UZB,Uzbekistan,E2,populacao de ao menos 1 milhao,66,0,0
@@ -2049,6 +2253,7 @@ UZB,Uzbekistan,E6,janela sem crise limitrofe,55,0,0
 UZB,Uzbekistan,E7,"deflator presente em t, t-1, t-2",34,0,0
 UZB,Uzbekistan,E8,"deflator ate o limite em t, t-1, t-2",17,0,0
 UZB,Uzbekistan,E9,credito/PIB em t e em t-2,9,0,0
+UZB,Uzbekistan,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",9,0,0
 VCT,St. Vincent and the Grenadines,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 VCT,St. Vincent and the Grenadines,E1,fora dos 18 paises da JST,66,0,0
 VCT,St. Vincent and the Grenadines,E2,populacao de ao menos 1 milhao,0,0,0
@@ -2059,6 +2264,7 @@ VCT,St. Vincent and the Grenadines,E6,janela sem crise limitrofe,0,0,0
 VCT,St. Vincent and the Grenadines,E7,"deflator presente em t, t-1, t-2",0,0,0
 VCT,St. Vincent and the Grenadines,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 VCT,St. Vincent and the Grenadines,E9,credito/PIB em t e em t-2,0,0,0
+VCT,St. Vincent and the Grenadines,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 VEN,"Venezuela, República Bolivariana de",E0,"painel: economias do WDI, t 1960-2025",66,2,1
 VEN,"Venezuela, República Bolivariana de",E1,fora dos 18 paises da JST,66,2,1
 VEN,"Venezuela, República Bolivariana de",E2,populacao de ao menos 1 milhao,66,2,1
@@ -2069,6 +2275,7 @@ VEN,"Venezuela, República Bolivariana de",E6,janela sem crise limitrofe,50,2,1
 VEN,"Venezuela, República Bolivariana de",E7,"deflator presente em t, t-1, t-2",50,2,1
 VEN,"Venezuela, República Bolivariana de",E8,"deflator ate o limite em t, t-1, t-2",30,1,1
 VEN,"Venezuela, República Bolivariana de",E9,credito/PIB em t e em t-2,30,1,1
+VEN,"Venezuela, República Bolivariana de",E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",30,1,1
 VGB,British Virgin Islands,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 VGB,British Virgin Islands,E1,fora dos 18 paises da JST,66,0,0
 VGB,British Virgin Islands,E2,populacao de ao menos 1 milhao,0,0,0
@@ -2079,6 +2286,7 @@ VGB,British Virgin Islands,E6,janela sem crise limitrofe,0,0,0
 VGB,British Virgin Islands,E7,"deflator presente em t, t-1, t-2",0,0,0
 VGB,British Virgin Islands,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 VGB,British Virgin Islands,E9,credito/PIB em t e em t-2,0,0,0
+VGB,British Virgin Islands,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 VIR,Virgin Islands (US),E0,"painel: economias do WDI, t 1960-2025",66,0,0
 VIR,Virgin Islands (US),E1,fora dos 18 paises da JST,66,0,0
 VIR,Virgin Islands (US),E2,populacao de ao menos 1 milhao,0,0,0
@@ -2089,6 +2297,7 @@ VIR,Virgin Islands (US),E6,janela sem crise limitrofe,0,0,0
 VIR,Virgin Islands (US),E7,"deflator presente em t, t-1, t-2",0,0,0
 VIR,Virgin Islands (US),E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 VIR,Virgin Islands (US),E9,credito/PIB em t e em t-2,0,0,0
+VIR,Virgin Islands (US),E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 VNM,Viet Nam,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 VNM,Viet Nam,E1,fora dos 18 paises da JST,66,2,1
 VNM,Viet Nam,E2,populacao de ao menos 1 milhao,66,2,1
@@ -2099,6 +2308,7 @@ VNM,Viet Nam,E6,janela sem crise limitrofe,0,0,0
 VNM,Viet Nam,E7,"deflator presente em t, t-1, t-2",0,0,0
 VNM,Viet Nam,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 VNM,Viet Nam,E9,credito/PIB em t e em t-2,0,0,0
+VNM,Viet Nam,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 VUT,Vanuatu,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 VUT,Vanuatu,E1,fora dos 18 paises da JST,66,0,0
 VUT,Vanuatu,E2,populacao de ao menos 1 milhao,0,0,0
@@ -2109,6 +2319,7 @@ VUT,Vanuatu,E6,janela sem crise limitrofe,0,0,0
 VUT,Vanuatu,E7,"deflator presente em t, t-1, t-2",0,0,0
 VUT,Vanuatu,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 VUT,Vanuatu,E9,credito/PIB em t e em t-2,0,0,0
+VUT,Vanuatu,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 WSM,Samoa,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 WSM,Samoa,E1,fora dos 18 paises da JST,66,0,0
 WSM,Samoa,E2,populacao de ao menos 1 milhao,0,0,0
@@ -2119,6 +2330,7 @@ WSM,Samoa,E6,janela sem crise limitrofe,0,0,0
 WSM,Samoa,E7,"deflator presente em t, t-1, t-2",0,0,0
 WSM,Samoa,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 WSM,Samoa,E9,credito/PIB em t e em t-2,0,0,0
+WSM,Samoa,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 XKX,Kosovo,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 XKX,Kosovo,E1,fora dos 18 paises da JST,66,0,0
 XKX,Kosovo,E2,populacao de ao menos 1 milhao,65,0,0
@@ -2129,6 +2341,7 @@ XKX,Kosovo,E6,janela sem crise limitrofe,55,0,0
 XKX,Kosovo,E7,"deflator presente em t, t-1, t-2",13,0,0
 XKX,Kosovo,E8,"deflator ate o limite em t, t-1, t-2",13,0,0
 XKX,Kosovo,E9,credito/PIB em t e em t-2,13,0,0
+XKX,Kosovo,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",13,0,0
 YEM,"Yemen, Republic of",E0,"painel: economias do WDI, t 1960-2025",66,2,1
 YEM,"Yemen, Republic of",E1,fora dos 18 paises da JST,66,2,1
 YEM,"Yemen, Republic of",E2,populacao de ao menos 1 milhao,66,2,1
@@ -2139,6 +2352,7 @@ YEM,"Yemen, Republic of",E6,janela sem crise limitrofe,50,2,1
 YEM,"Yemen, Republic of",E7,"deflator presente em t, t-1, t-2",21,2,1
 YEM,"Yemen, Republic of",E8,"deflator ate o limite em t, t-1, t-2",17,1,1
 YEM,"Yemen, Republic of",E9,credito/PIB em t e em t-2,15,1,1
+YEM,"Yemen, Republic of",E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",15,1,1
 ZAF,South Africa,E0,"painel: economias do WDI, t 1960-2025",66,0,0
 ZAF,South Africa,E1,fora dos 18 paises da JST,66,0,0
 ZAF,South Africa,E2,populacao de ao menos 1 milhao,66,0,0
@@ -2149,6 +2363,7 @@ ZAF,South Africa,E6,janela sem crise limitrofe,55,0,0
 ZAF,South Africa,E7,"deflator presente em t, t-1, t-2",55,0,0
 ZAF,South Africa,E8,"deflator ate o limite em t, t-1, t-2",55,0,0
 ZAF,South Africa,E9,credito/PIB em t e em t-2,53,0,0
+ZAF,South Africa,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",53,0,0
 ZMB,Zambia,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 ZMB,Zambia,E1,fora dos 18 paises da JST,66,2,1
 ZMB,Zambia,E2,populacao de ao menos 1 milhao,66,2,1
@@ -2159,6 +2374,7 @@ ZMB,Zambia,E6,janela sem crise limitrofe,0,0,0
 ZMB,Zambia,E7,"deflator presente em t, t-1, t-2",0,0,0
 ZMB,Zambia,E8,"deflator ate o limite em t, t-1, t-2",0,0,0
 ZMB,Zambia,E9,credito/PIB em t e em t-2,0,0,0
+ZMB,Zambia,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",0,0,0
 ZWE,Zimbabwe,E0,"painel: economias do WDI, t 1960-2025",66,2,1
 ZWE,Zimbabwe,E1,fora dos 18 paises da JST,66,2,1
 ZWE,Zimbabwe,E2,populacao de ao menos 1 milhao,66,2,1
@@ -2169,3 +2385,4 @@ ZWE,Zimbabwe,E6,janela sem crise limitrofe,50,2,1
 ZWE,Zimbabwe,E7,"deflator presente em t, t-1, t-2",50,2,1
 ZWE,Zimbabwe,E8,"deflator ate o limite em t, t-1, t-2",40,2,1
 ZWE,Zimbabwe,E9,credito/PIB em t e em t-2,20,2,1
+ZWE,Zimbabwe,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",5,0,0

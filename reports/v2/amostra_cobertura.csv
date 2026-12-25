@@ -223,10 +223,10 @@ DZA,Algeria,credito,0,1964,2025,62,0,,UM,1987,47
 DZA,Algeria,deflator,0,1961,2025,65,0,,UM,1987,47
 DZA,Algeria,populacao,0,1960,2025,66,0,,UM,1987,47
 DZA,Algeria,d2_credito,0,1966,2025,60,0,,UM,1987,47
-ECU,Ecuador,credito,0,1960,2025,66,0,,LM,1987,42
-ECU,Ecuador,deflator,0,1961,2025,65,0,,LM,1987,42
-ECU,Ecuador,populacao,0,1960,2025,66,0,,LM,1987,42
-ECU,Ecuador,d2_credito,0,1962,2025,64,0,,LM,1987,42
+ECU,Ecuador,credito,0,1960,2025,66,0,,LM,1987,34
+ECU,Ecuador,deflator,0,1961,2025,65,0,,LM,1987,34
+ECU,Ecuador,populacao,0,1960,2025,66,0,,LM,1987,34
+ECU,Ecuador,d2_credito,0,1962,2025,64,0,,LM,1987,34
 EGY,"Egypt, Arab Republic of",credito,0,1960,2025,66,0,,LM,1987,50
 EGY,"Egypt, Arab Republic of",deflator,0,1961,2025,65,0,,LM,1987,50
 EGY,"Egypt, Arab Republic of",populacao,0,1960,2025,66,0,,LM,1987,50
@@ -363,10 +363,10 @@ IRL,Ireland,credito,1,2001,2023,23,0,,H,1987,0
 IRL,Ireland,deflator,1,1961,2025,65,0,,H,1987,0
 IRL,Ireland,populacao,1,1960,2025,66,0,,H,1987,0
 IRL,Ireland,d2_credito,1,2003,2023,21,0,,H,1987,0
-IRN,"Iran, Islamic Republic of",credito,0,1961,2016,55,1,1978,UM,1987,40
-IRN,"Iran, Islamic Republic of",deflator,0,1961,2025,65,0,,UM,1987,40
-IRN,"Iran, Islamic Republic of",populacao,0,1960,2025,66,0,,UM,1987,40
-IRN,"Iran, Islamic Republic of",d2_credito,0,1963,2016,52,2,1978 1980,UM,1987,40
+IRN,"Iran, Islamic Republic of",credito,0,1961,2016,55,1,1978,UM,1987,0
+IRN,"Iran, Islamic Republic of",deflator,0,1961,2025,65,0,,UM,1987,0
+IRN,"Iran, Islamic Republic of",populacao,0,1960,2025,66,0,,UM,1987,0
+IRN,"Iran, Islamic Republic of",d2_credito,0,1963,2016,52,2,1978 1980,UM,1987,0
 IRQ,Iraq,credito,0,1960,2025,39,27,1977-2003,UM,1987,20
 IRQ,Iraq,deflator,0,1961,2025,65,0,,UM,1987,20
 IRQ,Iraq,populacao,0,1960,2025,66,0,,UM,1987,20
@@ -423,10 +423,10 @@ KOR,Korea,credito,0,1960,2024,65,0,,UM,1987,50
 KOR,Korea,deflator,0,1961,2025,65,0,,UM,1987,50
 KOR,Korea,populacao,0,1960,2025,66,0,,UM,1987,50
 KOR,Korea,d2_credito,0,1962,2024,63,0,,UM,1987,50
-KWT,Kuwait,credito,0,1962,2025,63,1,1990,H,1987,37
-KWT,Kuwait,deflator,0,1971,2025,55,0,,H,1987,37
-KWT,Kuwait,populacao,0,1960,2025,66,0,,H,1987,37
-KWT,Kuwait,d2_credito,0,1964,2025,60,2,1990 1992,H,1987,37
+KWT,Kuwait,credito,0,1962,2025,63,1,1990,H,1987,35
+KWT,Kuwait,deflator,0,1971,2025,55,0,,H,1987,35
+KWT,Kuwait,populacao,0,1960,2025,66,0,,H,1987,35
+KWT,Kuwait,d2_credito,0,1964,2025,60,2,1990 1992,H,1987,35
 LAO,Lao PDR,credito,0,1989,2010,22,0,,L,1987,0
 LAO,Lao PDR,deflator,0,1985,2025,41,0,,L,1987,0
 LAO,Lao PDR,populacao,0,1960,2025,66,0,,L,1987,0
@@ -863,7 +863,7 @@ ZMB,Zambia,credito,0,1965,2025,61,0,,L,1987,0
 ZMB,Zambia,deflator,0,1961,2025,65,0,,L,1987,0
 ZMB,Zambia,populacao,0,1960,2025,66,0,,L,1987,0
 ZMB,Zambia,d2_credito,0,1967,2025,59,0,,L,1987,0
-ZWE,Zimbabwe,credito,0,1984,2023,37,3,2006-2008,LM,1987,20
-ZWE,Zimbabwe,deflator,0,1961,2025,65,0,,LM,1987,20
-ZWE,Zimbabwe,populacao,0,1960,2025,66,0,,LM,1987,20
-ZWE,Zimbabwe,d2_credito,0,1986,2023,33,5,2006-2010,LM,1987,20
+ZWE,Zimbabwe,credito,0,1984,2023,37,3,2006-2008,LM,1987,5
+ZWE,Zimbabwe,deflator,0,1961,2025,65,0,,LM,1987,5
+ZWE,Zimbabwe,populacao,0,1960,2025,66,0,,LM,1987,5
+ZWE,Zimbabwe,d2_credito,0,1986,2023,33,5,2006-2010,LM,1987,5

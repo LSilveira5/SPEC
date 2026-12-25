@@ -102,3 +102,4 @@ URY,Uruguay,1981,E8,"deflator ate o limite em t, t-1, t-2","t=1979: deflator aci
 USA,United States,2007,E1,fora dos 18 paises da JST,t=2005: pais da JST [E1]; t=2006: pais da JST [E1]
 VNM,Viet Nam,1997,E3,renda media ou alta (primeira classificacao),t=1995: primeira classificacao L [E3]; t=1996: primeira classificacao L [E3]
 ZMB,Zambia,1995,E3,renda media ou alta (primeira classificacao),t=1993: primeira classificacao L [E3]; t=1994: primeira classificacao L [E3]
+ZWE,Zimbabwe,1995,E10,"sem problema documentado na fonte (D31-D33; nos cenarios de robustez, tambem D30 ou D34)",t=1993: PIB convertido por câmbio: o deflator não mede a inflação local (D32) [E10]; t=1994: PIB convertido por câmbio: o deflator não mede a inflação local (D32) [E10]

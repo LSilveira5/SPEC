@@ -33,6 +33,19 @@ D1 a D13 aprovadas pelo Luciano em 2026-12-24. D14 a D24 foram tomadas sob a aut
 | 2026-12-24 | 4 | D23. Random Forest usa as quatro variáveis principais e roda só na amostra principal, a mesma do logit principal, no caso base e nas quatro robustezes. Comparações pareadas: com o logit principal (critério), o ingênuo e o logit de crédito, com os mesmos recortes e blocos da Fase 3. Com winsorização, os limites da validação interna vêm do treino de cada bloco. As sementes 1 a 5 refazem também a escolha de hiperparâmetros, só no caso base. O relatório mostra a escolha de cada origem e quantas usaram a regra dos 5 casos | SPEC, seção 7: comparação na mesma amostra | Autorização geral; aprovada pelo Luciano depois dos resultados |
 | 2026-12-24 | 5 | D24. O gráfico de EUA, Reino Unido e Espanha (1995-2010) inclui previsões para anos fora da amostra de avaliação, como pós-crise, sinalizados e sem entrar nas métricas. Mostra ingênuo, logit principal e Random Forest | A linha teria lacunas justamente depois das crises | Autorização geral; aprovada pelo Luciano depois dos resultados |
 | 2026-12-24 | 4 | D25. Teste posterior aos resultados: Random Forest com folhas de 100 e 200 acrescentadas à grade da D22 ({5, 20, 50, 100, 200} x {1, 2}). Todo o resto fica igual, inclusive a regra dos 5 casos. Caso base, sementes 0 a 5, blocos de 5 anos, três recortes; leitura pela semente 0. Não substitui o resultado oficial, seja qual for o resultado, e nenhuma outra grade será testada na v1 | De 1984 a 2006, a escolha ficou no limite da grade (folha 50, 1 variável). Desenho registrado antes de rodar o teste | Luciano |
+| 2026-12-24 | v2, 1 | D26. População mínima de 1 milhão medida no próprio ano `t` | Q7. O último ano da série traria informação futura | Luciano |
+| 2026-12-24 | v2, 1 | D27. Renda pela primeira classificação publicada de cada país | Q8. Leitura da SPEC_v2, seção 4. Entram 10 economias de alta renda, declaradas no relatório | Luciano |
+| 2026-12-24 | v2, 1 | D28. Deflator ausente em `t`, `t-1` ou `t-2` exclui a observação; a crise limítrofe também exclui o ano de início e os quatro seguintes | Q9. Vai além da letra da spec. Leitura literal fica como cenário | Luciano |
+| 2026-12-24 | v2, 1 | D29. O portão usa a contagem da seção 4; a contagem do período da seção 6 é sempre relatada ao lado | Q10 | Luciano |
+| 2026-12-24 | v2, 1 | D30. Síria: `FD.AST.PRVT.GD.ZS` dividido por 100 em todos os anos. Robustez: excluir a Síria | Q11. O PIB do WDI está na libra nova (100 antigas = 1 nova, nota do próprio WDI) e o crédito, na antiga. Conversão de unidade por fator oficial, conferida com o FMI. Vale para o arquivo com o hash fixado; se a fonte corrigir a série, o fator sai | Luciano |
+| 2026-12-24 | v2, 1 | D31. Irã excluído por inteiro | Q12. O ano fiscal termina em março e `t` inclui meses de `t+1`: regra inviolável 1, precedente D12 | Luciano |
+| 2026-12-24 | v2, 1 | D32. Excluídos o Zimbábue com `t` até 2005 e o Equador com `t` de 1988 a 1995. Robustez: manter o Zimbábue | Q15. PIB convertido por câmbio: o deflator não mede a inflação local e o filtro de 40% não funciona. Custa a crise do Zimbábue de 1995 | Luciano |
+| 2026-12-24 | v2, 1 | D33. Kuwait excluído em `t` = 2020 e 2021 | Q16. O crédito cai 95% em 2020 na própria fonte; a janela de dois anos cruza a quebra | Luciano |
+| 2026-12-24 | v2, 1 | D34. Quebras de série conhecidas ficam no caso base e saem só como robustez, em `t` = ano da quebra e o seguinte: Coreia 2001, Malásia 1990 e 1992, Nova Zelândia 1988, Hungria 1987, África do Sul 2002, Trinidad e Tobago 2001, Polônia 2002 e 2004, Tajiquistão 2004 | Q16. A busca de quebras não foi exaustiva; retirá-las do caso base seria seletivo | Luciano |
+| 2026-12-24 | v2, 1 | D35. Angola, Gana e República do Congo com os anos da Tabela A1 | Q13. Não altera as contagens | Luciano |
+| 2026-12-24 | v2, 1 | D36. Corrigido o texto da SPEC_v2, seção 2, sobre o início da série do BIS para o Brasil | Q14 | Luciano |
+
+D26 a D36 foram aprovadas antes de rodar qualquer modelo da v2. Contagem esperada do caso base: 2810/86/47/40.
 
 D14 a D24 foram fixadas antes de rodar qualquer modelo. D15, D18 a D22 e D24 foram completadas depois do parecer da Fase 2, também antes de qualquer modelo. D23 foi completada depois da Fase 3 e antes de rodar o Random Forest.
 
@@ -56,7 +69,7 @@ Investigação de 2026-12-24, pedida pelo Luciano. Detalhe em `reports/amostra_i
 
 ## Questões abertas (v2, Fase 1)
 
-Registradas em 2026-12-24, no portão da seção 4 da `SPEC_v2.md`. **Todas pendentes do Luciano**; o caso base usa opções provisórias. Contagens em observações / y=1 / crises avaliáveis / países com crise. Caso base: 2875/88/48/41, em 93 países. Detalhe em `reports/v2/amostra.md`.
+Registradas em 2026-12-24, no portão da seção 4 da `SPEC_v2.md`. **Resolvidas pelo Luciano em 2026-12-24: ver D26 a D36.** O texto abaixo registra a situação antes da decisão. Contagens em observações / y=1 / crises avaliáveis / países com crise. Caso base: 2875/88/48/41, em 93 países. Detalhe em `reports/v2/amostra.md`.
 
 - **Q7. População mínima.** Provisório: 1 milhão no próprio ano `t`. No primeiro ano da série: 2417/82/45/38. No último ano: 3009/90/49/42, com informação futura.
 - **Q8. Primeira classificação de renda.** Provisório: a primeira de cada país. Só a primeira publicada (FY89, dados de 1987): 2348/72/39/33. Nas duas, 10 economias de alta renda entram (348 obs.), e Índia, China, Indonésia e outras saem por baixa renda. Sem as de alta renda: 2527/86/47/40.
@@ -66,7 +79,15 @@ Registradas em 2026-12-24, no portão da seção 4 da `SPEC_v2.md`. **Todas pend
 - **Q12. Irã.** O ano fiscal termina em março, e o dado de `t` inclui meses de `t+1`. Conflita com a regra inviolável 1; a D12 é o precedente. 40 obs., todas y=0. Sem o Irã: 2835/88/48/41. Sem Síria e Irã: 2792/88/48/41.
 - **Q13. Anos divergentes no artigo.** Angola, Gana e República do Congo têm anos diferentes na Tabela A1 e nas Tabelas 1 e A2. Provisório: A1. As contagens não mudam.
 - **Q14. Texto da `SPEC_v2.md`, seção 2.** A série do BIS para o Brasil começa no 4º trimestre de 1993 em moeda local, mas só no 1º de 1996 em % do PIB. Corrigir a spec depende de aprovação.
-- **Saltos na fonte.** 48 saltos de crédito acima de 30 p.p. alimentam a amostra, 37 deles da Síria. Em alguns países, o BIS não mostra o salto, o que sugere quebra na série do Banco Mundial. Nada foi corrigido, e a série primária do FMI não foi consultada.
+- **Saltos na fonte.** 48 saltos de crédito acima de 30 p.p. alimentam a amostra, 37 deles da Síria. Em alguns países, o BIS não mostra o salto, o que sugere quebra na série do Banco Mundial. Nada foi corrigido. A série do FMI foi consultada depois: ver Q11, Q15 e Q16.
+- **Investigação com o FMI (2026-12-24, a pedido do Luciano).** Nada mudou na amostra. Detalhe em `reports/v2/investigacao_fmi.md`.
+  - **Q11, causa encontrada.** O PIB da Síria no WDI está na libra nova (100 antigas = 1 nova, desde 1/1/2026), e o crédito, na antiga. Opções: dividir a razão por 100 (2875/88/48/41, desvio-padrão 0,081) ou excluir (2832/88/48/41).
+  - **Q15. PIB convertido por câmbio.** No Equador (1988 a 1995, 8 obs., y=0) e no Zimbábue (até 2005, 15 obs., duas y=1, uma crise), o deflator não mede a inflação local, e o filtro de 40% não funciona. Sem os dois, com a Síria corrigida e sem o Irã: 2812/86/47/40.
+  - **Q16. Kuwait 2020 e quebras de série.** O crédito do Kuwait cai 95% em 2020 na própria fonte: excluir `t` = 2020 e 2021 (2 obs., y=0) leva a 2810/86/47/40. Outras 19 obs., todas y=0, cruzam quebras conhecidas em 8 países: retirá-las como robustez dá 2791/86/47/40.
+- **Q17. El Salvador.** PIB e crédito em dólar até 2000, como no Equador; a desvalorização de 1986 distorce `t` = 1986 e 1987 (este com y=1). Está na amostra. Sem os dois: 2808/85/47/40. Sem todo `t` até 2000: 2783/84/46/39. **Em aberto; decidir antes da Fase 3.**
+- **Q18. Kuwait 2022 e 2023.** A variável usa só valores posteriores à quebra de 2020, com outra cobertura. 2 obs., y=0. **Em aberto.**
+- **Q19. Robustez da D34.** Acrescentar Quirguistão 2007 e Jordânia 2008, e, quando a série cai e volta, também os anos da recuperação (Tajiquistão, `t` = 2006 e 2007). Todas y=0. **Em aberto.**
+- **Q20. Seção 4 da SPEC_v2.** Citar D30 a D33, porque hoje ela diz que saltos não são corrigidos. **Em aberto.**
 
 ## Auditoria
 
@@ -79,6 +100,7 @@ Registradas em 2026-12-24, no portão da seção 4 da `SPEC_v2.md`. **Todas pend
 | 2026-12-24 | 4 | Aprovado com ressalvas; nenhum problema bloqueante. Seleção, previsões, métricas e intervalos refeitos sem divergência; critério "ML agrega valor" não atendido, nas três condições | `src/fase4.py` sem testes e trechos da leitura imprecisos: corrigidos depois do parecer, sem alterar números. A regra dos 5 casos (D22) pode prejudicar o Random Forest: vale em 14 das 49 origens |
 | 2026-12-24 | 5 | Aprovado com ressalvas; nenhum problema bloqueante. Números do README, previsões do gráfico e instalação em ambiente novo conferidos | Quatro ajustes de texto no README e teste de `src/fase5.py`: feitos depois do parecer, sem nova auditoria. O repositório git (SPEC, seção 8, item 1) foi criado depois do parecer; por isso o histórico não comprova a ordem entre desenho e resultados |
 | 2026-12-24 | v2, 1 | Aprovado com ressalvas; nenhum problema bloqueante. Caso base, alternativas e datas de crise refeitos com código próprio, sem diferença | Nove ressalvas de texto, registro e ambiente: tratadas depois do parecer, sem mudar o caso base e sem nova auditoria. As decisões pendentes estão em Q7 a Q14 |
+| 2026-12-24 | v2, 1 (após D26 a D36) | Aprovado com ressalvas; nenhum problema bloqueante. Caso base, 15 cenários e 24 combinações refeitos sem diferença; séries do FMI baixadas de novo | El Salvador, Kuwait, lista de quebras e texto da spec: Q17 a Q20. Erro sobre Chipre e omissões na investigação do FMI: corrigidos depois do parecer, sem mudar a amostra |
 
 Os agentes `dados` e `auditor` não estavam registrados na sessão. Foram executados por agentes genéricos instruídos a seguir `.claude/agents/`, nos modelos ali indicados; as restrições de ferramentas valeram só por instrução.
 

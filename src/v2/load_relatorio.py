@@ -19,6 +19,23 @@ POP_GRANDE = 50_000_000
 MESES = ["January", "February", "March", "April", "May", "June", "July", "August", "September"]
 
 
+# Leitura dos saltos restantes, transcrita de reports/v2/investigacao_fmi.md (secao 2; sem auditoria)
+LEITURAS = {
+    ("KOR", 2001): "quebra: troca da série antiga pela nova no FMI (28,5 dos 31,9 p.p.)",
+    ("MYS", 1992): "provável quebra: crédito +64% dentro da série do FMI; BIS estável",
+    ("NZL", 1988): "provável quebra: crédito +163% dentro da série do FMI; BIS estável",
+    ("KWT", 2015): "movimento real do PIB: crédito +8%, PIB -26%",
+    ("QAT", 2020): "movimento real do PIB: crédito +13%, PIB -17%",
+    ("KWT", 2020): "erro ou mudança de cobertura na origem (também no FMI)",
+    ("ZWE", 2002): "mistura de moedas",
+    ("ZWE", 2003): "mistura de moedas",
+    ("ZWE", 2004): "mistura de moedas",
+    ("CYP", 2008): "movimento presente na fonte: o FMI, em euros, mostra o mesmo",
+    ("CYP", 2018): "movimento presente na fonte: o FMI, em euros, mostra o mesmo",
+}
+SEM_LEITURA = "não investigado"
+
+
 # ---------------------------------------------------------------- qualidade
 
 def ano_fiscal(nota) -> tuple[str, bool]:
@@ -70,7 +87,8 @@ def saltos(L, d, final: set) -> pd.DataFrame:
             "credito_pib_pct": p.credito_pct[k], "salto_pp": dif[k], "pais_jst": int(iso in d["jst"]["paises"]),
             "primeira_classe": p.classe[k], "deflator_ano_anterior_pct": p.deflator_1[k], "deflator_pct": p.deflator[k],
             "obs_amostra_atingidas": " ".join(map(str, toca)), "n_obs_amostra_atingidas": len(toca),
-            "nota_rodape_credito": rod.get((iso, L.CREDITO, ano), ""), "nota_especial_do_pais": "; ".join(marcas)})
+            "nota_rodape_credito": rod.get((iso, L.CREDITO, ano), ""), "nota_especial_do_pais": "; ".join(marcas),
+            "leitura_investigacao_fmi": LEITURAS.get((iso, ano), SEM_LEITURA)})
     return pd.DataFrame(linhas)
 
 
@@ -173,7 +191,7 @@ def md_codigos(L, d) -> str:
     s = d["wdi"]["series"]
     m = d["manifest"]
     jst = d["jst"]
-    txt = ["# Fontes e codigos (Fase 1 da v2)", "", "## Arquivos fixados", ""]
+    txt = ["# Fontes e códigos (Fase 1 da v2)", "", "## Arquivos fixados", ""]
     arqs = [{"arquivo": n, "URL": m[n]["url"], "acesso": m[n]["acesso"], "bytes": m[n]["bytes"],
              "SHA-256": m[n]["sha256"]} for n in L.FONTES]
     arqs.append({"arquivo": jst["arquivo"] + " (v1, sem novo download)", "URL": jst["url"], "acesso": jst["acesso"],
@@ -181,49 +199,53 @@ def md_codigos(L, d) -> str:
     txt += [tabela(pd.DataFrame(arqs)), "",
             "Os brutos ficam em `data/v2/raw/` (e o da JST em `data/raw/`), fora do git. O script confere o "
             "SHA-256 e para se o arquivo mudar. O `lv_wp2694.pdf` foi obtido da URL oficial com a ferramenta de "
-            "leitura de paginas: o site do FMI responde 403 ao download por script; numa maquina sem o arquivo, "
+            "leitura de páginas: o site do FMI responde 403 ao download por script; numa máquina sem o arquivo, "
             "baixe-o pelo navegador e salve em `data/v2/raw/`.", "",
             f"## Banco Mundial, World Development Indicators (arquivo em massa; data interna {d['wdi']['data_base']})", "",
-            "A API v2, consultada em 2026-12-24, informava `lastupdated` 2026-12-16. Licenca CC BY-4.0.", ""]
+            "A API v2, consultada em 2026-12-24, informava `lastupdated` 2026-12-16. Licença CC BY-4.0.", ""]
     for cod in L.CODIGOS:
         r = s.loc[cod]
-        unid = r["Unit of measure"] if isinstance(r["Unit of measure"], str) else "nao informada no arquivo"
+        unid = r["Unit of measure"] if isinstance(r["Unit of measure"], str) else "não informada no arquivo"
         txt += [f"### `{cod}`: {r['Indicator Name']}", "",
-                f"- Definicao oficial: {' '.join(str(r['Long definition']).split())}",
+                f"- Definição oficial: {' '.join(str(r['Long definition']).split())}",
                 f"- Unidade no metadado: {unid}",
-                f"- Fonte primaria: {' '.join(str(r['Source']).split())}",
+                f"- Fonte primária: {' '.join(str(r['Source']).split())}",
                 f"- Metadado: https://api.worldbank.org/v2/sources/2/series/{cod}/metadata", ""]
         if isinstance(r["Limitations and exceptions"], str):
-            txt.insert(-1, f"- Limitacoes declaradas: {' '.join(r['Limitations and exceptions'].split())[:600]}")
+            txt.insert(-1, f"- Limitações declaradas: {' '.join(r['Limitations and exceptions'].split())[:600]}")
     txt += [
-        "Uso no script: `credito` = `FD.AST.PRVT.GD.ZS` / 100 (fracao do PIB); deflator em % ao ano, comparado com 40 "
-        "(ou 25); populacao em pessoas. O deflator do PIB tem unidade no nome do indicador (annual %).", "",
-        "## Classificacao por renda (OGHIST)", "",
-        "- Planilha `OGHIST_2026_10_08.xlsx`, aba `Country Analytical History`. Pagina oficial: "
+        "Uso no script: `credito` = `FD.AST.PRVT.GD.ZS` / 100 (fração do PIB); deflator em % ao ano, comparado com 40 "
+        "(ou 25); população em pessoas. O deflator do PIB tem unidade no nome do indicador (annual %).", "",
+        f"**Correção na Síria (D30):** `{L.CREDITO}` é dividido por {L.FATOR_SIRIA} em todos os anos, no "
+        "carregamento. A nota do país no `WDICountry.csv` diz que 100 libras antigas viraram 1 nova em 1/1/2026 e que "
+        "as contas nacionais estão na moeda nova; o crédito continua na antiga (conferência com o FMI em "
+        "`investigacao_fmi.md`). O script para se o SHA-256 do WDI ou essa nota mudarem.", "",
+        "## Classificação por renda (OGHIST)", "",
+        "- Planilha `OGHIST_2026_10_08.xlsx`, aba `Country Analytical History`. Página oficial: "
         "https://datahelpdesk.worldbank.org/knowledgebase/articles/906519",
-        f"- Primeiro ano fiscal publicado: {d['renda']['fy'][0]}, com dados do ano-calendario {d['renda']['anos'][0]}; "
-        f"ultimo: {d['renda']['fy'][-1]} (dados de {d['renda']['anos'][-1]}).",
-        "- A nota da propria aba diz que a classificacao e fixada em 1 de julho e vale ate 30 de junho seguinte. "
+        f"- Primeiro ano fiscal publicado: {d['renda']['fy'][0]}, com dados do ano-calendário {d['renda']['anos'][0]}; "
+        f"último: {d['renda']['fy'][-1]} (dados de {d['renda']['anos'][-1]}).",
+        "- A nota da própria aba diz que a classificação é fixada em 1 de julho e vale até 30 de junho seguinte. "
         "Assim, a classe 'dados de 1987' foi publicada em julho de 1988.",
-        "- Codigos: L, LM, UM, H, `..` (sem classificacao) e `LM*` (lido como LM). Renda media ou alta = tudo menos L.", "",
+        "- Codigos: L, LM, UM, H, `..` (sem classificação) e `LM*` (lido como LM). Renda média ou alta = tudo menos L.", "",
         "## Laeven e Valencia (2026), IMF WP 26/94", "",
-        "- Arquivo de dados oficial: nao encontrado. Buscas em imf.org (pagina da publicacao, seu "
-        "`bundle-manifest.json` e busca restrita ao dominio) so mostram PDF, Markdown e JSON do texto. "
-        "Por isso as datas vem da Tabela A1 (paginas 27 a 31 do PDF; impressas 25 a 29).",
-        "- Definicao (p. impressa 4-5): crise bancaria sistemica exige sinais significativos de dificuldade no sistema "
-        "bancario e intervencao de politica significativa; o ano e o primeiro em que os dois criterios valem. Perdas "
+        "- Arquivo de dados oficial: não encontrado. Buscas em imf.org (página da publicação, seu "
+        "`bundle-manifest.json` e busca restrita ao domínio) só mostram PDF, Markdown e JSON do texto. "
+        "Por isso as datas vêm da Tabela A1 (páginas 27 a 31 do PDF; impressas 25 a 29).",
+        "- Definição (p. impressa 4-5): crise bancária sistêmica exige sinais significativos de dificuldade no sistema "
+        "bancário e intervenção de política significativa; o ano é o primeiro em que os dois critérios valem. Perdas "
         "severas (NPL acima de 20% ou fechamento de 20% dos ativos, ou custo fiscal acima de 5% do PIB) bastam.",
-        "- Limitrofe (nota 6, p. impressa 7): a definicao nao e cumprida, mas alguns indicadores chegam perto ou "
+        "- Limítrofe (nota 6, p. impressa 7): a definição não é cumprida, mas alguns indicadores chegam perto ou "
         "cruzam limites.", "",
-        "## BIS, series longas de credito (so registro para a Fase 4)", "",
-        "- Arquivo `WS_TC_csv_flat.zip` (dataflow `BIS:WS_TC(2.0)`); documentacao atualizada em 7 de dezembro de 2026.",
+        "## BIS, séries longas de crédito (só registro para a Fase 4)", "",
+        "- Arquivo `WS_TC_csv_flat.zip` (dataflow `BIS:WS_TC(2.0)`); documentação atualizada em 7 de dezembro de 2026.",
         "- Chave `FREQ.BORROWERS_CTY.TC_BORROWERS.TC_LENDERS.VALUATION.UNIT_TYPE.TC_ADJUST`: bancos "
-        "`Q.<pais>.P.B.M.770.A`, total `Q.<pais>.P.A.M.770.A`. P = setor privado nao financeiro; B = bancos "
-        "domesticos; A = todos os setores; M = valor de mercado; 770 = % do PIB; A = ajustada por quebras.",
-        "- Atencao para a Fase 4 (documentacao, p. 1): dados anuais na origem sao interpolados para trimestres; o PIB "
-        "anual, quando usado, e interpolado linearmente; a serie ajustada por quebras reajusta niveis passados com "
-        "calculos do BIS, ou seja, usa informacao posterior.",
-        "- Cobertura por pais em `amostra_bis_cobertura.csv`.", ""]
+        "`Q.<pais>.P.B.M.770.A`, total `Q.<pais>.P.A.M.770.A`. P = setor privado não financeiro; B = bancos "
+        "domésticos; A = todos os setores; M = valor de mercado; 770 = % do PIB; A = ajustada por quebras.",
+        "- Atenção para a Fase 4 (documentação, p. 1): dados anuais na origem são interpolados para trimestres; o PIB "
+        "anual, quando usado, é interpolado linearmente; a série ajustada por quebras reajusta níveis passados com "
+        "cálculos do BIS, ou seja, usa informação posterior.",
+        "- Cobertura por país em `amostra_bis_cobertura.csv`.", ""]
     return "\n".join(txt)
 
 
@@ -240,12 +262,6 @@ def combinacoes(L, d) -> pd.DataFrame:
         r = L.rodar_cenario(d["painel"], d["jst"]["paises"], d["crises"], mud)
         linhas.append({**mud, **r})
     return pd.DataFrame(linhas)
-
-
-def sem_paises(L, d, final_mask, y, paises: list) -> dict:
-    sist, _ = L.datas_do_cenario(d["crises"], L.CASO_BASE)
-    m = final_mask & ~d["painel"].iso.isin(paises)
-    return {**L.resumo(d["painel"], m, y, sist), **{f"s6_{k}": v for k, v in L.secao6(d["painel"], m, sist).items()}}
 
 
 def saltos_bis(L, d, final: set) -> tuple[pd.DataFrame, int]:
@@ -293,10 +309,11 @@ ETAPAS_PT = {
     "E2": "população de ao menos 1 milhão", "E3": "renda média ou alta (primeira classificação)",
     "E4": "janela t+1..t+2 dentro de 1970-2025 e t <= 2023", "E5": "sem ano de início e quatro seguintes",
     "E6": "janela sem crise limítrofe", "E7": "deflator presente em t, t-1, t-2",
-    "E8": "deflator até o limite em t, t-1, t-2", "E9": "crédito/PIB em t e em t-2"}
+    "E8": "deflator até o limite em t, t-1, t-2", "E9": "crédito/PIB em t e em t-2",
+    "E10": "sem problema documentado na fonte (D31-D33)"}
 
 CENARIOS_PT = {
-    "base": "caso base: opções (*)", "a_pop_primeiro": "população no primeiro ano disponível (1960)",
+    "base": "caso base: D26 a D36", "a_pop_primeiro": "população no primeiro ano disponível (1960)",
     "a_pop_ultimo": "população no último ano disponível (2025)",
     "b_renda_fy89": "só a primeira classificação publicada (FY89, dados de 1987)",
     "c_defl_fica": "deflator ausente em algum dos 3 anos: observação fica",
@@ -304,7 +321,11 @@ CENARIOS_PT = {
     "r_lim_como_crise": "limítrofe contada como crise", "r_inflacao_25": "limite de inflação de 25%",
     "x_datas_tabela1": "anos da Tabela 1/A2: Angola 2015, Gana 2015, Rep. do Congo 2018",
     "x_armenia_limitrofe": "Armênia 1994 ('4/') tratada como limítrofe",
-    "x_sem_alta_renda": "exclui também alta renda na primeira classificação"}
+    "x_sem_alta_renda": "exclui também alta renda na primeira classificação",
+    "r_sem_siria": "Síria excluída (robustez D30)",
+    "r_mantem_zimbabue": "Zimbábue com t até 2005 mantido (robustez D32)",
+    "r_sem_quebras": "sem as quebras de série conhecidas, t = ano e ano+1 (robustez D34)",
+    "x_sem_exclusoes_fonte": "sem nenhuma das exclusões por problema na fonte (D31-D33)"}
 
 
 def num(v, casas: int = 3) -> str:
@@ -365,37 +386,60 @@ def md_amostra(L, d, extra) -> str:
     tc = pd.DataFrame(linhas)
     fy89 = alt[alt.cenario == "b_renda_fy89"].iloc[0]
     literal = L.rodar_cenario(p, jst, cr, {"defl_ausente": "fica", "lim_gatilho": False})
+    fora = alt[(alt.s6_crises_avaliacao < L.PORTAO[0]) | (alt.s6_paises_avaliacao < L.PORTAO[1])]
+    abaixo_s6 = "; ".join(f"`{r.cenario}` ({r.s6_crises_avaliacao} em {r.s6_paises_avaliacao})"
+                          for r in fora.itertuples()) or "nenhum cenário"
+
+    # exclusoes por problema na fonte: efeito de cada item sobre a amostra que chega a E10
+    antes, ex = mascaras[-2], []
+    for iso, ini, fim, dec, motivo in L.exclusoes(L.CASO_BASE):
+        sai = antes & (p.iso == iso) & p.year.between(ini, fim)
+        r0, r1 = L.resumo(p, antes, y, sist), L.resumo(p, antes & ~sai, y, sist)
+        ex.append({"país": nomes[iso], "t": "todos" if (ini, fim) == L.ANO_PAINEL else
+                   (f"até {fim}" if ini == L.ANO_PAINEL[0] else f"{ini}-{fim}"), "decisão": dec,
+                   "motivo": motivo, "obs saíram": int(sai.sum()), "y=1": r0["y1"] - r1["y1"],
+                   "crises perdidas": r0["crises"] - r1["crises"]})
+    ex = pd.DataFrame(ex)
+
+    # Siria: desvio-padrao com o valor da fonte e com a correcao
+    fonte = p.credito_pct_fonte / 100
+    d2_fonte = (fonte - L.defasado(p.assign(_c=fonte), "_c", 2))[final_mask]
+    syr = p[p.iso == "SYR"].set_index("year")
 
     txt = [
         "# Amostra de emergentes (Fase 1 da v2)", "",
         "Gerado por `python src/v2/load.py`. Nenhum modelo, correlação ou comparação entre variável e crise.", "",
         "## Portão da seção 4", "",
-        f"Exigido: ao menos {L.PORTAO[0]} crises avaliáveis e ao menos {L.PORTAO[1]} países com crise avaliável.", "",
-        f"**Caso base: {b.crises} crises avaliáveis ({b.portao_crises.replace('nao', 'não')}) em "
-        f"{b.paises_com_crise} países ({b.portao_paises.replace('nao', 'não')}). Portão: "
-        f"{b.portao.upper().replace('NAO', 'NÃO')}.** Amostra: {b.obs} observações, {b.y1} com y=1, {b.paises} países.",
-        "",
-        f"Contando só o período que seria de avaliação pela seção 6 (T = {int(b.s6_T)}): {b.s6_crises_avaliacao} "
-        f"crises em {b.s6_paises_avaliacao} países. A spec não diz qual contagem vale para o portão; a seção 4 fala "
-        "em crises que restam na amostra.", "",
-        f"Pela contagem da seção 4, {int((alt.portao == 'sim').sum())} dos {len(alt)} cenários passam (mínimo: "
-        f"{alt.crises.min()} crises e {alt.paises_com_crise.min()} países). **Mas, contando só o período da seção 6, "
-        f"`b_renda_fy89` fica com {fy89.s6_crises_avaliacao} crises em {fy89.s6_paises_avaliacao} países, abaixo de "
-        f"{L.PORTAO[0]}.**", "",
+        f"Exigido: ao menos {L.PORTAO[0]} crises avaliáveis e ao menos {L.PORTAO[1]} países com crise avaliável. "
+        "Vale a contagem da seção 4; a do período da seção 6 é relatada ao lado (D29).", "",
+        f"**Caso base: portão {b.portao.upper().replace('NAO', 'NÃO')}.** Amostra: {b.obs} observações, {b.y1} com "
+        f"y=1, {b.paises} países.", "",
+        tabela(pd.DataFrame([
+            {"contagem": "seção 4 (amostra inteira; vale para o portão)", "crises avaliáveis": b.crises,
+             "países com crise": b.paises_com_crise},
+            {"contagem": f"seção 6 (só t >= T = {int(b.s6_T)})", "crises avaliáveis": b.s6_crises_avaliacao,
+             "países com crise": b.s6_paises_avaliacao}])), "",
+        f"Pela seção 4, {int((alt.portao == 'sim').sum())} dos {len(alt)} cenários passam (mínimo: {alt.crises.min()} "
+        f"crises e {alt.paises_com_crise.min()} países). Contando só o período da seção 6, ficam abaixo de "
+        f"{L.PORTAO[0]} crises ou {L.PORTAO[1]} países: {abaixo_s6}.", "",
         "**Definição de crise avaliável:** basta uma observação pré-crise (t = início-1 ou início-2) que sobreviva a "
         f"todos os filtros. Exigir as duas daria {int((aval.n_obs_pre_crise == 2).sum())} crises.", "",
-        f"### Combinações das opções a-d ({len(comb)} = 3 x 2 x 2 x 2)", "", tabela(tc), "",
-        "Todas as combinações, com obs., y=1 e países, em `amostra_combinacoes.csv`.", "",
+        f"### Combinações das alternativas a D26-D28 ({len(comb)} = 3 x 2 x 2 x 2)", "", tabela(tc), "",
+        "Letras: (a) população (D26), (b) renda (D27), (c) deflator ausente e (d) gatilho da limítrofe (D28). Todas "
+        "as combinações, com obs., y=1 e países, em `amostra_combinacoes.csv`; as exclusões D30-D33 valem em todas.", "",
         "## Filtros, na ordem (caso base)", "", tabela(f), "",
         "Em E0 a E3 o alvo só existe onde a janela é observável; 'crises' conta as sistêmicas com alguma observação "
         "pré-crise ainda presente. Todos os cenários em `amostra_filtros.csv`; por país em `amostra_por_pais.csv`.", "",
-        "## Pontos em aberto e robustezes", "",
-        "**As opções a-d do caso base são PROVISÓRIAS, pendentes de decisão do Luciano:** (a) população em t; (b) "
-        "primeira classificação de cada país; (c) deflator ausente exclui; (d) limítrofe dispara a exclusão do ano de "
-        "início e dos quatro seguintes.", "",
-        "(c) e (d) vão além da letra da spec, que só manda sair a observação com deflator acima de 40% e a observação "
-        "cuja janela contém crise limítrofe. A leitura literal das duas juntas dá "
-        f"**{quad(literal).rsplit('/', 1)[0]}/{literal['paises_com_crise']}** (obs./y=1/crises/países com crise).", "",
+        "## Decisões e robustezes", "",
+        "O caso base segue as decisões D26 a D36 de `DECISIONS.md`, aprovadas pelo Luciano antes de qualquer modelo "
+        "da v2: população em t (D26); primeira classificação de renda de cada país (D27); deflator ausente exclui e a "
+        "limítrofe dispara a exclusão do ano de início e dos quatro seguintes (D28); portão pela seção 4 (D29); Síria "
+        "dividida por 100 (D30); Irã, Zimbábue até 2005, Equador 1988-1995 e Kuwait 2020-2021 excluídos (D31-D33); "
+        "quebras de série mantidas (D34); Angola, Gana e República do Congo pela Tabela A1 (D35); texto da spec sobre "
+        "o BIS corrigido (D36).", "",
+        "D28 vai além da letra da spec, que só manda sair a observação com deflator acima de 40% e a observação cuja "
+        "janela contém crise limítrofe. A leitura literal das duas partes juntas dá "
+        f"**{quad(literal)}** (obs./y=1/crises/países com crise).", "",
         "Cada linha abaixo muda uma coisa.", "", tabela(a), "",
         "## Contagem pela seção 6 (só datas)", "",
         "T = primeiro ano em que o treino de emergentes (t <= T-2) contém ao menos 10 crises avaliáveis.", "",
@@ -435,26 +479,24 @@ def md_amostra(L, d, extra) -> str:
         f"fora da JST com ao menos {POP_GRANDE // 1_000_000} milhões de habitantes em 2025 que saem por ele:", "",
         tabela(tb), ""]
 
-    # Siria e Ira
-    d2 = p.d2_credito[final_mask]
-    d2_sem = p.d2_credito[final_mask & (p.iso != "SYR")]
-    casos = [("caso base", []), ("sem Síria", ["SYR"]), ("sem Irã", ["IRN"]), ("sem Síria e Irã", ["SYR", "IRN"])]
-    ts = []
-    for rotulo, lista in casos:
-        r_ = sem_paises(L, d, final_mask, y, lista)
-        ts.append({"amostra": rotulo, "obs": r_["obs"], "y=1": r_["y1"], "crises aval.": r_["crises"],
-                   "países c/ crise": r_["paises_com_crise"], "países": r_["paises"], "T": r_["s6_T"],
-                   "crises na avaliação": r_["s6_crises_avaliacao"]})
+    # Siria e exclusoes por problema na fonte
+    sem_syr = alt[alt.cenario == "r_sem_siria"].iloc[0]
     txt += [
-        "## Síria e Irã: decisões pendentes", "", tabela(pd.DataFrame(ts)), "",
-        f"**Síria.** O desvio-padrão de d2 na amostra é {num(d2.std())} com a Síria ({len(d2)} obs.) e "
-        f"{num(d2_sem.std())} sem ela ({len(d2_sem)} obs.). Uma única série, com aparência de erro de escala, domina a "
-        "dispersão da variável única da spec. **O tratamento precisa ser decidido antes de qualquer modelo.** Ela "
-        "continua no caso base porque a spec não prevê esse filtro.", "",
-        f"**Irã.** O ano fiscal termina em 20 de março, então o valor do ano t inclui meses de t+1 "
-        f"({sum(i == 'IRN' for i, _ in final)} obs.). Isso **conflita com a regra inviolável 1** (nenhuma informação "
-        "posterior a t em variável). Há precedente na v1: a D12 excluiu as observações cuja variável própria usa dado "
-        "posterior a t por construção da fonte. Continua no caso base até decisão do Luciano.", ""]
+        "## Síria: conversão de unidade (D30)", "",
+        f"`{L.CREDITO}` da Síria é dividido por {L.FATOR_SIRIA} em todos os anos. O PIB do WDI está na libra nova e "
+        "o crédito, na antiga (nota do próprio WDI; conferência com o FMI em `investigacao_fmi.md`). Depois da "
+        "correção, o crédito/PIB é "
+        + ", ".join(f"{num(syr.credito_pct[a], 1)}% em {a}" for a in (1970, 1990, 2000, 2010)) + ".", "",
+        f"Desvio-padrão de d2 na amostra do caso base ({int(final_mask.sum())} obs.): {num(d2_fonte.std())} com o "
+        f"valor da fonte e {num(p.d2_credito[final_mask].std())} com a correção. Robustez sem a Síria "
+        f"(`r_sem_siria`): {quad(sem_syr)}. O fator vale para o arquivo com o hash fixado; o script para se o hash "
+        "ou a nota do país mudarem.", "",
+        "## Exclusões por problema documentado na fonte (D31-D33)", "",
+        "Última etapa dos filtros (E10). Perdas contadas sobre a amostra que chega a ela:", "", tabela(ex), "",
+        f"Total: {int(base.iloc[-1].obs_removidas)} observações e {int(base.iloc[-1].crises_perdidas)} crise(s). "
+        "Robustezes: `r_mantem_zimbabue` e `x_sem_exclusoes_fonte`. Segundo `investigacao_fmi.md` (contado na "
+        "amostra anterior, de 2875 observações), 192 observações em 15 países não têm inflação ao consumidor nem no "
+        "WDI nem na IFS; nelas, o problema do deflator convertido por câmbio não pôde ser testado.", ""]
 
     # Brasil
     br = p[(p.iso == "BRA") & p.year.between(1988, 1996)]
@@ -488,6 +530,8 @@ def md_amostra(L, d, extra) -> str:
     fy = {i: ano_fiscal(n) for i, n in d["wdi"]["paises"]["Special Notes"].items()}
     paises_am = sorted({i for i, _ in final})
     c = p.set_index(["iso", "year"]).credito_pct
+    am_t = am.sort_values(["iso", "ano"])
+    quebras = sum(len(v_) for v_ in L.QUEBRAS.values())
     altos = {}
     for i, t in sorted(final):
         for x in (t, t - 2):
@@ -519,24 +563,33 @@ def md_amostra(L, d, extra) -> str:
         f"({len(fora_jst)} fora da JST); {len(am)} deles, em {am.iso.nunique()} países, alimentam a variável d2 da "
         f"amostra ({int(am.n_obs_amostra_atingidas.sum())} usos; um salto entra em t=ano e t=ano+1). Por país: "
         + ", ".join(f"{i} {n}" for i, n in am.iso.value_counts().items())
-        + ". Lista em `amostra_saltos.csv`. Nenhum foi corrigido.", "",
+        + ". Lista em `amostra_saltos.csv`. A única correção é a de unidade da Síria (D30), já aplicada antes "
+        "desta lista.", "",
+        "Saltos que restam na amostra, com a leitura de `investigacao_fmi.md` (investigação não auditada):", "",
+        tabela(pd.DataFrame({"país": am_t.pais, "ano": am_t.ano, "salto (p.p.)": am_t.salto_pp.round(1),
+                             "t atingidos": am_t.obs_amostra_atingidas,
+                             "leitura": am_t.leitura_investigacao_fmi})), "",
+        f"**Quebras de série abaixo ou acima de {SALTO_PP:.0f} p.p. (D34):** {quebras} quebras em {len(L.QUEBRAS)} "
+        "países ficam no caso base e saem só em `r_sem_quebras`: "
+        + "; ".join(f"{nomes[i]} {', '.join(map(str, v_))}" for i, v_ in L.QUEBRAS.items())
+        + ". Abaixo do limiar, o FMI mostra: na Malásia 1990 e na África do Sul 2002, queda dentro da própria série, "
+        "que o BIS não mostra; na Hungria 1987, crédito que passa do banco central para os bancos comerciais; em "
+        "Trinidad e Tobago 2001, troca de série; na Polônia 2002 e 2004 e no Tajiquistão 2004, série nova que cai e "
+        "volta sem a antiga acompanhar. A busca de quebras não foi exaustiva.", "",
         "Casos que pedem atenção:", "",
-        f"- **Kuwait 2020:** de {v('KWT', 2019)} para {v('KWT', 2020)} em um ano. Uma queda desse tamanho não é "
-        "plausível como variação de crédito; entra em d2 de t=2020 e t=2021.",
         f"- **Kuwait 1991:** 1990 está ausente, então a lista de saltos (ano contra ano anterior) não o vê: "
         f"{v('KWT', 1989)} em 1989, {v('KWT', 1991)} em 1991. A variação entra em d2 de t=1991.",
         f"- **Chipre, t=2009:** observação com y=1 cujo d2 inclui o salto de 2008 ({v('CYP', 2007)} em 2007, "
         f"{v('CYP', 2008)} em 2008, {v('CYP', 2009)} em 2009). A série tem nota de conversão ao euro.",
         f"- **{len(meio)} observações com o ano do meio ausente** (d2 usa t e t-2, sem t-1, e não dá para ver salto "
         "nem quebra no intervalo): " + ", ".join(f"{nomes[i]} {t}" for i, t in meio) + ".", "",
-        "**Níveis implausíveis:** países com crédito/PIB acima de 300% em algum ano usado pela amostra (em t ou "
-        "t-2): " + niveis + ". A Síria passa de 1.000% do PIB em vários anos, o que aponta para erro de escala na "
-        "fonte. Não tem crise na Tabela A1, então só afeta observações com y=0.", "",
+        "**Níveis altos:** países com crédito/PIB acima de 300% em algum ano usado pela amostra (em t ou t-2): "
+        + niveis + ".", "",
         f"**Verificação na fonte:** o WDI não traz nenhuma nota de rodapé "
         f"({int((rod.SeriesCode == L.CREDITO).sum())}) nem nota por país-série "
         f"({int((cs.SeriesCode == L.CREDITO).sum())}) para o crédito. Só há as notas especiais por país "
-        "(denominação, euro, câmbio múltiplo, ano fiscal), anotadas na lista. Os saltos não puderam ser confirmados "
-        "na fonte primária: a série IFS do FMI não foi consultada.", "",
+        "(denominação, euro, câmbio múltiplo, ano fiscal), anotadas na lista. A comparação com as séries do FMI está "
+        "em `investigacao_fmi.md`.", "",
         "**Verificação auxiliar com o BIS** (crédito bancário, % do PIB, 4º trimestre; só países da amostra com "
         f"série e anos que entram em alguma observação: {extra['bis_comparaveis']} pares país-ano comparáveis). "
         f"Regra de listagem, escolhida aqui: variação do WDI acima de {BIS_WDI_PP:.0f} p.p. e variação do BIS menor "
@@ -551,6 +604,8 @@ def md_amostra(L, d, extra) -> str:
         "**Valores idênticos e trechos lineares exatos** que alimentam observações da amostra "
         "(`amostra_suspeitos.csv`):", "", tabela(sg) if len(sg) else "Nenhum.", "",
         "**Informação futura na construção da fonte:**", "",
+        "- O fator da Síria (D30) vem de uma troca de moeda de 2026. É conversão de unidade aplicada a todos os anos, "
+        "não informação sobre a economia.",
         "- Ano fiscal: o Banco Mundial atribui o ano fiscal ao ano-calendário com a maior parte dos meses "
         "(https://datahelpdesk.worldbank.org/knowledgebase/articles/201203). Se termina antes de 30 de junho, o ano t "
         "inclui meses de t+1. Países da amostra nessa situação: " + (", ".join(fy_am) if fy_am else "nenhum")
@@ -571,7 +626,7 @@ def md_amostra(L, d, extra) -> str:
         "internas do artigo, abaixo.", "",
         "## Ambiguidades e divergências (não resolvidas)", "",
         "1. **Ano de início:** Angola (A1: 2016; Tabela 1 e A2: 2015), Gana (A1: 2017; T1 e A2: 2015) e República do "
-        "Congo (A1: 2017; T1 e A2: 2018). O caso base usa a A1, a lista completa. Ver `x_datas_tabela1`.",
+        "Congo (A1: 2017; T1 e A2: 2018). O caso base usa a A1, a lista completa (D35). Ver `x_datas_tabela1`.",
         "2. **Figura 2 contra a A1:** a Figura 2 (p. 14 do PDF), que inclui limítrofes, mostra 4 crises em 2015 e 1 em "
         "2017; a A1 tem 3 e 2. Apontada pela segunda extração/auditoria e conferida nas coordenadas vetoriais da "
         "figura. A figura não nomeia países; é compatível com Gana em 2015, como dizem a Tabela 1 e a A2.",
@@ -596,7 +651,7 @@ def md_amostra(L, d, extra) -> str:
         f"Crédito bancário: {int((bis.serie == 'banks').sum())} economias e agregados; total: "
         f"{int((bis.serie == 'total').sum())}. Último período das séries: {bis.ultimo.min()} a {bis.ultimo.max()}. "
         f"O Brasil, em % do PIB, começa em {bis[(bis.iso3 == 'BRA') & (bis.serie == 'banks')].primeiro.iloc[0]}; a "
-        "série em moeda local começa em 1993Q4 (a spec, seção 2, cita 1993). Detalhe em "
+        "série em moeda local começa em 1993Q4, como diz a seção 2 da spec depois da D36. Detalhe em "
         "`amostra_bis_cobertura.csv`. O teste de compatibilidade da seção 8 não foi rodado.", ""]
     return "\n".join(txt)
 
