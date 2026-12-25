@@ -88,6 +88,19 @@ Registradas em 2026-12-24, no portão da seção 4 da `SPEC_v2.md`. **Resolvidas
 - **Q18. Kuwait 2022 e 2023.** A variável usa só valores posteriores à quebra de 2020, com outra cobertura. 2 obs., y=0. **Em aberto.**
 - **Q19. Robustez da D34.** Acrescentar Quirguistão 2007 e Jordânia 2008, e, quando a série cai e volta, também os anos da recuperação (Tajiquistão, `t` = 2006 e 2007). Todas y=0. **Em aberto.**
 - **Q20. Seção 4 da SPEC_v2.** Citar D30 a D33, porque hoje ela diz que saltos não são corrigidos. **Em aberto.**
+- **Q21. Nicarágua, 1979 e 1983.** O crédito nominal sobe 80% e cai 41% em um ano, também na série do FMI. Causa não encontrada. Atinge `t` = 1979, 1980, 1983 e 1984, todas y=0. O país responde por 24% da soma de quadrados da variável na primeira janela de treino dos emergentes. **Em aberto.**
+- **Q22. Desenho da Fase 3.** Proposta, para fixar antes de rodar qualquer modelo. **Em aberto.**
+  - Origens T = 1988 a 2023, iguais para todos os modelos e robustezes; tudo reajustado a cada origem. As datas da JST acabam em `t` = 2018, então o treino das avançadas para de crescer em T = 2020.
+  - Avançadas: a amostra principal da v1 (1694/127/67).
+  - AUROC dentro do ano: junta os pares de todos os anos, empate vale 1/2; anos sem as duas classes não entram.
+  - Bootstrap: D18 (blocos móveis de 5 anos, 2.000 réplicas, semente 20261224), com pares só dentro da mesma cópia do ano. Por país, como robustez: sorteio de países inteiros.
+  - Modelo C: inclinação comum, intercepto próprio, sem pesos. Estimação como na D15.
+  - Sinal do coeficiente relatado por origem; se for negativo, A, B e C deixam de ordenar igual.
+  - "Melhor entre A, B e C": A, salvo se B ou C passar no teste de 95%; se os dois passarem, o de menor Brier.
+  - Alertas: probabilidade prevista de ao menos 10% e 20%; crise captada = ao menos um alerta em um dos dois anos anteriores.
+  - Recorte sem `t` de 1995 a 1997 só na avaliação. Recorte sem 2007-2008 como diagnóstico, fora do critério.
+  - PR-AUC e calibração como na D20.
+  - Robustezes, lista fechada: limítrofe como crise, inflação de 25%, sem Síria, mantém Zimbábue, sem quebras, h=3, pós-crise de 2 anos, winsorização de 1% e 99% só no treino e bootstrap por país. O critério de sucesso vale só para o caso base.
 
 ## Auditoria
 
@@ -101,6 +114,7 @@ Registradas em 2026-12-24, no portão da seção 4 da `SPEC_v2.md`. **Resolvidas
 | 2026-12-24 | 5 | Aprovado com ressalvas; nenhum problema bloqueante. Números do README, previsões do gráfico e instalação em ambiente novo conferidos | Quatro ajustes de texto no README e teste de `src/fase5.py`: feitos depois do parecer, sem nova auditoria. O repositório git (SPEC, seção 8, item 1) foi criado depois do parecer; por isso o histórico não comprova a ordem entre desenho e resultados |
 | 2026-12-24 | v2, 1 | Aprovado com ressalvas; nenhum problema bloqueante. Caso base, alternativas e datas de crise refeitos com código próprio, sem diferença | Nove ressalvas de texto, registro e ambiente: tratadas depois do parecer, sem mudar o caso base e sem nova auditoria. As decisões pendentes estão em Q7 a Q14 |
 | 2026-12-24 | v2, 1 (após D26 a D36) | Aprovado com ressalvas; nenhum problema bloqueante. Caso base, 15 cenários e 24 combinações refeitos sem diferença; séries do FMI baixadas de novo | El Salvador, Kuwait, lista de quebras e texto da spec: Q17 a Q20. Erro sobre Chipre e omissões na investigação do FMI: corrigidos depois do parecer, sem mudar a amostra |
+| 2026-12-24 | v2, 2 | Aprovado com ressalvas; nenhum problema bloqueante. Painéis refeitos dos brutos em 12 cenários e nas avançadas, sem diferença; 53 de 64 erros introduzidos foram detectados pelos testes | Lacunas nos testes e dois textos: corrigidos depois do parecer, sem nova auditoria. Nicarágua: Q21 |
 
 Os agentes `dados` e `auditor` não estavam registrados na sessão. Foram executados por agentes genéricos instruídos a seguir `.claude/agents/`, nos modelos ali indicados; as restrições de ferramentas valeram só por instrução.
 

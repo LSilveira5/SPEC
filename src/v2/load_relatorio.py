@@ -565,7 +565,7 @@ def md_amostra(L, d, extra) -> str:
         + ", ".join(f"{i} {n}" for i, n in am.iso.value_counts().items())
         + ". Lista em `amostra_saltos.csv`. A única correção é a de unidade da Síria (D30), já aplicada antes "
         "desta lista.", "",
-        "Saltos que restam na amostra, com a leitura de `investigacao_fmi.md` (investigação não auditada):", "",
+        "Saltos que restam na amostra, com a leitura de `investigacao_fmi.md` (investigação auditada em 2026-12-24):", "",
         tabela(pd.DataFrame({"país": am_t.pais, "ano": am_t.ano, "salto (p.p.)": am_t.salto_pp.round(1),
                              "t atingidos": am_t.obs_amostra_atingidas,
                              "leitura": am_t.leitura_investigacao_fmi})), "",

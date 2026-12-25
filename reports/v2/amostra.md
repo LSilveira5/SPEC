@@ -200,7 +200,7 @@ A série salta de menos de 20% do PIB em 1987 para mais de 100% em 1988 e 133% e
 
 **Saltos de crédito/PIB acima de 30 p.p. em um ano:** 49 no painel inteiro (43 fora da JST); 7 deles, em 6 países, alimentam a variável d2 da amostra (13 usos; um salto entra em t=ano e t=ano+1). Por país: CYP 2, KOR 1, KWT 1, MYS 1, NZL 1, QAT 1. Lista em `amostra_saltos.csv`. A única correção é a de unidade da Síria (D30), já aplicada antes desta lista.
 
-Saltos que restam na amostra, com a leitura de `investigacao_fmi.md` (investigação não auditada):
+Saltos que restam na amostra, com a leitura de `investigacao_fmi.md` (investigação auditada em 2026-12-24):
 
 | país | ano | salto (p.p.) | t atingidos | leitura |
 |---|---|---|---|---|
