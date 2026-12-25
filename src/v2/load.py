@@ -97,7 +97,7 @@ CENARIOS = [
     ("r_inflacao_25", "robustez da spec", "limite de inflacao de 25%", {"inflacao": 25.0}),
     ("x_datas_tabela1", "informativo (divergencia no artigo)", "anos da Tabela 1/A2: Angola 2015, Gana 2015, Rep. do Congo 2018", {"datas": "T1"}),
     ("x_armenia_limitrofe", "informativo (duvida de leitura)", "Armenia 1994 ('4/') tratada como limitrofe", {"armenia_lim": True}),
-    ("x_sem_alta_renda", "informativo (nao esta na spec)", "exclui tambem alta renda na primeira classificacao", {"sem_alta": True}),
+    ("r_sem_alta_renda", "robustez D44", "exclui tambem alta renda na primeira classificacao", {"sem_alta": True}),
     ("r_sem_siria", "robustez D30", "exclui a Siria", {"sem_siria": True}),
     ("r_mantem_zimbabue", "robustez D32", "mantem o Zimbabue com t ate 2005", {"manter_zwe": True}),
     ("r_sem_quebras", "robustez D34 e D39", "retira as quebras de serie conhecidas (t = ano e ano+1)", {"sem_quebras": True}),

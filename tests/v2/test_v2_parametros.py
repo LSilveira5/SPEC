@@ -149,6 +149,19 @@ def test_painel_real_robustezes(fv2, opcao, iso, anos_):
     confere_amostra(fv2.painel_emergentes(dados_ficticios(fv2), excl=opcao), e)
 
 
+def test_painel_real_sem_alta_renda_d44(fv2):
+    """Sai so quem e de alta renda (H) na primeira classificacao; UM e LM ficam."""
+    dados = dados_ficticios(fv2)
+    df = dados["emergentes"].copy()
+    df.loc[df.iso == "KOR", "classe"] = "H"
+    df.loc[df.iso == "MYS", "classe"] = "LM"
+    dados["emergentes"] = df
+    confere_amostra(fv2.painel_emergentes(dados), esperado_base())
+    e = esperado_base()
+    e["KOR"] = set()
+    confere_amostra(fv2.painel_emergentes(dados, sem_alta_renda=True), e)
+
+
 def test_painel_real_sem_exclusoes_da_fonte(fv2):
     e = {iso: set(TUDO) for iso in ISOS}
     e["USA"] = set()

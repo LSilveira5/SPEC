@@ -109,17 +109,17 @@ x_armenia_limitrofe,E7,"deflator presente em t, t-1, t-2",3750,149,76,58,96,813,
 x_armenia_limitrofe,E8,"deflator ate o limite em t, t-1, t-2",3352,96,52,45,96,398,53,24
 x_armenia_limitrofe,E9,credito/PIB em t e em t-2,2875,88,48,41,93,477,8,4
 x_armenia_limitrofe,E10,"sem problema documentado na fonte (D31-D33 e D37; nos cenarios de robustez, tambem D30, D34 ou D41)",2808,85,47,40,92,67,3,1
-x_sem_alta_renda,E0,"painel: economias do WDI, t 1960-2025",14322,302,151,117,217,0,0,0
-x_sem_alta_renda,E1,fora dos 18 paises da JST,13134,272,136,103,199,1188,30,15
-x_sem_alta_renda,E2,populacao de ao menos 1 milhao,8771,254,127,96,142,4363,18,9
-x_sem_alta_renda,E3,renda media ou alta (primeira classificacao),5442,164,82,61,87,3329,90,45
-x_sem_alta_renda,E4,janela t+1..t+2 dentro de 1970-2025 e t <= 2023,4581,164,82,61,87,861,0,0
-x_sem_alta_renda,E5,sem ano de inicio e quatro seguintes,4134,157,80,60,87,447,7,2
-x_sem_alta_renda,E6,janela sem crise limitrofe,4121,157,80,60,87,13,0,0
-x_sem_alta_renda,E7,"deflator presente em t, t-1, t-2",3307,144,74,56,86,814,13,6
-x_sem_alta_renda,E8,"deflator ate o limite em t, t-1, t-2",2924,94,51,44,86,383,50,23
-x_sem_alta_renda,E9,credito/PIB em t e em t-2,2527,86,47,40,83,397,8,4
-x_sem_alta_renda,E10,"sem problema documentado na fonte (D31-D33 e D37; nos cenarios de robustez, tambem D30, D34 ou D41)",2462,83,46,39,82,65,3,1
+r_sem_alta_renda,E0,"painel: economias do WDI, t 1960-2025",14322,302,151,117,217,0,0,0
+r_sem_alta_renda,E1,fora dos 18 paises da JST,13134,272,136,103,199,1188,30,15
+r_sem_alta_renda,E2,populacao de ao menos 1 milhao,8771,254,127,96,142,4363,18,9
+r_sem_alta_renda,E3,renda media ou alta (primeira classificacao),5442,164,82,61,87,3329,90,45
+r_sem_alta_renda,E4,janela t+1..t+2 dentro de 1970-2025 e t <= 2023,4581,164,82,61,87,861,0,0
+r_sem_alta_renda,E5,sem ano de inicio e quatro seguintes,4134,157,80,60,87,447,7,2
+r_sem_alta_renda,E6,janela sem crise limitrofe,4121,157,80,60,87,13,0,0
+r_sem_alta_renda,E7,"deflator presente em t, t-1, t-2",3307,144,74,56,86,814,13,6
+r_sem_alta_renda,E8,"deflator ate o limite em t, t-1, t-2",2924,94,51,44,86,383,50,23
+r_sem_alta_renda,E9,credito/PIB em t e em t-2,2527,86,47,40,83,397,8,4
+r_sem_alta_renda,E10,"sem problema documentado na fonte (D31-D33 e D37; nos cenarios de robustez, tambem D30, D34 ou D41)",2462,83,46,39,82,65,3,1
 r_sem_siria,E0,"painel: economias do WDI, t 1960-2025",14322,302,151,117,217,0,0,0
 r_sem_siria,E1,fora dos 18 paises da JST,13134,272,136,103,199,1188,30,15
 r_sem_siria,E2,populacao de ao menos 1 milhao,8771,254,127,96,142,4363,18,9

@@ -65,7 +65,7 @@ Cada linha abaixo muda uma coisa.
 | r_inflacao_25 | limite de inflação de 25% | 2580 | 76 | 43 | 38 | 91 | sim |
 | x_datas_tabela1 | anos da Tabela 1/A2: Angola 2015, Gana 2015, Rep. do Congo 2018 | 2808 | 85 | 47 | 40 | 92 | sim |
 | x_armenia_limitrofe | Armênia 1994 ('4/') tratada como limítrofe | 2808 | 85 | 47 | 40 | 92 | sim |
-| x_sem_alta_renda | exclui também alta renda na primeira classificação | 2462 | 83 | 46 | 39 | 82 | sim |
+| r_sem_alta_renda | exclui também alta renda na primeira classificação (robustez D44) | 2462 | 83 | 46 | 39 | 82 | sim |
 | r_sem_siria | Síria excluída (robustez D30) | 2765 | 85 | 47 | 40 | 91 | sim |
 | r_mantem_zimbabue | Zimbábue com t até 2005 mantido (robustez D32) | 2823 | 87 | 48 | 41 | 92 | sim |
 | r_sem_quebras | sem as quebras de série conhecidas, t = ano e ano+1 (robustez D34 e D39) | 2783 | 85 | 47 | 40 | 92 | sim |
@@ -88,7 +88,7 @@ T = primeiro ano em que o treino de emergentes (t <= T-2) contém ao menos 10 cr
 | r_inflacao_25 | 43 | 1988 | 10 | 33 | 31 | 2032 |
 | x_datas_tabela1 | 47 | 1988 | 12 | 35 | 33 | 2168 |
 | x_armenia_limitrofe | 47 | 1988 | 12 | 35 | 33 | 2168 |
-| x_sem_alta_renda | 46 | 1988 | 12 | 34 | 32 | 1895 |
+| r_sem_alta_renda | 46 | 1988 | 12 | 34 | 32 | 1895 |
 | r_sem_siria | 47 | 1988 | 12 | 35 | 33 | 2144 |
 | r_mantem_zimbabue | 48 | 1988 | 12 | 36 | 34 | 2181 |
 | r_sem_quebras | 47 | 1988 | 12 | 35 | 33 | 2144 |
@@ -109,7 +109,7 @@ T = primeiro ano em que o treino de emergentes (t <= T-2) contém ao menos 10 cr
 | r_inflacao_25 | 2482 | 64 | 37 | 35 | 91 |
 | x_datas_tabela1 | 2700 | 73 | 41 | 38 | 92 |
 | x_armenia_limitrofe | 2700 | 73 | 41 | 38 | 92 |
-| x_sem_alta_renda | 2375 | 71 | 40 | 37 | 82 |
+| r_sem_alta_renda | 2375 | 71 | 40 | 37 | 82 |
 | r_sem_siria | 2660 | 73 | 41 | 38 | 91 |
 | r_mantem_zimbabue | 2715 | 75 | 42 | 39 | 92 |
 | r_sem_quebras | 2675 | 73 | 41 | 38 | 92 |

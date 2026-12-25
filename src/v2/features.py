@@ -1,4 +1,4 @@
-"""Alvo, amostra e variavel da v2 (SPEC_v2 secoes 4 e 5; D26 a D41).
+"""Alvo, amostra e variavel da v2 (SPEC_v2 secoes 4 e 5; D26 a D41 e D44).
 
 Uso (na raiz do projeto):  .venv/Scripts/python src/v2/features.py
 Gera reports/v2/fase2_variaveis.md. Nao treina modelos nem relaciona a variavel com crises.
@@ -166,12 +166,17 @@ def exclusoes(L, fonte: bool = True, manter_zimbabue: bool = False, sem_siria: b
     return lista
 
 
-def painel_emergentes(dados: dict, excl: dict | None = None, **parametros) -> pd.DataFrame:
+def painel_emergentes(dados: dict, excl: dict | None = None, sem_alta_renda: bool = False,
+                      **parametros) -> pd.DataFrame:
     """Painel real dos emergentes. Sem argumentos, o caso base (D26 a D41).
 
     `excl`: opcoes de `exclusoes`. `parametros`: h, post, max_inflation, borderline_as_crisis.
+    `sem_alta_renda` retira os paises de alta renda na primeira classificacao (robustez D44).
     """
-    return build_panel(dados["emergentes"], dados["crises"], jst=dados["jst"],
+    df = dados["emergentes"]
+    if sem_alta_renda:
+        df = df[df["classe"] != "H"]
+    return build_panel(df, dados["crises"], jst=dados["jst"],
                        exclusions=exclusoes(dados["load"], **(excl or {})), **parametros)
 
 
@@ -190,6 +195,7 @@ CENARIOS = {
     "r_mantem_zimbabue": ({"manter_zimbabue": True}, {}),
     "r_sem_quebras": ({"sem_quebras": True}, {}),
     "r_sem_nicaragua": ({"sem_nicaragua": True}, {}),
+    "r_sem_alta_renda": ({}, {"sem_alta_renda": True}),
     "x_sem_exclusoes_fonte": ({"fonte": False}, {}),
 }
 ESPERADO_BASE, ESPERADO_AVANCADAS = (2808, 85, 47, 40), (1694, 127, 67)

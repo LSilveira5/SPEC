@@ -321,7 +321,7 @@ CENARIOS_PT = {
     "r_lim_como_crise": "limítrofe contada como crise", "r_inflacao_25": "limite de inflação de 25%",
     "x_datas_tabela1": "anos da Tabela 1/A2: Angola 2015, Gana 2015, Rep. do Congo 2018",
     "x_armenia_limitrofe": "Armênia 1994 ('4/') tratada como limítrofe",
-    "x_sem_alta_renda": "exclui também alta renda na primeira classificação",
+    "r_sem_alta_renda": "exclui também alta renda na primeira classificação (robustez D44)",
     "r_sem_siria": "Síria excluída (robustez D30)",
     "r_mantem_zimbabue": "Zimbábue com t até 2005 mantido (robustez D32)",
     "r_sem_quebras": "sem as quebras de série conhecidas, t = ano e ano+1 (robustez D34 e D39)",

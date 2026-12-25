@@ -9,7 +9,7 @@ r_lim_como_crise,robustez da spec,limitrofe contada como crise,2818,95,53,42,92,
 r_inflacao_25,robustez da spec,limite de inflacao de 25%,2580,76,43,38,91,sim,sim,sim,1988,10,33,31,0,2032,2482,64,37,35,91
 x_datas_tabela1,informativo (divergencia no artigo),"anos da Tabela 1/A2: Angola 2015, Gana 2015, Rep. do Congo 2018",2808,85,47,40,92,sim,sim,sim,1988,12,35,33,0,2168,2700,73,41,38,92
 x_armenia_limitrofe,informativo (duvida de leitura),Armenia 1994 ('4/') tratada como limitrofe,2808,85,47,40,92,sim,sim,sim,1988,12,35,33,0,2168,2700,73,41,38,92
-x_sem_alta_renda,informativo (nao esta na spec),exclui tambem alta renda na primeira classificacao,2462,83,46,39,82,sim,sim,sim,1988,12,34,32,0,1895,2375,71,40,37,82
+r_sem_alta_renda,robustez D44,exclui tambem alta renda na primeira classificacao,2462,83,46,39,82,sim,sim,sim,1988,12,34,32,0,1895,2375,71,40,37,82
 r_sem_siria,robustez D30,exclui a Siria,2765,85,47,40,91,sim,sim,sim,1988,12,35,33,0,2144,2660,73,41,38,91
 r_mantem_zimbabue,robustez D32,mantem o Zimbabue com t ate 2005,2823,87,48,41,92,sim,sim,sim,1988,12,36,34,0,2181,2715,75,42,39,92
 r_sem_quebras,robustez D34 e D39,retira as quebras de serie conhecidas (t = ano e ano+1),2783,85,47,40,92,sim,sim,sim,1988,12,35,33,0,2144,2675,73,41,38,92

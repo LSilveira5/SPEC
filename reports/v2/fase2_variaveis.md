@@ -24,6 +24,7 @@ Emergentes, contra `amostra_alternativas.csv`:
 | r_mantem_zimbabue | 2823/87/48/41 | 2823/87/48/41 | 1988 (12) | 1988 (12) | sim |
 | r_sem_quebras | 2783/85/47/40 | 2783/85/47/40 | 1988 (12) | 1988 (12) | sim |
 | r_sem_nicaragua | 2804/85/47/40 | 2804/85/47/40 | 1988 (12) | 1988 (12) | sim |
+| r_sem_alta_renda | 2462/83/46/39 | 2462/83/46/39 | 1988 (12) | 1988 (12) | sim |
 | x_sem_exclusoes_fonte | 2875/88/48/41 | 2875/88/48/41 | 1988 (12) | 1988 (12) | sim |
 
 | painel | obs/y=1/crises | Fase 1 da v1 | esperado | ok |
@@ -47,6 +48,7 @@ Emergentes contra `filtros()` e `preparar()` de `src/v2/load.py`; avançadas con
 | r_mantem_zimbabue | 0 | 0 | 0.0e+00 | sim |
 | r_sem_quebras | 0 | 0 | 0.0e+00 | sim |
 | r_sem_nicaragua | 0 | 0 | 0.0e+00 | sim |
+| r_sem_alta_renda | 0 | 0 | 0.0e+00 | sim |
 | x_sem_exclusoes_fonte | 0 | 0 | 0.0e+00 | sim |
 | avançadas | 0 | 0 | 0.0e+00 | sim |
 
