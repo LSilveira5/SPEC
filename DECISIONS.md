@@ -52,6 +52,7 @@ D1 a D13 aprovadas pelo Luciano em 2026-12-24. D14 a D24 foram tomadas sob a aut
 | 2026-12-24 | v2, 3 | D42. Desenho da Fase 3 como descrito na Q22, com a robustez da D41 acrescentada à lista fechada | Q22. Fixado antes de rodar qualquer modelo da v2 | Luciano |
 | 2026-12-25 | v2, 3 | D43. As sete regras da Q23 completam o desenho da Fase 3 (D42) | Q23. Lacunas apontadas pelo auditor; aprovadas como propostas, antes de rodar qualquer modelo da v2 | Luciano |
 | 2026-12-25 | v2, 3 | D44. (a) O cenário `x_sem_alta_renda`, hoje `r_sem_alta_renda`, entra na lista fechada de robustezes da Fase 3: sem os países de alta renda na primeira classificação (critério da D27), aplicado aos emergentes no treino e na avaliação. 2462/83/46/39. (b) O relatório da Fase 3 declara que, em simulação com dados fictícios, o critério do AUROC dentro do ano passou em 10% a 12% dos casos sem sinal, acima dos 5% nominais. O critério não muda | (a) Dez economias de alta renda somam 346 das 2808 observações do caso base (Q8). O critério de sucesso continua só no caso base. (b) Resultado informado pelo Luciano; o código da simulação não está neste repositório. Registrada antes de rodar qualquer modelo da v2 | Luciano |
+| 2026-12-25 | v2, 4 | D45. Desenho da Fase 4 como descrito na Q24, fixado antes de calcular qualquer correlação ou probabilidade do termômetro | Q24. A seção 8 da SPEC_v2 deixa esses pontos em aberto | Sessão principal; **pendente de aprovação do Luciano** |
 
 D26 a D44 foram aprovadas antes de rodar qualquer modelo da v2. Contagem esperada do caso base: 2808/85/47/40 (2810/86/47/40 antes da D37).
 
@@ -117,6 +118,17 @@ Registradas em 2026-12-24, no portão da seção 4 da `SPEC_v2.md`. **Resolvidas
   - Réplica sem y=1, ou sem nenhum par válido no AUROC dentro do ano: descartada, sorteada de novo e contada, como na D18.
   - Blocos de 3 e 10 anos: só como sensibilidade do caso base, como na D18.
   - Com h=3: última origem 2022, crise captada nos três anos anteriores e recorte asiático sem `t` de 1994 a 1997.
+
+- **Q24. Desenho da Fase 4.** Fixado depois de olhar só cobertura, renda, população, inflação e datas de crise. **Registrado: D45, pendente de aprovação.**
+  - Crédito do BIS: 4º trimestre de cada ano, % do PIB dividido por 100, ajustado por quebras. Bancos (`Q.<país>.P.B.M.770.A`) no modelo; total (`Q.<país>.P.A.M.770.A`) só ao lado, sem probabilidade. Com `t` = 2025, a variação é 2025T4 menos 2023T4, e a previsão é de crise começando em 2026 ou 2027.
+  - Grupos: avançadas = os 18 países da JST. Emergentes = países do BIS que entram na população da v2 (fora da JST, 1 milhão de habitantes em 2025 e renda média ou alta na primeira classificação): 21. China, Índia, Indonésia e Luxemburgo estão no BIS, mas fora dessa população: só a variação, sem probabilidade.
+  - As regras da amostra valem em `t` = 2025. Argentina e Turquia têm deflator acima de 40% em 2023 ou 2024: só a variação, sem probabilidade. País com crise iniciada de 2021 a 2025 também ficaria sem probabilidade.
+  - Modelos congelados, sem mudança de especificação: A (avançadas, todos os rótulos, `t` até 2018) para avançadas; C (avançadas e emergentes, `t` até 2023) para emergentes, porque a seção 7 indicou C.
+  - Teste de compatibilidade: em cada país, correlação de Pearson entre as variações em dois anos do BIS e da outra fonte (JST nas avançadas, Banco Mundial nos 21 emergentes), em todos os anos em que as duas existem. País com menos de 10 anos em comum é listado e fica fora da mediana. Decide a mediana de cada grupo, em separado: abaixo de 0,8, o grupo mostra só a variação, sem probabilidade. A mesma conta só nas observações da amostra é informativa e não decide.
+  - Frequência histórica do grupo: proporção de y=1 na amostra do grupo (avançadas 127/1694; emergentes 85/2808).
+  - Posição na própria história: percentual dos anos da série do BIS do país, até 2025, com variação em dois anos menor ou igual à atual, com o número de anos.
+  - Sinalizar variação fora do intervalo do treino do modelo. O relatório diz que o critério 3 não foi atendido e que a probabilidade do Brasil é extrapolação de outros países, e traz o texto obrigatório da seção 8.
+  - A previsão vai para um arquivo próprio, com data, hashes e commit do código. O script não sobrescreve previsão já registrada com valores diferentes.
 
 ## Auditoria
 
