@@ -1,0 +1,40 @@
+grupo,iso,pais,outra_fonte,n,primeiro,ultimo,corr,na_mediana,n_amostra,corr_amostra
+avancada,AUS,Austrália,JST,59,1962,2020,0.881427,True,52,0.894259
+avancada,BEL,Bélgica,JST,49,1972,2020,0.359795,True,42,0.622825
+avancada,CAN,Canadá,JST,64,1957,2020,0.591134,True,62,0.560281
+avancada,CHE,Suíça,JST,59,1962,2020,0.528032,True,47,0.513356
+avancada,DEU,Alemanha,JST,59,1962,2020,0.879352,True,52,0.862654
+avancada,DNK,Dinamarca,JST,53,1968,2020,0.991501,True,41,0.991733
+avancada,ESP,Espanha,JST,49,1972,2020,0.994474,True,37,0.996387
+avancada,FIN,Finlândia,JST,45,1976,2020,0.872855,True,16,0.565104
+avancada,FRA,França,JST,50,1971,2020,0.807873,True,43,0.697049
+avancada,GBR,Reino Unido,JST,56,1965,2020,0.790376,True,39,0.941649
+avancada,IRL,Irlanda,JST,48,1973,2020,0.982097,True,41,0.974591
+avancada,ITA,Itália,JST,44,1976,2020,0.936127,True,32,0.935419
+avancada,JPN,Japão,JST,53,1965,2017,0.716835,True,48,0.701036
+avancada,NLD,Países Baixos,JST,58,1963,2020,0.853016,True,51,0.898670
+avancada,NOR,Noruega,JST,59,1962,2020,0.795389,True,51,0.788348
+avancada,PRT,Portugal,JST,59,1962,2020,0.989099,True,52,0.989800
+avancada,SWE,Suécia,JST,58,1963,2020,0.903880,True,46,0.892293
+avancada,USA,Estados Unidos,JST,72,1949,2020,0.924900,True,60,0.957614
+emergente,ARG,Argentina,Banco Mundial,40,1986,2025,0.953530,True,9,0.993257
+emergente,AUT,Áustria,Banco Mundial,23,2003,2025,0.996351,True,16,0.995683
+emergente,BRA,Brasil,Banco Mundial,28,1998,2025,0.821438,True,25,0.905605
+emergente,CHL,Chile,Banco Mundial,41,1985,2025,0.900457,True,36,0.922994
+emergente,COL,Colômbia,Banco Mundial,30,1996,2025,0.970043,True,23,0.958853
+emergente,CZE,Tchéquia,Banco Mundial,30,1995,2024,0.885133,True,23,0.953583
+emergente,GRC,Grécia,Banco Mundial,22,2003,2024,0.918433,True,16,0.997184
+emergente,HKG,Hong Kong,Banco Mundial,34,1992,2025,0.953680,True,32,0.938745
+emergente,HUN,Hungria,Banco Mundial,41,1984,2024,0.714986,True,28,0.603275
+emergente,ISR,Israel,Banco Mundial,34,1992,2025,0.829628,True,32,0.829680
+emergente,KOR,Coreia do Sul,Banco Mundial,61,1964,2024,0.291398,True,50,0.630193
+emergente,MEX,México,Banco Mundial,44,1982,2025,0.744095,True,27,0.917952
+emergente,MYS,Malásia,Banco Mundial,60,1966,2025,0.713317,True,50,0.608958
+emergente,NZL,Nova Zelândia,Banco Mundial,60,1962,2025,0.495763,True,51,0.454468
+emergente,POL,Polônia,Banco Mundial,31,1994,2024,0.735212,True,27,0.717807
+emergente,RUS,Rússia,Banco Mundial,19,2003,2021,0.972359,True,12,0.994894
+emergente,SAU,Arábia Saudita,Banco Mundial,25,1995,2025,0.990160,True,23,0.989200
+emergente,SGP,Singapura,Banco Mundial,49,1972,2020,0.896793,True,49,0.896793
+emergente,THA,Tailândia,Banco Mundial,54,1972,2025,0.992279,True,42,0.982481
+emergente,TUR,Turquia,Banco Mundial,38,1988,2025,0.984454,True,17,0.991217
+emergente,ZAF,África do Sul,Banco Mundial,57,1967,2025,0.790392,True,53,0.789390

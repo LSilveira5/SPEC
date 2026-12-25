@@ -1,0 +1,88 @@
+{
+  "data_da_previsao": "2026-12-25",
+  "t": 2025,
+  "previsao": "inicio de crise bancaria em 2026 ou 2027",
+  "arquivo": "termometro_t2025.csv",
+  "sha256_do_arquivo": "54411e57ad84120cf4ca553155e1549a9531cbee4fbb22fe2123d14978c690aa",
+  "commit_do_codigo": null,
+  "commit_observacao": "commit_do_codigo e preenchido pela sessao principal depois do commit",
+  "versao_dos_dados": {
+    "BIS": "WS_TC(2.0), 4o trimestre, Q.<pais>.P.B.M.770.A (bancos) e Q.<pais>.P.A.M.770.A (total)",
+    "WDI": "2026-12-18",
+    "JST": "R6",
+    "crises": "Laeven e Valencia, IMF WP/26/94"
+  },
+  "fontes": {
+    "WS_TC_csv_flat.zip": {
+      "url": "https://data.bis.org/static/bulk/WS_TC_csv_flat.zip",
+      "sha256": "b63b150dda1a9d84f30b398f0bbf2c2ca2bf785e987bd69fafe8d1f741526713",
+      "acesso": "2026-12-24"
+    },
+    "WDI_CSV.zip": {
+      "url": "https://databankfiles.worldbank.org/public/ddpext_download/WDI_CSV.zip",
+      "sha256": "f7354ba43bff804fcaf52592c6847b843501e6042cfdf7ae23f30dffd33a5ccb",
+      "acesso": "2026-12-24"
+    },
+    "OGHIST_2026_10_08.xlsx": {
+      "url": "https://ddh-openapi.worldbank.org/resources/DR0095334/download",
+      "sha256": "a4024eb8052150155034559daf053aabbc16336d8290efeb5629e6eeb6515a60",
+      "acesso": "2026-12-24"
+    },
+    "lv_wp2694.pdf": {
+      "url": "https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026094-source-pdf.pdf",
+      "sha256": "266074fede721a5254b60b2c2800e68c996cf11305fcb42e8ed005845b1bebb1",
+      "acesso": "2026-12-24"
+    },
+    "JSTdatasetR6.xlsx": {
+      "url": "https://www.macrohistory.net/app/download/9834512569/JSTdatasetR6.xlsx?t=1763503850",
+      "sha256": "c1bb91fe56ea50d4f27af5c0fc897d481e89ae38ce41eaecab62134c9354981d",
+      "acesso": "2026-12-24"
+    }
+  },
+  "citacao_bis": "Source: BIS total credit statistics",
+  "compatibilidade": {
+    "avancada": {
+      "mediana": 0.876104,
+      "passa": true,
+      "limite": 0.8
+    },
+    "emergente": {
+      "mediana": 0.896793,
+      "passa": true,
+      "limite": 0.8
+    }
+  },
+  "modelos": {
+    "A": {
+      "aplicado_a": "avançadas",
+      "intercepto": -2.834051,
+      "inclinacao_d2": 9.371772,
+      "convergiu": true,
+      "separacao": false,
+      "obs_treino": 1694,
+      "y1_treino": 127,
+      "t_treino": [
+        1872,
+        2018
+      ],
+      "d2_min_treino": -0.514636,
+      "d2_max_treino": 0.402512
+    },
+    "C": {
+      "aplicado_a": "emergentes",
+      "intercepto": -2.747372,
+      "inclinacao_d2": 7.461386,
+      "adicional_emergentes": -1.010873,
+      "convergiu": true,
+      "separacao": false,
+      "obs_treino": 4502,
+      "y1_treino": 212,
+      "t_treino": [
+        1872,
+        2023
+      ],
+      "d2_min_treino": -0.850789,
+      "d2_max_treino": 0.567812
+    }
+  }
+}
