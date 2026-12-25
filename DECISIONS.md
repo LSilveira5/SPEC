@@ -50,8 +50,9 @@ D1 a D13 aprovadas pelo Luciano em 2026-12-24. D14 a D24 foram tomadas sob a aut
 | 2026-12-24 | v2, 1 | D40. Seção 4 da SPEC_v2 cita a correção da Síria, as exclusões e o tratamento das quebras | Q20. A spec dizia que nada era corrigido | Luciano |
 | 2026-12-24 | v2, 1 | D41. Nicarágua mantida no caso base. Robustez: sem `t` = 1979, 1980, 1983 e 1984 | Q21. Saltos sem causa encontrada, presentes também no FMI | Luciano |
 | 2026-12-24 | v2, 3 | D42. Desenho da Fase 3 como descrito na Q22, com a robustez da D41 acrescentada à lista fechada | Q22. Fixado antes de rodar qualquer modelo da v2 | Luciano |
+| 2026-12-25 | v2, 3 | D43. As sete regras da Q23 completam o desenho da Fase 3 (D42) | Q23. Lacunas apontadas pelo auditor; aprovadas como propostas, antes de rodar qualquer modelo da v2 | Luciano |
 
-D26 a D42 foram aprovadas antes de rodar qualquer modelo da v2. Contagem esperada do caso base: 2808/85/47/40 (2810/86/47/40 antes da D37).
+D26 a D43 foram aprovadas antes de rodar qualquer modelo da v2. Contagem esperada do caso base: 2808/85/47/40 (2810/86/47/40 antes da D37).
 
 D14 a D24 foram fixadas antes de rodar qualquer modelo. D15, D18 a D22 e D24 foram completadas depois do parecer da Fase 2, também antes de qualquer modelo. D23 foi completada depois da Fase 3 e antes de rodar o Random Forest.
 
@@ -107,7 +108,7 @@ Registradas em 2026-12-24, no portão da seção 4 da `SPEC_v2.md`. **Resolvidas
   - Recorte sem `t` de 1995 a 1997 só na avaliação. Recorte sem 2007-2008 como diagnóstico, fora do critério.
   - PR-AUC e calibração como na D20.
   - Robustezes, lista fechada: limítrofe como crise, inflação de 25%, sem Síria, mantém Zimbábue, sem quebras, sem os quatro anos da Nicarágua (D41), h=3, pós-crise de 2 anos, winsorização de 1% e 99% só no treino e bootstrap por país. O critério de sucesso vale só para o caso base.
-- **Q23. Lacunas da Q22,** apontadas pelo auditor em 2026-12-24. Proposta da sessão principal; fechar antes de rodar qualquer modelo. **Em aberto.**
+- **Q23. Lacunas da Q22,** apontadas pelo auditor em 2026-12-24. Proposta da sessão principal, fechada antes de rodar qualquer modelo. **Aprovada: D43.**
   - h=3 e pós-crise de 2 anos valem para os dois grupos, no treino e na avaliação.
   - Winsorização: limites do treino de cada modelo (no C, dos dois grupos juntos), aplicados também às observações previstas.
   - Recorte sem 2007-2008: como na D19, inclusive o diagnóstico pré-2007.
