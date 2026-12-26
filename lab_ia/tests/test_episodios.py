@@ -217,3 +217,82 @@ def test_leitura_recusa_mes_faltando_e_secao_inexistente():
         dados.ler_secao(TEXTO.replace("192608", "192609"), dados.SECAO_RETORNO)
     with pytest.raises(ValueError):
         dados.ler_secao(TEXTO, "Outra")
+
+
+# Lacunas apontadas pelo auditor na Fase 1 --------------------------------------
+
+def _arquivos(tmp_path, monkeypatch, n_meses=30):
+    """Zips fictícios com 49 setores: S00 a S47 e Other."""
+    import json
+    import zipfile
+    nomes = [f"S{i:02d}" for i in range(48)] + ["Other"]
+    meses = [str(p).replace("-", "") for p in pd.period_range("2000-01", periods=n_meses, freq="M")]
+    def tabela(v):
+        return "\n".join([",".join([""] + nomes)] + [",".join([m] + [v] * 49) for m in meses])
+    setores = (f"x\n\n  {dados.SECAO_RETORNO}\n{tabela('2.00')}\n\n  {dados.SECAO_EMPRESAS}\n{tabela('15')}\n")
+    fatores = "x\n\n,Mkt-RF,SMB,HML,RF\n" + "\n".join(f"{m},1.00,0,0,0.30" for m in meses) + "\n"
+    reg = {}
+    for nome, texto in ((dados.SETORES, setores), (dados.FATORES, fatores)):
+        with zipfile.ZipFile(tmp_path / nome, "w") as z:
+            z.writestr("a.csv", texto)
+        reg[nome] = {"sha256": dados.sha256((tmp_path / nome).read_bytes())}
+    (tmp_path / "fontes.json").write_text(json.dumps(reg), encoding="utf-8")
+    monkeypatch.setattr(dados, "RAW", tmp_path)
+    monkeypatch.setattr(dados, "FONTES", tmp_path / "fontes.json")
+
+
+def test_carregar_soma_taxa_livre_exclui_other_e_corta_na_data(tmp_path, monkeypatch):
+    _arquivos(tmp_path, monkeypatch)
+    ret, mer, emp = dados.carregar(ate="2001-06")
+    assert mer.to_numpy() == pytest.approx(0.013)
+    assert ret.shape == emp.shape == (18, 48) and "Other" not in ret and "Other" not in emp
+    assert {str(t.index[-1]) for t in (ret, mer, emp)} == {"2001-06"}
+    assert ret.iloc[0, 0] == pytest.approx(0.02) and emp.iloc[0, 0] == 15
+
+
+def test_carregar_recusa_arquivo_com_hash_diferente(tmp_path, monkeypatch):
+    _arquivos(tmp_path, monkeypatch)
+    with open(tmp_path / dados.FATORES, "ab") as f:
+        f.write(b"x")
+    with pytest.raises(ValueError, match="hash"):
+        dados.carregar()
+
+
+def test_desfecho_comeca_exatamente_no_mes_seguinte():
+    # Queda de 50% em t+1 conta e se completa em 1 mês.
+    e = ep.identificar(*painel(serie(120, {70: 1.0, 71: -0.5})))
+    assert e.loc[0, "queda"] and e.loc[0, "meses_ate_40"] == 1
+    # Em t: +150% e, dentro do mesmo setor, nada depois. A alta do próprio mês t não entra no desfecho.
+    e = ep.identificar(*painel(serie(120, {70: 1.5, 75: -0.3})))
+    assert not e.loc[0, "queda"] and e.loc[0, "perda_max"] == pytest.approx(0.3)
+    # Queda em t (t só passa do limite apesar dela) não é perda futura.
+    e = ep.identificar(*painel(serie(94 + 24, {60: 2.0, 70: -0.3}), empresas=[9] * 70 + [20] * 48))
+    assert str(e.loc[0, "mes"]) == str(pd.Period("1950-01", "M") + 70) and e.loc[0, "perda_max"] == 0
+    assert e.loc[0, "queda"] is False or not e.loc[0, "queda"]
+
+
+def test_ultimo_mes_da_janela_no_painel():
+    # Dados até t+24 encerram o episódio; até t+23, deixam em aberto.
+    assert not ep.identificar(*painel(serie(95, {70: 1.0}))).loc[0, "aberto"]
+    assert ep.identificar(*painel(serie(94, {70: 1.0}))).loc[0, "aberto"]
+
+
+def test_folga_numerica_nao_afrouxa_o_limite():
+    assert not cond(*painel(serie(120, {70: 0.9995}))).any()
+    assert not ep.desfecho(serie(24, {0: -0.3995}), R)["queda"]
+
+
+def test_datas_de_inicio_e_fim_sao_inclusivas():
+    p = painel(serie(120, {70: 1.0}))
+    mes = str(p[0].index[70])
+    assert len(ep.identificar(*p, de=mes, ate=mes)) == 1
+
+
+def test_casamento_com_folga_de_12_meses_e_um_para_um():
+    from fase1_diferencas import casar
+    def tab(*linhas):
+        return pd.DataFrame({"setor": [s for s, _ in linhas], "mes": [pd.Period(m, "M") for _, m in linhas]})
+    nossos = tab(("A", "2000-01"), ("A", "2000-10"), ("B", "2001-02"), ("C", "2001-01"))
+    artigo = tab(("A", "2000-09"), ("B", "2000-01"), ("C", "2000-01"), ("D", "2000-01"))
+    # A: o mais próximo é 2000-10; B está a 13 meses e não casa; C, a 12, casa.
+    assert sorted(casar(nossos, artigo)) == [(1, 0, 1), (3, 2, 12)]

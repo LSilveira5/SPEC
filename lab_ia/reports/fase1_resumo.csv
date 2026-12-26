@@ -1,0 +1,11 @@
+cenario,ate,episodios,abertos,encerrados,quedas,frequencia
+Caso base,2012-12,47,0,47,24,0.5106
+Caso base,2012-03,47,0,47,24,0.5106
+Cinco anos com limite de 100% (D47),2012-12,43,0,43,23,0.5349
+Cinco anos com limite de 100% (D47),2012-03,43,0,43,23,0.5349
+Exigir 60 meses de dados (D48),2012-12,43,0,43,20,0.4651
+Exigir 60 meses de dados (D48),2012-03,43,0,43,20,0.4651
+Perda completada até t+48 (D49),2012-12,47,1,46,34,0.7391
+Perda completada até t+48 (D49),2012-03,47,1,46,34,0.7391
+Novo episódio só a partir de t0+25 (D50),2012-12,47,0,47,24,0.5106
+Novo episódio só a partir de t0+25 (D50),2012-03,47,0,47,24,0.5106
