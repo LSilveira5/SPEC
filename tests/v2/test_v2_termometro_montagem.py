@@ -249,6 +249,18 @@ def test_registrar_meta_recusa_diferente(tmp_path, novo):
     assert arq.read_bytes() == antes
 
 
+def test_registrar_meta_ignora_data_de_acesso_mas_nao_o_hash(tmp_path):
+    """Quem reproduz baixa os mesmos arquivos em outra data; arquivo diferente continua recusado."""
+    tm, arq = carregar(), tmp_path / "meta.json"
+    com = lambda sha, dia: {**META, "fontes": {"bis.zip": {"url": "u", "sha256": sha, "acesso": dia}}}  # noqa: E731
+    tm.registrar_meta(com("a", "2026-12-24"), arq)
+    antes = arq.read_bytes()
+    tm.registrar_meta(com("a", "2027-01-05"), arq)
+    assert arq.read_bytes() == antes
+    with pytest.raises(RuntimeError):
+        tm.registrar_meta(com("b", "2026-12-24"), arq)
+
+
 def roda_main(tm, dados, pasta):
     with pytest.MonkeyPatch.context() as mp:
         mp.setattr(tm.F, "carregar_dados", lambda: dados)

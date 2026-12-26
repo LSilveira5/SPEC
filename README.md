@@ -2,13 +2,43 @@
 
 Dá para estimar, com dados macrofinanceiros anuais, a probabilidade de uma crise bancária sistêmica começar nos próximos dois anos? E um modelo de machine learning faz isso melhor do que um logit simples?
 
+O projeto tem duas partes. A **v1** testa a ideia em 18 economias avançadas, de 1870 a 2020. A **v2** leva o sinal de crédito a países que o modelo nunca viu e o aplica a dados de 2025.
+
 ## Resposta curta
+
+**v1, economias avançadas**
 
 - **Há sinal, pelo critério fixado antes de rodar os modelos, mas a evidência é frágil.** O logit principal tem AUROC fora da amostra de 0,716 (IC de 90%: 0,605 a 0,801) e Brier menor que o do modelo ingênuo. Sem o episódio de 2007-2008, o resultado é inconclusivo: 0,732, com intervalo de 0,465 a 0,844.
 - **O Random Forest não agregou valor.** Suas probabilidades foram piores que as do logit (Brier maior), e a diferença de AUROC é inconclusiva.
 - **As variáveis além do crédito não mostraram ganho claro.** O logit só com crédito tem AUROC de 0,700, e a diferença para o principal não se distingue de zero.
 
-## Resultados
+**v2, emergentes e termômetro**
+
+- **O crédito ajuda a ordenar países que o modelo nunca viu.** Treinado só com avançadas, ele acerta a ordem em 72% dos pares de países do mesmo ano, um com crise à frente e outro sem (IC de 90%: 68% a 78%).
+- **As probabilidades não superaram de forma comprovada a frequência histórica.** Incluir emergentes no treino melhora o nível, mas a diferença para o modelo ingênuo é inconclusiva. Nas avançadas, o modelo só com crédito, usado para os EUA, tem a mesma limitação.
+- **Com dados de 2025, o modelo dá 4,1% aos Estados Unidos e 3,0% ao Brasil** para uma crise que comece em 2026 ou 2027. As frequências históricas dos grupos são 7,5% e 3,0%. **Valor baixo não significa ausência de bolha:** o modelo principal da v1 deu 4% aos EUA em 2006, e a crise veio em 2007.
+
+## Resultados da v2
+
+Emergentes, previsões fora da amostra de 1988 a 2023: 2.168 observações, 61 com crise à frente, 35 crises. Critérios fixados e publicados antes de rodar os modelos.
+
+| Critério | Resultado | Condição |
+|---|---|---|
+| **O sinal se transfere** | Sim: AUROC dentro do ano de 0,722, IC de 90% [0,682; 0,785] | IC acima de 0,5 |
+| **Treinar com emergentes ajuda** | Sim: diferença de Brier para o modelo só com avançadas de -0,00489, IC de 95% [-0,00645; -0,00226] | IC abaixo de zero |
+| **As probabilidades são úteis** | Não: diferença de Brier para o ingênuo de -0,00024, IC de 90% [-0,00146; +0,00048] | IC abaixo de zero |
+
+Cinco ressalvas:
+
+1. Em simulação com dados fictícios e sem sinal, o primeiro critério passou em 10% a 12% dos casos, acima dos 5% nominais. O resultado foi informado pelo autor do projeto, e o código não está neste repositório.
+2. São poucas crises, e cinco anos concentram 49% dos pares comparados.
+3. Como alarme, o modelo falha muito: com corte de 10%, a versão só com avançadas capta 17 das 35 crises, e 371 dos 400 alertas são falsos.
+4. Só com previsões até 2004, o ganho de treinar com emergentes é inconclusivo.
+5. Os intervalos não incluem a incerteza de estimação dos modelos, então são otimistas.
+
+O número do Brasil é **extrapolação de outros países**: nenhuma crise brasileira é avaliável na amostra. O relatório completo está em [reports/v2/relatorio.md](reports/v2/relatorio.md), e o termômetro por país, em [reports/v2/fase4_termometro.md](reports/v2/fase4_termometro.md).
+
+## Resultados da v1
 
 Previsões fora da amostra de 1970 a 2018: 732 observações, 47 com crise à frente, 24 crises. Entre colchetes, IC de 90%. AUROC e PR-AUC: maior é melhor. Brier: menor é melhor.
 
@@ -30,7 +60,7 @@ Sem 2007-2008: 683 observações, 21 com crise à frente, 11 crises.
 
 O AUROC do ingênuo fica abaixo de 0,5 porque sua previsão é igual para todos os países e, ao longo do tempo, ordena os anos ao contrário. A referência relevante é 0,5.
 
-### Critérios de sucesso, fixados na SPEC
+### Critérios de sucesso da v1, fixados na SPEC
 
 | Critério | Condição | Resultado |
 |---|---|---|
@@ -54,6 +84,8 @@ O desempenho médio esconde diferenças grandes. Em 2006, o logit principal dava
 
 ## Método
 
+### v1
+
 - **Dados:** Jordà-Schularick-Taylor Macrohistory Database, release 6, com 18 economias avançadas e dados anuais de 1870 a 2020.
 - **Alvo:** 1 se uma crise começa no país em `t+1` ou `t+2`. Saem da amostra o ano de início e os quatro seguintes, as guerras mundiais e os anos finais sem rótulo observável.
 - **Variáveis principais:** variação em dois anos do crédito/PIB, inclinação da curva de juros e a média de cada uma nos outros países.
@@ -63,14 +95,25 @@ O desempenho médio esconde diferenças grandes. Em 2006, o logit principal dava
 
 A amostra principal tem 1.694 observações e 67 crises. Filtros e contagens por país estão em [reports/amostra.md](reports/amostra.md).
 
+### v2
+
+- **Países:** fora dos 18 da JST, com ao menos 1 milhão de habitantes e renda média ou alta na primeira classificação do Banco Mundial. A amostra tem 2.808 observações de 92 países e 47 crises avaliáveis.
+- **Dados:** crédito, inflação e população do Banco Mundial; datas de crise de Laeven e Valencia (2026); crédito do BIS no termômetro.
+- **Modelos:** logit só com a variação do crédito bancário/PIB em dois anos, treinado com avançadas, com emergentes ou com os dois.
+- **Validação:** a mesma da v1, com o AUROC calculado também só entre países do mesmo ano.
+- **Exclusões:** inflação acima de 40%, crises limítrofes e problemas documentados na fonte. Detalhes em [reports/v2/amostra.md](reports/v2/amostra.md).
+
 ## Limitações
 
-- **Poucas crises, muito concentradas.** Das 24 crises avaliadas, 13 são de 2007-2008.
-- **Distinguir anos é mais fácil que distinguir países.** Um diagnóstico da auditoria, feito depois dos resultados, indica que boa parte da ordenação vem de separar anos de risco global.
+- **Poucas crises, muito concentradas.** Na v1, das 24 crises avaliadas, 13 são de 2007-2008.
+- **Na v1, distinguir anos é mais fácil que distinguir países.** Um diagnóstico da auditoria, feito depois dos resultados, indica que boa parte da ordenação vem de separar anos de risco global.
 - **Pseudo tempo real.** A base traz dados revisados, não os disponíveis em cada data, e as crises são datadas em retrospecto, com datas que variam entre autores.
 - **O Random Forest foi testado com um desenho restrito:** grade pequena e quatro variáveis. Nas 14 primeiras origens, havia poucas crises para escolher hiperparâmetros e valeu uma regra fixa, que pode prejudicá-lo. Um teste feito depois dos resultados, com folhas maiores na grade, também não superou o logit: AUROC de 0,681 e Brier de 0,0618 ([reports/fase4_grade.md](reports/fase4_grade.md)). O resultado não vale para ML em geral.
 - **A fonte pode ter outros problemas não documentados.** Alguns valores suspeitos ficaram na amostra e estão declarados em [reports/amostra_interpolacoes.md](reports/amostra_interpolacoes.md).
-- **Associação preditiva, não causalidade.** Nada aqui autoriza conclusões sobre o Brasil ou outras economias emergentes.
+- **Na v2, as fontes diferem.** O treino usa JST e Banco Mundial, e o termômetro, BIS. As datas de crise seguem critérios diferentes nas avançadas e nos emergentes.
+- **Os países que faltam tendem a ser os mais frágeis.** Na v2, os filtros de renda e de inflação retiram 67 crises.
+- **Os limites da v2 são escolhas de desenho,** não resultados da literatura: 40% de inflação, 1 milhão de habitantes, 30 crises e correlação de 0,8.
+- **Associação preditiva, não causalidade.** Nada aqui valida o modelo para o Brasil, e nada é recomendação de investimento.
 
 ## Como reproduzir
 
@@ -85,22 +128,41 @@ py -3.12 -m venv .venv
 .venv\Scripts\python src\fase4.py
 .venv\Scripts\python src\fase4_grade.py
 .venv\Scripts\python src\fase5.py
+.venv\Scripts\python src\v2\load.py
+.venv\Scripts\python src\v2\features.py
+.venv\Scripts\python src\v2\fase3.py
+.venv\Scripts\python src\v2\termometro.py
 .venv\Scripts\python -m pytest -q
 ```
 
-`load.py` baixa a base do site oficial e confere o SHA-256. `fase4.py` levou cerca de 9 minutos com 12 processos, e `fase4_grade.py` (teste posterior), 7; os demais, menos de 2 minutos cada.
+`src\load.py` baixa a base do site oficial e confere o SHA-256. `fase4.py` levou cerca de 9 minutos com 12 processos, e `fase4_grade.py` (teste posterior), 7; os demais da v1, menos de 2 minutos cada.
+
+Na v2, `src\v2\load.py` também baixa as fontes e confere cada SHA-256. Dois cuidados:
+
+- **O site do FMI recusa downloads automáticos.** Baixe o [artigo de Laeven e Valencia](https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026094-source-pdf.pdf) pelo navegador e salve em `data\v2\raw\lv_wp2694.pdf`.
+- **Banco Mundial e BIS atualizam os arquivos no mesmo endereço.** Depois de uma atualização, o hash muda e o programa para. Reproduzir os números exatos exige as versões usadas aqui, que não são redistribuídas.
 
 ## Onde está cada coisa
 
 | Arquivo | Conteúdo |
 |---|---|
-| [SPEC.md](SPEC.md) | Pergunta, alvo, validação e critério de sucesso |
+| [SPEC.md](SPEC.md) e [SPEC_v2.md](SPEC_v2.md) | Pergunta, alvo, validação e critério de sucesso de cada parte |
 | [DECISIONS.md](DECISIONS.md) | Decisões, pareceres da auditoria e todas as especificações testadas |
 | [reports/fase3_resultados.md](reports/fase3_resultados.md) | Ingênuo e logits, com robustezes |
 | [reports/fase4_resultados.md](reports/fase4_resultados.md) | Random Forest, com robustezes |
 | [reports/fase4_grade.md](reports/fase4_grade.md) | Teste posterior: Random Forest com grade maior |
-| [reports/fase5_resultados.md](reports/fase5_resultados.md) | Comparação final |
+| [reports/fase5_resultados.md](reports/fase5_resultados.md) | Comparação final da v1 |
+| [reports/v2/relatorio.md](reports/v2/relatorio.md) | Relatório final da v2 |
+| [reports/v2/fase3_resultados.md](reports/v2/fase3_resultados.md) | Modelos nos emergentes, com robustezes |
+| [reports/v2/fase4_termometro.md](reports/v2/fase4_termometro.md) | Termômetro com dados até 2025 |
+| [reports/v2/termometro_t2025.csv](reports/v2/termometro_t2025.csv) | Previsão registrada |
 
 ## Dados e licença
 
-Jordà, Ò., Schularick, M. e Taylor, A. M. (2017). *Macrofinancial History and the New Business Cycle Facts*. NBER Macroeconomics Annual 2016. Base em https://www.macrohistory.net/database/, licença CC BY-NC-SA 4.0: uso não comercial, com atribuição. A base bruta não é redistribuída aqui.
+Jordà, Ò., Schularick, M. e Taylor, A. M. (2017). *Macrofinancial History and the New Business Cycle Facts*. NBER Macroeconomics Annual 2016. Base em https://www.macrohistory.net/database/, licença CC BY-NC-SA 4.0: uso não comercial, com atribuição.
+
+- Banco Mundial: World Development Indicators e classificação histórica por renda.
+- Laeven, L. e Valencia, F. (2026). *Systemic Banking Crises Database: 1970-2025*. IMF WP 26/94.
+- Source: BIS total credit statistics.
+
+Nenhuma base bruta é redistribuída aqui.

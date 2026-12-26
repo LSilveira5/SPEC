@@ -164,11 +164,17 @@ def registrar(df: pd.DataFrame, caminho: Path) -> None:
 
 
 def registrar_meta(meta: dict, caminho: Path) -> None:
-    """Como `registrar`, para os metadados. O campo do commit e preenchido depois e nao entra na comparacao."""
+    """Como `registrar`, para os metadados. Fora da comparacao: o commit, preenchido depois, e a data de acesso das
+    fontes, que muda quando alguem baixa os mesmos arquivos (o hash continua conferido)."""
     if not caminho.exists():
         caminho.write_text(json.dumps(meta, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
         return
-    sem = lambda m: {k: v for k, v in m.items() if k != "commit_do_codigo"}  # noqa: E731
+
+    def sem(m: dict) -> dict:
+        m = {k: v for k, v in m.items() if k != "commit_do_codigo"}
+        if "fontes" in m:
+            m["fontes"] = {n: {k: v for k, v in f.items() if k != "acesso"} for n, f in m["fontes"].items()}
+        return m
     if sem(json.loads(caminho.read_text("utf-8"))) != sem(json.loads(json.dumps(meta))):
         raise RuntimeError(f"metadados ja registrados com conteudo diferente: {caminho}")
 
