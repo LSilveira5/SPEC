@@ -3,7 +3,8 @@
 **Spec ativa: `SPEC_v2.md`** (emergentes e termômetro). Ela é a fonte de verdade sobre pergunta, alvo, amostra, validação e critério de sucesso. O que ela não muda segue `SPEC.md` (v1) e as decisões D1 a D25 de `DECISIONS.md`. Leia as três antes de qualquer tarefa. Se um pedido contradisser a spec, aponte a contradição em vez de escolher em silêncio.
 
 - **v1:** congelada na tag `v1.0`. Não altere `SPEC.md`, nem o código, os testes e os relatórios da v1, nem seus resultados. O código da v2 pode importar o da v1.
-- **`SPEC_LAB_IA.md`:** não iniciada. Só começa depois da v2 e com o ok do Luciano.
+- **v2:** concluída e publicada, sem tag. Não altere seu código, seus testes, seus relatórios nem a previsão registrada.
+- **`SPEC_LAB_IA.md`:** em andamento desde 2026-12-26, com o ok do Luciano. É a spec ativa para tudo em `lab_ia/` e segue as fases da seção 9 dela: código em `lab_ia/src/`, testes em `lab_ia/tests/`, dados em `data/lab_ia/`. Por ser pequeno, a sessão principal escreve testes e código; o `auditor` revisa cada fase. As regras invioláveis valem também ali.
 
 ## Papel da sessão principal
 
