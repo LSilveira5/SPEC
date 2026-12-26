@@ -215,3 +215,53 @@ def test_com_setor_de_ia_em_alta_a_probabilidade_usa_so_episodios_encerrados(tmp
     assert p["ic90_inf"] <= p["probabilidade"] <= p["ic90_sup"]
     assert sum(i.startswith("Logit") for i in t.index) == 4
     assert pd.read_csv(tmp_path / "fase3_brier.csv")["escolhido"].sum() == 1
+
+
+# Lacunas apontadas pelo auditor na Fase 3 --------------------------------------
+
+def test_constantes_registradas_em_decisoes():
+    assert set(f3.SETORES_IA) == {"Chips", "Hardw", "Softw"}
+    assert (f3.NIVEL, f3.MIN_TREINO, f3.REPLICAS, f3.SEMENTE) == (0.90, 15, 5000, 20261226)
+
+
+def test_validacao_exige_24_meses_e_nao_23():
+    # Um episódio por mês: em i, encerrados são os de índice até i-24. O 15º encerrado aparece em i = 38.
+    h = historico(60, passo=1)
+    v = f3.validacao_temporal(h)
+    assert v["mes"].iloc[0] == h["mes"][38] and v["n_treino"].iloc[0] == 15
+
+
+def test_saidas_da_etapa_d_conferem_com_o_recalculo(tmp_path, monkeypatch):
+    ret, emp = _executar(tmp_path, monkeypatch, [("Hardw", "2025-06", 1.5), ("Hardw", "2026-10", 0.3)])
+    mer = pd.Series(0.0, index=ret.index)
+    acel, dvol = f3.aceleracao(ret), f3.mudanca_volatilidade(f3.carregar_diario(), ret)
+    h = pd.read_csv(tmp_path / "fase3_episodios_historicos.csv")
+    assert len(h) > 20
+    for _, e in h.iterrows():
+        assert e["aceleracao"] == pytest.approx(acel.loc[e["mes"], e["setor"]], abs=1e-4)
+        assert e["mudanca_volatilidade"] == pytest.approx(dvol.loc[e["mes"], e["setor"]], abs=1e-4)
+    t = pd.read_csv(tmp_path / "fase3_probabilidades.csv").set_index("calculo")
+    freq = t[~t.index.str.startswith("Logit")]
+    assert freq["probabilidade"].to_numpy() == pytest.approx((freq["quedas"] / freq["encerrados"]).to_numpy(), abs=1e-4)
+    base = ep.identificar(ret, mer, emp, R, ate="2024-10")
+    y, anos = base["queda"].astype(float).to_numpy(), np.array([m.year for m in base["mes"]])
+    p = t.loc["Principal: frequência histórica, IC por ano"]
+    assert (p["ic90_inf"], p["ic90_sup"]) == pytest.approx(f3.ic_frequencia(y, anos), abs=1e-4)
+    for nome, var in (("aceleracao", acel), ("mudanca_volatilidade", dvol)):
+        x = np.array([var.loc[m, s] for s, m in zip(base["setor"], base["mes"])])
+        esperado = float(f3.prever(f3.ajustar(x, y), var.loc["2026-10", "Hardw"]))
+        linha = t[t.index.str.startswith(f"Logit {nome}: Hardw")]
+        assert len(linha) == 1 and linha["probabilidade"].iloc[0] == pytest.approx(esperado, abs=1e-4)
+
+
+def test_diario_recusa_hash_diferente(tmp_path, monkeypatch):
+    import json
+    import dados
+    (tmp_path / diarios.DIARIO).write_bytes(b"x")
+    (tmp_path / "fontes.json").write_text(json.dumps({diarios.DIARIO: {"sha256": "0"}}), encoding="utf-8")
+    monkeypatch.setattr(dados, "RAW", tmp_path)
+    monkeypatch.setattr(dados, "FONTES", tmp_path / "fontes.json")
+    with pytest.raises(ValueError, match="hash"):
+        diarios.carregar_diario()
+    with pytest.raises(ValueError, match="hash"):
+        diarios.baixar()

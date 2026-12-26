@@ -1,0 +1,11 @@
+calculo,encerrados,quedas,probabilidade,ic90_inf,ic90_sup
+"Principal: frequência histórica, IC por ano",54,25,0.4630,0.3111,0.6034
+IC por episódios encadeados (até 12 meses),54,25,0.4630,0.3208,0.5814
+"IC exato, como se independentes",54,25,0.4630,0.3459,0.5832
+Cinco anos com limite de 100% (D47),49,24,0.4898,0.3256,0.6383
+Exigir 60 meses de dados (D48),50,21,0.4200,0.2558,0.5676
+Perda completada até t+48 (D49),53,36,0.6792,0.5405,0.8000
+Novo episódio só a partir de t0+25 (D50),54,25,0.4630,0.3111,0.6034
+Todos os meses em alta forte,344,196,0.5698,0.4142,0.7072
+Logit mudanca_volatilidade: Hardw (x = 0.125),54,25,0.4872,0.2828,0.6402
+Logit aceleracao: Hardw (x = 0.999),54,25,0.4448,0.2750,0.5946
