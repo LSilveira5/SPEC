@@ -1,0 +1,8 @@
+setor,mes,empresas,ret_24m,acima_mercado_24m,ret_60m,aberto,queda,perda_max,meses_ate_40
+Fun,2018-06,43,1.4465,1.0572,2.2316,False,False,0.2691,
+Autos,2020-08,48,1.5082,1.2586,1.9846,False,False,0.3915,
+Toys,2020-12,23,1.9180,1.2980,1.5783,False,True,0.7071,13.0000
+Steel,2022-02,28,1.6022,1.0694,0.7269,False,False,0.3396,
+Mines,2022-03,16,2.2789,1.4572,1.3869,False,False,0.3523,
+Oil,2022-05,102,1.6615,1.2896,0.7819,False,False,0.1666,
+Cnstr,2024-09,51,1.7711,1.1347,2.5873,False,False,0.2636,

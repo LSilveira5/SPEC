@@ -112,3 +112,47 @@ def test_menos_de_10_e_inconclusivo_seja_qual_for_a_diferenca():
     assert f2.conclusao(9, 0.9).startswith("inconclusivo")
     assert f2.conclusao(10, 0.01) == "queda mais frequente após altas fortes"
     assert f2.conclusao(10, 0.0).startswith("diferença não distinguível")
+
+
+# Lacunas apontadas pelo auditor na Fase 2 --------------------------------------
+
+def test_base_aceita_exatas_10_empresas_e_exige_cinco_anos_quando_pedido():
+    assert len(f2.setores_meses(*painel({"X": serie(100, {})}, empresas=10), R, None, None)) == 77
+    assert len(f2.setores_meses(*painel({"X": serie(100, {})}), ep.Regras(exigir_60=True), None, None)) == 41
+
+
+def test_mesmos_meses_ignora_setor_em_aberto():
+    e = tabela([("Y", "2014-01", False)])
+    b = tabela([("X", "2014-01", True), ("Y", "2014-01", False), ("Z", "2014-01", None)])
+    assert f2.mesmos_meses(e, b) == 1.0
+
+
+def test_execucao_completa_com_painel_ficticio(tmp_path, monkeypatch):
+    idx = pd.period_range("2000-01", "2026-10", freq="M")
+    ret = pd.DataFrame(0.0, index=idx, columns=["X", "Y", "Z"])
+    for s, m, v in [("X", "2012-12", 1.0), ("X", "2019-01", -0.5),
+                    ("Y", "2018-01", 1.5), ("Y", "2018-06", -0.5), ("Y", "2024-11", 1.0),
+                    ("Z", "2012-06", -0.5), ("Z", "2024-10", 1.0)]:
+        ret.loc[pd.Period(m, "M"), s] = v
+    emp = pd.DataFrame(20.0, index=idx, columns=ret.columns)
+    monkeypatch.setattr(f2, "carregar", lambda: (ret, pd.Series(0.0, index=idx), emp))
+    monkeypatch.setattr(f2, "SAIDA", tmp_path)
+    monkeypatch.setattr(f2, "CENARIOS", {"Caso base": R, "48": ep.Regras(janela_queda=48)})
+    monkeypatch.setattr(f2, "MINIMO_EPISODIOS", 2)
+    f2.main()
+    # X (2012-12) é da etapa A e bloqueia 2013; Y em 2024-11 é da etapa C e não pode aparecer.
+    lista = pd.read_csv(tmp_path / "fase2_episodios.csv")
+    assert list(zip(lista["setor"], lista["mes"], lista["queda"])) == [("Y", "2018-01", True), ("Z", "2024-10", False)]
+    t = pd.read_csv(tmp_path / "fase2_resumo.csv").set_index(["cenario", "etapa"])
+    b = t.loc[("Caso base", "B")]
+    # Base: 3 setores x 142 meses; quedas de X e Y com 24 meses cada. A de Z (2012) fica fora.
+    assert (b["encerrados"], b["quedas"], b["setores_meses"]) == (2, 1, 426)
+    assert b["freq_base"] == pytest.approx(48 / 426, abs=1e-4)
+    # Em 2018-01, X cai e Z não (0,5); em 2024-10, nenhum (0).
+    assert b["freq_mesmos_meses"] == pytest.approx(0.25)
+    assert not b["leitura"].startswith("inconclusivo")
+    # Com 48 meses, Z fica em aberto: dois episódios, mas só um encerrado.
+    longo = t.loc[("48", "B")]
+    assert (longo["episodios"], longo["encerrados"]) == (2, 1) and longo["leitura"].startswith("inconclusivo")
+    # Etapa A lê só até 2014-12: com 48 meses, X fica em aberto.
+    assert t.loc[("Caso base", "A"), "abertos"] == 0 and t.loc[("48", "A"), "abertos"] == 1

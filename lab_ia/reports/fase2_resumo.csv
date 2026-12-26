@@ -1,0 +1,11 @@
+cenario,etapa,episodios,abertos,encerrados,quedas,frequencia,ic90_exato_inf,ic90_exato_sup,setores_meses,freq_base,freq_mesmos_meses,diferenca,ic90_dif_inf,ic90_dif_sup,replicas_vazias,leitura
+Caso base,A,47,0,47,24,0.5106,0.3824,0.6379,35752,0.1220,0.2552,0.3886,0.2360,0.5322,0,contexto
+Caso base,B,7,0,7,1,0.1429,0.0073,0.5207,5733,0.0499,0.0728,0.0930,-0.0616,0.3331,35,inconclusivo: menos de 10 episódios encerrados
+Cinco anos com limite de 100% (D47),A,43,0,43,23,0.5349,0.3995,0.6665,35752,0.1220,0.2720,0.4129,0.2444,0.5675,0,contexto
+Cinco anos com limite de 100% (D47),B,6,0,6,1,0.1667,0.0085,0.5818,5733,0.0499,0.0759,0.1168,-0.0616,0.3358,35,inconclusivo: menos de 10 episódios encerrados
+Exigir 60 meses de dados (D48),A,43,0,43,20,0.4651,0.3335,0.6005,34951,0.1059,0.2026,0.3592,0.1891,0.5026,0,contexto
+Exigir 60 meses de dados (D48),B,7,0,7,1,0.1429,0.0073,0.5207,5733,0.0499,0.0728,0.0930,-0.0616,0.3331,35,inconclusivo: menos de 10 episódios encerrados
+Perda completada até t+48 (D49),A,47,1,46,34,0.7391,0.6119,0.8420,34786,0.2197,0.3860,0.5194,0.3985,0.6229,0,contexto
+Perda completada até t+48 (D49),B,7,1,6,2,0.3333,0.0628,0.7287,4696,0.1244,0.1034,0.2090,-0.1366,0.8599,124,inconclusivo: menos de 10 episódios encerrados
+Novo episódio só a partir de t0+25 (D50),A,47,0,47,24,0.5106,0.3824,0.6379,35752,0.1220,0.2571,0.3886,0.2360,0.5322,0,contexto
+Novo episódio só a partir de t0+25 (D50),B,7,0,7,1,0.1429,0.0073,0.5207,5733,0.0499,0.0728,0.0930,-0.0616,0.3331,35,inconclusivo: menos de 10 episódios encerrados
