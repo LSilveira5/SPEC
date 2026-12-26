@@ -1,0 +1,42 @@
+{
+  "0001652044.json": {
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+    "sha256": "e4b7685f57b8d6fc9be74c23dc891dfd81de5716d0551338914385fa11bf43a6",
+    "acesso": "2026-12-26"
+  },
+  "0001018724.json": {
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+    "sha256": "acddb7c0a6973a1fd08372de3b292298a34eae7f42a7eedc4bdebd3ac659c8fd",
+    "acesso": "2026-12-26"
+  },
+  "0001326801.json": {
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
+    "sha256": "f8e539cea9d363752df2f9bb33078c19ae897ff7f34d49fe4d9a732d032b94f7",
+    "acesso": "2026-12-26"
+  },
+  "0000789019.json": {
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+    "sha256": "8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea",
+    "acesso": "2026-12-26"
+  },
+  "0001341439.json": {
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341439.json",
+    "sha256": "715c9a7a161d9f14ee25ac532fc037304b9aa56eb9eb51ec609aa89b6e6fc785",
+    "acesso": "2026-12-26"
+  },
+  "b120.pdf": {
+    "url": "https://www.bis.org/publications/bulletin-120-financing-ai-boom-cash-flows-debt.pdf",
+    "sha256": "0bc891a1670bc148c65b8829da03a92afd75ea6e32789cab2677c969aba976cb",
+    "acesso": "2026-12-26"
+  },
+  "b140.pdf": {
+    "url": "https://www.bis.org/publications/bulletin-140-building-ai-credit-structures-and-spillovers.pdf",
+    "sha256": "26fd527c0ea76d5d88e3302dbffc2974bb01f3c26468e0bc3dbeaac057065f99",
+    "acesso": "2026-12-26"
+  },
+  "b143.pdf": {
+    "url": "https://www.bis.org/publications/bulletin-143-who-funding-ai-build-out-and-who-bears-risk.pdf",
+    "sha256": "36f7cd65ba68a3834fb177eccac442c0c05eceba2a2abc52db513ca1fa20871c",
+    "acesso": "2026-12-26"
+  }
+}

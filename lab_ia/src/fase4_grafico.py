@@ -39,27 +39,40 @@ def trajetoria(ret: pd.Series, mes, janela: int = JANELA) -> pd.Series:
     return pd.Series(v).sort_index()
 
 
+def medianas(ret: pd.DataFrame, ep: pd.DataFrame) -> tuple[pd.DataFrame, np.ndarray, pd.DataFrame]:
+    """Trajetória de cada episódio, quais tiveram queda e a mediana de cada grupo."""
+    tr = pd.DataFrame({f"{s} {m}": trajetoria(ret[s], m) for s, m in zip(ep["setor"], ep["mes"])})
+    queda = ep["queda"].astype(bool).to_numpy()
+    resumo = pd.DataFrame({"mediana_com_queda": tr.loc[:, queda].median(axis=1),
+                           "mediana_sem_queda": tr.loc[:, ~queda].median(axis=1)})
+    resumo.index.name = "mes_relativo"
+    return tr, queda, resumo
+
+
+def paineis(queda: np.ndarray) -> list[tuple[np.ndarray, str, str]]:
+    """Episódios, mediana e título de cada painel, da esquerda para a direita."""
+    return [(queda, "mediana_com_queda", f"Com queda de 40% ou mais ({queda.sum()} episódios)"),
+            (~queda, "mediana_sem_queda", f"Sem queda ({(~queda).sum()} episódios)")]
+
+
 def main() -> None:
     ret, mercado, empresas = carregar(ate=T)
     ep = identificar(ret, mercado, empresas, Regras(), ate=FIM_B)
-    tr = pd.DataFrame({f"{s} {m}": trajetoria(ret[s], m) for s, m in zip(ep["setor"], ep["mes"])})
-    queda = ep["queda"].astype(bool).to_numpy()
+    tr, queda, resumo = medianas(ret, ep)
     atual = trajetoria(ret[ATUAL[0]], ATUAL[1])
-    resumo = pd.DataFrame({"mediana_com_queda": tr.loc[:, queda].median(axis=1),
-                           "mediana_sem_queda": tr.loc[:, ~queda].median(axis=1), "computadores_2026": atual})
-    resumo.index.name = "mes_relativo"
+    # Só as medianas vão para o arquivo: a série de um setor permitiria reconstruir os dados de French.
     resumo.to_csv(SAIDA / "fase4_trajetorias.csv", float_format="%.1f", lineterminator="\n")
     print(resumo.loc[[-24, -12, 0, 1, 2, 5, 6, 12, 18, 24]].to_string(), "\n", tr.min().min(), tr.max().max())
 
     plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 10})
     fig, eixos = plt.subplots(1, 2, figsize=(11, 5.4), sharex=True, sharey=True, facecolor=FUNDO)
-    for ax, filtro, col, titulo in ((eixos[0], queda, "mediana_com_queda", f"Com queda de 40% ou mais ({queda.sum()} episódios)"),
-                                    (eixos[1], ~queda, "mediana_sem_queda", f"Sem queda ({(~queda).sum()} episódios)")):
+    for ax, (filtro, col, titulo) in zip(eixos, paineis(queda)):
         ax.set_facecolor(FUNDO)
         ax.set_yscale("log")
         ax.grid(axis="y", color=GRADE, lw=0.8)
         ax.set_axisbelow(True)
         ax.axvline(0, color=TINTA2, lw=1.1, ls=(0, (6, 4)))
+        ax.text(-0.8, 26, "identificação", color=TINTA2, fontsize=8.5, ha="right", va="bottom")
         ax.plot(tr.index, tr.loc[:, filtro], color=FINA, lw=0.7, solid_capstyle="round")
         ax.plot(resumo.index, resumo[col], color=AZUL, lw=2.4, solid_capstyle="round")
         ax.plot(atual.index, atual, color=LARANJA, lw=2.4, solid_capstyle="round")
@@ -83,7 +96,7 @@ def main() -> None:
                  fontsize=13, color=TINTA, fontweight="bold")
     fig.text(0.067, 0.015, "Escala logarítmica. A separação dos painéis usa o desfecho, desconhecido no momento da identificação. "
              "Fonte: Kenneth French; cálculo próprio.", color=TINTA2, fontsize=8.5)
-    fig.subplots_adjust(left=0.067, right=0.985, top=0.79, bottom=0.14, wspace=0.05)
+    fig.subplots_adjust(left=0.067, right=0.985, top=0.79, bottom=0.14, wspace=0.08)
     fig.savefig(SAIDA / "fase4_trajetorias.png", dpi=150, facecolor=FUNDO, metadata={"Software": None})
 
 

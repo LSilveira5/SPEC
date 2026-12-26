@@ -4,7 +4,7 @@
 
 - **v1:** congelada na tag `v1.0`. Não altere `SPEC.md`, nem o código, os testes e os relatórios da v1, nem seus resultados. O código da v2 pode importar o da v1.
 - **v2:** concluída e publicada, sem tag. Não altere seu código, seus testes, seus relatórios nem a previsão registrada.
-- **`SPEC_LAB_IA.md`:** em andamento desde 2026-12-26, com o ok do Luciano. É a spec ativa para tudo em `lab_ia/` e segue as fases da seção 9 dela: código em `lab_ia/src/`, testes em `lab_ia/tests/`, dados em `data/lab_ia/`. Por ser pequeno, a sessão principal escreve testes e código; o `auditor` revisa cada fase. As regras invioláveis valem também ali.
+- **`SPEC_LAB_IA.md`:** quatro fases concluídas em 2026-12-26, com o ok do Luciano para cada uma. Não altere a previsão registrada em `lab_ia/previsoes/`; atualizações trimestrais vão em arquivo novo. É a spec ativa para tudo em `lab_ia/` e segue as fases da seção 9 dela: código em `lab_ia/src/`, testes em `lab_ia/tests/`, dados em `data/lab_ia/`. Por ser pequeno, a sessão principal escreve testes e código; o `auditor` revisa cada fase. As regras invioláveis valem também ali.
 
 ## Papel da sessão principal
 

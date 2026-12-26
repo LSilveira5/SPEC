@@ -18,6 +18,11 @@ O projeto tem duas partes. A **v1** testa a ideia em 18 economias avançadas, de
 - **As probabilidades não superaram de forma comprovada a frequência histórica.** Incluir emergentes no treino melhora o nível, mas a diferença para o modelo ingênuo é inconclusiva. Nas avançadas, o modelo só com crédito, usado para os EUA, tem a mesma limitação.
 - **Com dados de 2025, o modelo dá 4,1% aos Estados Unidos e 3,0% ao Brasil** para uma crise que comece em 2026 ou 2027. As frequências históricas dos grupos são 7,5% e 3,0%. **Valor baixo não significa ausência de bolha:** o modelo principal da v1 deu 4% aos EUA em 2006, e a crise veio em 2007.
 
+**Laboratório separado: o boom de IA**
+
+- **O setor de computadores dos EUA está em alta extrema; semicondutores e software não.** Depois de altas assim, desde 1928, 25 de 54 episódios tiveram queda de 40% ou mais em dois anos. A previsão registrada é de 46% até outubro de 2028 (IC de 90%: 31% a 60%).
+- **É um exercício frágil:** a replicação do artigo de referência achou 47 episódios, fora da faixa de aceite de 35 a 45, o teste desde 2013 foi inconclusivo, e o método separa mal quais altas acabam em queda. Detalhes em [lab_ia/reports/relatorio.md](lab_ia/reports/relatorio.md).
+
 ## Resultados da v2
 
 Emergentes, previsões fora da amostra de 1988 a 2023: 2.168 observações, 61 com crise à frente, 35 crises. Critérios fixados e publicados antes de rodar os modelos.
@@ -135,6 +140,8 @@ py -3.12 -m venv .venv
 .venv\Scripts\python -m pytest -q
 ```
 
+O laboratório roda à parte, com os scripts de `lab_ia\src` nesta ordem: `dados.py`, `diarios.py`, `fase1.py`, `fase1_diferencas.py`, `fase1_ruido.py`, `fase2.py`, `fase3.py`, `fase4_grafico.py` e `financiamento.py`. Testes: `.venv\Scripts\python -m pytest lab_ia\tests -q`.
+
 `src\load.py` baixa a base do site oficial e confere o SHA-256. `fase4.py` levou cerca de 9 minutos com 12 processos, e `fase4_grade.py` (teste posterior), 7; os demais da v1, menos de 2 minutos cada.
 
 Na v2, `src\v2\load.py` também baixa as fontes e confere cada SHA-256. Dois cuidados:
@@ -156,6 +163,8 @@ Na v2, `src\v2\load.py` também baixa as fontes e confere cada SHA-256. Dois cui
 | [reports/v2/fase3_resultados.md](reports/v2/fase3_resultados.md) | Modelos nos emergentes, com robustezes |
 | [reports/v2/fase4_termometro.md](reports/v2/fase4_termometro.md) | Termômetro com dados até 2025 |
 | [reports/v2/termometro_t2025.csv](reports/v2/termometro_t2025.csv) | Previsão registrada |
+| [SPEC_LAB_IA.md](SPEC_LAB_IA.md) e [lab_ia/reports/relatorio.md](lab_ia/reports/relatorio.md) | Laboratório do boom de IA: regras e relatório |
+| [lab_ia/previsoes/2026-12-26.md](lab_ia/previsoes/2026-12-26.md) | Previsão registrada do laboratório |
 
 ## Dados e licença
 
@@ -164,5 +173,6 @@ Jordà, Ò., Schularick, M. e Taylor, A. M. (2017). *Macrofinancial History and 
 - Banco Mundial: World Development Indicators e classificação histórica por renda.
 - Laeven, L. e Valencia, F. (2026). *Systemic Banking Crises Database: 1970-2025*. IMF WP 26/94.
 - Source: BIS total credit statistics.
+- Laboratório: Kenneth French Data Library, balanços na SEC e BIS Bulletins 120, 140 e 143.
 
 Nenhuma base bruta é redistribuída aqui.
