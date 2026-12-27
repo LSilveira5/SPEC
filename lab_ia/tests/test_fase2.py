@@ -1,14 +1,9 @@
 """Testes da etapa B com séries fictícias. Valores esperados calculados à mão."""
-import sys
-from pathlib import Path
-
 import numpy as np
 import pandas as pd
 import pytest
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
-import episodios as ep  # noqa: E402
-import fase2 as f2  # noqa: E402
+from ajuda_lab import episodios as ep, fase2 as f2
 
 R = ep.Regras()
 

@@ -15,6 +15,15 @@ Um setor está em **alta forte** quando sobe ao menos 100% em 24 meses, em valor
 | Situação em outubro de 2026 | Só computadores atende à regra: 147% em 24 meses, 112 pontos acima do mercado |
 | Previsão | **46%** (31% a 60%). Entre todos os setores e meses, uma queda igual ocorreu em 11% |
 
+### Diagnóstico posterior: o peso de cada setor
+
+Calculado em 27 de dezembro de 2026, depois da previsão registrada. Não altera regra, resultado nem probabilidade.
+
+- **Computadores representa cerca de 2% do valor de mercado da base em outubro de 2026; semicondutores e eletrônicos, cerca de 23%.** A previsão cobre, portanto, uma parte pequena do mercado e deixa de fora o maior dos dois setores.
+- **Semicondutores chegou perto da regra, sem atingi-la.** Em dezembro de 2024, estava 97 pontos acima do mercado em 24 meses, e o limite é 100. Foi o valor mais alto desde 2023; em dezembro de 2020, tinha chegado a 99.
+
+O peso é o número de empresas vezes o tamanho médio, sobre o total dos 49 setores. O tamanho que a base traz para outubro corresponde ao início do mês. Ajustado pelo retorno de outubro, o peso no fim do mês seria de cerca de 2% e 21%. Os números saem de `lab_ia/src/diagnostico_peso.py`.
+
 ## Trajetórias
 
 ![Trajetórias dos episódios](fase4_trajetorias.png)

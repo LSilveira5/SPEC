@@ -1,15 +1,9 @@
 """Testes das etapas C e D com séries fictícias."""
-import sys
-from pathlib import Path
-
 import numpy as np
 import pandas as pd
 import pytest
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
-import diarios  # noqa: E402
-import episodios as ep  # noqa: E402
-import fase3 as f3  # noqa: E402
+from ajuda_lab import dados, diarios, episodios as ep, fase3 as f3
 
 R = ep.Regras()
 
@@ -256,7 +250,6 @@ def test_saidas_da_etapa_d_conferem_com_o_recalculo(tmp_path, monkeypatch):
 
 def test_diario_recusa_hash_diferente(tmp_path, monkeypatch):
     import json
-    import dados
     (tmp_path / diarios.DIARIO).write_bytes(b"x")
     (tmp_path / "fontes.json").write_text(json.dumps({diarios.DIARIO: {"sha256": "0"}}), encoding="utf-8")
     monkeypatch.setattr(dados, "RAW", tmp_path)

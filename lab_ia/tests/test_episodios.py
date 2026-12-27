@@ -1,14 +1,9 @@
 """Testes do laboratório com séries fictícias. Valores esperados calculados à mão a partir da spec."""
-import sys
-from pathlib import Path
-
 import numpy as np
 import pandas as pd
 import pytest
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
-import dados  # noqa: E402
-import episodios as ep  # noqa: E402
+from ajuda_lab import dados, episodios as ep, fase1_diferencas
 
 R = ep.Regras()
 
@@ -289,7 +284,7 @@ def test_datas_de_inicio_e_fim_sao_inclusivas():
 
 
 def test_casamento_com_folga_de_12_meses_e_um_para_um():
-    from fase1_diferencas import casar
+    casar = fase1_diferencas.casar
     def tab(*linhas):
         return pd.DataFrame({"setor": [s for s, _ in linhas], "mes": [pd.Period(m, "M") for _, m in linhas]})
     nossos = tab(("A", "2000-01"), ("A", "2000-10"), ("B", "2001-02"), ("C", "2001-01"))

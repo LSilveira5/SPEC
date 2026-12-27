@@ -1,14 +1,9 @@
 """Testes da Fase 4 com dados fictícios."""
-import sys
-from pathlib import Path
-
 import numpy as np
 import pandas as pd
 import pytest
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
-import fase4_grafico as g  # noqa: E402
-import financiamento as fi  # noqa: E402
+from ajuda_lab import fase4_grafico as g, financiamento as fi
 
 
 def test_trajetoria_alinha_em_100_e_deixa_faltas_em_branco():

@@ -21,6 +21,8 @@ O projeto tem duas partes. A **v1** testa a ideia em 18 economias avançadas, de
 **Laboratório separado: o boom de IA**
 
 - **O setor de computadores dos EUA está em alta extrema; semicondutores e software não.** Depois de altas assim, desde 1928, 25 de 54 episódios tiveram queda de 40% ou mais em dois anos. A previsão registrada é de 46% até outubro de 2028 (IC de 90%: 31% a 60%).
+- **Os 46% não são a probabilidade de a "bolha de IA" estourar.** São a frequência histórica de quedas de 40% ou mais, em dois anos, depois de altas parecidas em um setor. Aqui valem só para o setor de computadores: não cobrem semicondutores, software nem as ações de IA em conjunto, e a base não informa quanto da alta vem de IA.
+- **Computadores é uma parte pequena do mercado** (diagnóstico posterior à previsão, sem efeito nela). O setor representa cerca de 2% do valor de mercado da base em outubro de 2026; semicondutores e eletrônicos, cerca de 23%. Este chegou a 97 pontos acima do mercado em 24 meses em dezembro de 2024, sem atingir o limite de 100.
 - **É um exercício frágil:** a replicação do artigo de referência achou 47 episódios, fora da faixa de aceite de 35 a 45, o teste desde 2013 foi inconclusivo, e o método separa mal quais altas acabam em queda. Detalhes em [lab_ia/reports/relatorio.md](lab_ia/reports/relatorio.md).
 
 ## Resultados da v2
@@ -140,7 +142,7 @@ py -3.12 -m venv .venv
 .venv\Scripts\python -m pytest -q
 ```
 
-O laboratório roda à parte, com os scripts de `lab_ia\src` nesta ordem: `dados.py`, `diarios.py`, `fase1.py`, `fase1_diferencas.py`, `fase1_ruido.py`, `fase2.py`, `fase3.py`, `fase4_grafico.py` e `financiamento.py`. Testes: `.venv\Scripts\python -m pytest lab_ia\tests -q`.
+O laboratório roda à parte, com os scripts de `lab_ia\src` nesta ordem: `dados.py`, `diarios.py`, `fase1.py`, `fase1_diferencas.py`, `fase1_ruido.py`, `fase2.py`, `fase3.py`, `fase4_grafico.py` e `financiamento.py`. O diagnóstico posterior está em `diagnostico_peso.py`. O último comando acima já roda os testes das três partes; só os do laboratório: `.venv\Scripts\python -m pytest lab_ia\tests -q`.
 
 `src\load.py` baixa a base do site oficial e confere o SHA-256. `fase4.py` levou cerca de 9 minutos com 12 processos, e `fase4_grade.py` (teste posterior), 7; os demais da v1, menos de 2 minutos cada.
 
