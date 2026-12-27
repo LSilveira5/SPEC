@@ -170,6 +170,16 @@ Na v2, `src\v2\load.py` também baixa as fontes e confere cada SHA-256. Dois cui
 
 ## Dados e licença
 
+| O quê | Licença |
+|---|---|
+| Código e testes (`src/`, `tests/`, `lab_ia/src/`, `lab_ia/tests/`) | [MIT](LICENSE) |
+| Textos, relatórios, tabelas, gráficos e previsões, no que é autoria deste projeto | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br): atribuição, uso não comercial e mesma licença |
+| Dados e publicações de terceiros | **Nenhuma das duas.** Valem os termos de cada fonte |
+
+Quem baixar os dados com este código precisa respeitar esses termos. A base JST proíbe o uso comercial, e Kenneth French não permite redistribuir os dados dele.
+
+**Fontes**
+
 Jordà, Ò., Schularick, M. e Taylor, A. M. (2017). *Macrofinancial History and the New Business Cycle Facts*. NBER Macroeconomics Annual 2016. Base em https://www.macrohistory.net/database/, licença CC BY-NC-SA 4.0: uso não comercial, com atribuição.
 
 - Banco Mundial: World Development Indicators e classificação histórica por renda.
